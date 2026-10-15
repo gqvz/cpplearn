@@ -1,0 +1,522 @@
+{
+ "16": [
+  {
+   "name": "16.extra1",
+   "input": "strong+ strong+ strong- weak+ weak+ weak-"
+  },
+  {
+   "name": "16.extra2",
+   "input": ""
+  },
+  {
+   "name": "16.extra3",
+   "input": "strong+\nstrong+\nweak+"
+  },
+  {
+   "name": "16.extra4",
+   "input": "strong+ strong+ strong+ strong+ strong+ strong+ strong+ strong+ strong+ strong+ strong+ strong+ strong+ strong+ strong+ strong+ strong+ strong+ strong+ strong+ weak+ weak+ weak+ "
+  },
+  {
+   "name": "16.extra5",
+   "input": "weak-"
+  },
+  {
+   "name": "16.extra6",
+   "input": "strong+ weak+ weak- weak- "
+  }
+ ],
+ "17": [
+  {
+   "name": "17.extra1",
+   "input": "truncated  malformed\noversized"
+  },
+  {
+   "name": "17.extra2",
+   "input": "system unsupported system"
+  },
+  {
+   "name": "17.extra3",
+   "input": "truncated malformed oversized unsupported system"
+  },
+  {
+   "name": "17.extra4",
+   "input": "system system system system system system system system system system "
+  },
+  {
+   "name": "17.extra5",
+   "input": "oversized other"
+  },
+  {
+   "name": "17.extra6",
+   "input": "Truncated"
+  }
+ ],
+ "18": [
+  {
+   "name": "18.extra1",
+   "input": "create use use use release use"
+  },
+  {
+   "name": "18.extra2",
+   "input": "create use release create use"
+  },
+  {
+   "name": "18.extra3",
+   "input": "use create use"
+  },
+  {
+   "name": "18.extra4",
+   "input": "create release use"
+  },
+  {
+   "name": "18.extra5",
+   "input": "create create use"
+  },
+  {
+   "name": "18.extra6",
+   "input": "create use release release"
+  }
+ ],
+ "19": [
+  {
+   "name": "19.extra1",
+   "input": "16 15 32 31"
+  },
+  {
+   "name": "19.extra2",
+   "input": "2147483647 -2147483648"
+  },
+  {
+   "name": "19.extra3",
+   "input": "0 0 -1 -1"
+  },
+  {
+   "name": "19.extra4",
+   "input": "-16 -17 -15 -32"
+  },
+  {
+   "name": "19.extra5",
+   "input": "15 16 17 -1 -2147483648 2147483647"
+  },
+  {
+   "name": "19.extra6",
+   "input": ""
+  }
+ ],
+ "20": [
+  {
+   "name": "20.extra1",
+   "input": "0 15 0"
+  },
+  {
+   "name": "20.extra2",
+   "input": "15 0 0 0 0 15"
+  },
+  {
+   "name": "20.extra3",
+   "input": "0 0 0 15 15 15 7 7 7"
+  },
+  {
+   "name": "20.extra4",
+   "input": "  3  4  5 \n"
+  },
+  {
+   "name": "20.extra5",
+   "input": ""
+  },
+  {
+   "name": "20.extra6",
+   "input": "0 0 0 0 0 -1"
+  }
+ ],
+ "20a": [
+  {
+   "name": "20a.extra1",
+   "input": "0 1 1"
+  },
+  {
+   "name": "20a.extra2",
+   "input": "4 4 1"
+  },
+  {
+   "name": "20a.extra3",
+   "input": "1 1 5"
+  },
+  {
+   "name": "20a.extra4",
+   "input": "0 0 10"
+  },
+  {
+   "name": "20a.extra5",
+   "input": "10 16 7"
+  },
+  {
+   "name": "20a.extra6",
+   "input": "-1 4 2"
+  }
+ ],
+ "21": [
+  {
+   "name": "21.extra1",
+   "input": "put 1 2 3 put 2 1 4 get 1 2 get 2 1 size"
+  },
+  {
+   "name": "21.extra2",
+   "input": "put 0 0 1 erase 0 0 get 0 0"
+  },
+  {
+   "name": "21.extra3",
+   "input": "put -2147483648 2147483647 -2147483648 get -2147483648 2147483647"
+  },
+  {
+   "name": "21.extra4",
+   "input": "get 0 0 get 0 0 size"
+  },
+  {
+   "name": "21.extra5",
+   "input": "put 0 0 1 put 0 0 2 erase 0 0 size"
+  },
+  {
+   "name": "21.extra6",
+   "input": "erase 1 1 size"
+  }
+ ],
+ "22": [
+  {
+   "name": "22.extra1",
+   "input": "0 0 0"
+  },
+  {
+   "name": "22.extra2",
+   "input": "2147483647 2147483647 2147483647"
+  },
+  {
+   "name": "22.extra3",
+   "input": "-2147483648 -2147483648 -2147483648"
+  },
+  {
+   "name": "22.extra4",
+   "input": "7 -3 9"
+  },
+  {
+   "name": "22.extra5",
+   "input": "100000 100000 100000"
+  },
+  {
+   "name": "22.extra6",
+   "input": "-5 -5 -5"
+  }
+ ],
+ "23": [
+  {
+   "name": "23.extra1",
+   "input": "open close open close"
+  },
+  {
+   "name": "23.extra2",
+   "input": "open open open close close close"
+  },
+  {
+   "name": "23.extra3",
+   "input": "open open open open open open open open open open open open open open open open open open open open open open open open open open open open open open open open open open open open open open open open open open open open open open open open open open open open open open open open open open open open open open open open close close close close close close close close close close close close close close close close close close close close close close close close close close close close close close close close close close close close close close close close close close close close close close close close close close close close close close close close close close close close close close close close "
+  },
+  {
+   "name": "23.extra4",
+   "input": "open  close\n"
+  },
+  {
+   "name": "23.extra5",
+   "input": "open open open open open open open open open open open open open open open open open open open open open open open open open open open open open open open open open open open open open open open open open open open open open open open open open open open open open open open open open open open open open open open open open close close close close close close close close close close close close close close close close close close close close close close close close close close close close close close close close close close close close close close close close close close close close close close close close close close close close close close close close close close close close close close close close close "
+  },
+  {
+   "name": "23.extra6",
+   "input": "open"
+  }
+ ],
+ "24": [
+  {
+   "name": "24.extra1",
+   "input": "0"
+  },
+  {
+   "name": "24.extra2",
+   "input": "15"
+  },
+  {
+   "name": "24.extra3",
+   "input": "5,3,5"
+  },
+  {
+   "name": "24.extra4",
+   "input": "0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15"
+  },
+  {
+   "name": "24.extra5",
+   "input": "8,15"
+  },
+  {
+   "name": "24.extra6",
+   "input": "1, 2"
+  }
+ ],
+ "25": [
+  {
+   "name": "25.extra1",
+   "input": "login join position chunk\n"
+  },
+  {
+   "name": "25.extra2",
+   "input": "  login   join\nposition\tchunk  "
+  },
+  {
+   "name": "25.extra3",
+   "input": ""
+  },
+  {
+   "name": "25.extra4",
+   "input": "login"
+  },
+  {
+   "name": "25.extra5",
+   "input": "login login join position chunk"
+  },
+  {
+   "name": "25.extra6",
+   "input": "login position join chunk"
+  }
+ ],
+ "26": [
+  {
+   "name": "26.extra1",
+   "input": "0 0 4 0"
+  },
+  {
+   "name": "26.extra2",
+   "input": "0 0 5 0"
+  },
+  {
+   "name": "26.extra3",
+   "input": "0 0 4 4"
+  },
+  {
+   "name": "26.extra4",
+   "input": "0 0 5 5"
+  },
+  {
+   "name": "26.extra5",
+   "input": "0 0 -1 -1"
+  },
+  {
+   "name": "26.extra6",
+   "input": "0 0 8 0"
+  }
+ ],
+ "27": [
+  {
+   "name": "27.extra1",
+   "input": "0 0"
+  },
+  {
+   "name": "27.extra2",
+   "input": "2147483647 *"
+  },
+  {
+   "name": "27.extra3",
+   "input": "-2147483648 1"
+  },
+  {
+   "name": "27.extra4",
+   "input": "0 -2147483648"
+  },
+  {
+   "name": "27.extra5",
+   "input": "-2147483648 -1"
+  },
+  {
+   "name": "27.extra6",
+   "input": "5 +3"
+  }
+ ],
+ "28": [
+  {
+   "name": "28.extra1",
+   "input": "join 10 join 2 join 33"
+  },
+  {
+   "name": "28.extra2",
+   "input": "join 3 leave 3 join 3"
+  },
+  {
+   "name": "28.extra3",
+   "input": "join -1"
+  },
+  {
+   "name": "28.extra4",
+   "input": "join 5 update 5 update 5 leave 5"
+  },
+  {
+   "name": "28.extra5",
+   "input": "join 100 join 20 join 3 leave 20"
+  },
+  {
+   "name": "28.extra6",
+   "input": "join 1 join 1"
+  }
+ ],
+ "29": [
+  {
+   "name": "29.extra1",
+   "input": "set 0 0 0 stone set 1 0 0 stone set 0 0 1 dirt count"
+  },
+  {
+   "name": "29.extra2",
+   "input": "set 0 0 0 stone set 0 0 0 air count"
+  },
+  {
+   "name": "29.extra3",
+   "input": "set 0 0 0 air set 1 1 1 stone count"
+  },
+  {
+   "name": "29.extra4",
+   "input": "set -1 -1 -1 stone count"
+  },
+  {
+   "name": "29.extra5",
+   "input": "set 0 0 0 stone break 1 0 0 count"
+  },
+  {
+   "name": "29.extra6",
+   "input": "set 0 0 0 stone break 0 0 0 break 0 0 0 count"
+  }
+ ],
+ "30": [
+  {
+   "name": "30.extra1",
+   "input": "hello world\n\n\n/cmd arg\n  \t/x\nbye"
+  },
+  {
+   "name": "30.extra2",
+   "input": "/"
+  },
+  {
+   "name": "30.extra3",
+   "input": "hello\r\n/list\r\n"
+  },
+  {
+   "name": "30.extra4",
+   "input": "   /   "
+  },
+  {
+   "name": "30.extra5",
+   "input": "\n\n"
+  },
+  {
+   "name": "30.extra6",
+   "input": "/\n/"
+  }
+ ],
+ "31": [
+  {
+   "name": "31.extra1",
+   "input": "1 0 0 0"
+  },
+  {
+   "name": "31.extra2",
+   "input": "1  12  44  44\n"
+  },
+  {
+   "name": "31.extra3",
+   "input": "1 5 3 4"
+  },
+  {
+   "name": "31.extra4",
+   "input": "1 -1 5 5"
+  },
+  {
+   "name": "31.extra5",
+   "input": "1 2147483647 -1 -1"
+  },
+  {
+   "name": "31.extra6",
+   "input": "1 5 5"
+  }
+ ],
+ "32": [
+  {
+   "name": "32.extra1",
+   "input": "5 5"
+  },
+  {
+   "name": "32.extra2",
+   "input": "-1 -2 -3 -2"
+  },
+  {
+   "name": "32.extra3",
+   "input": "1 2 3 4 5 6 7 8 9 10 5"
+  },
+  {
+   "name": "32.extra4",
+   "input": "7 7 7 7"
+  },
+  {
+   "name": "32.extra5",
+   "input": "2147483647 -2147483648 0"
+  },
+  {
+   "name": "32.extra6",
+   "input": "  4   9  \n 5"
+  }
+ ],
+ "32a": [
+  {
+   "name": "32a.extra1",
+   "input": "-2147483648 2147483647 0"
+  },
+  {
+   "name": "32a.extra2",
+   "input": "5 -5 5 -5"
+  },
+  {
+   "name": "32a.extra3",
+   "input": "9 8 7 6 5 4 3 2 1 0"
+  },
+  {
+   "name": "32a.extra4",
+   "input": "   3 1\n2  "
+  },
+  {
+   "name": "32a.extra5",
+   "input": "0 0 0"
+  },
+  {
+   "name": "32a.extra6",
+   "input": "x"
+  }
+ ],
+ "32b": [
+  {
+   "name": "32b.extra1",
+   "input": "dependency dependency"
+  },
+  {
+   "name": "32b.extra2",
+   "input": "association composition dependency aggregation"
+  },
+  {
+   "name": "32b.extra3",
+   "input": "composition  aggregation\nassociation"
+  },
+  {
+   "name": "32b.extra4",
+   "input": "aggregation association"
+  },
+  {
+   "name": "32b.extra5",
+   "input": ""
+  },
+  {
+   "name": "32b.extra6",
+   "input": "Composition"
+  }
+ ]
+}

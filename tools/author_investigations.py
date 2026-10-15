@@ -2,9 +2,11 @@
 """Create required compile-investigation task files without learner solutions."""
 import json
 from pathlib import Path
-from modernization import FEATURES
+import sys
 
 ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT))
+from blocksmith.modernization import FEATURES  # noqa: E402
 # stage, file, expected acceptance, task, runtime stdout (optional), rejection diagnostic
 TASKS = [
     ("06a", "initialization.cpp", "accept", "Write a Config aggregate with a default port of 25565. Demonstrate default, value, direct, copy, list, aggregate and default-member initialization using initialized objects. Include static_asserts for aggregate and type properties. Print: initialized\\n. Review why reading an uninitialized int is excluded.", "initialized\n", None),

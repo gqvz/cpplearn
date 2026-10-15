@@ -1,21 +1,21 @@
 # Local course web UI
 
-The browser UI is a local companion to the course CLI. Start it from the project
+The browser UI is the course interface. Start it from the project
 root:
 
 ```sh
-./course web
+python3 -m blocksmith
 ```
 
 By default, it serves only on loopback at `http://127.0.0.1:8040/` and opens the
-system browser. Use `./course web --no-browser` to keep the server in the
-terminal without launching a browser, or `./course web --port PORT` to select a
+system browser. Use `python3 -m blocksmith --no-browser` to keep the server in the
+terminal without launching a browser, or `python3 -m blocksmith --port PORT` to select a
 different local port. Stop it with `Ctrl+C`.
 
 To access the same workspace over a network interface, pass its IP explicitly:
 
 ```sh
-./course web --host 100.74.67.52 --no-browser
+python3 -m blocksmith --host 100.74.67.52 --no-browser
 ```
 
 Open `http://100.74.67.52:8040/` from a device that can reach that interface.
@@ -30,43 +30,69 @@ build uses `.blocksmith/web-build`, separate from the existing CLion build
 profiles. The dependency prefix is `.blocksmith/deps` when the one-time setup
 has installed the pinned dependencies there.
 
-## Lessons and required source work
+## Screens
 
-Each stage's authored lesson presents the objective, implementation contract,
-and boundary cases. Its required source exercises and evidence prompts are
-available in the separate Exercises/Source objectives area, grouped by source
-and lesson. The generated coverage crosswalk is kept out of the main lesson
-flow so it does not bury the implementation task. Use the source links for
-LearnCpp readings and the supplied `cplusplus.pdf` for RIP Tutorial page
-references. LearnCpp article bodies are not included in the course package, so
-those readings need an internet connection; local lessons, checks, and the PDF
-remain available offline after dependency setup.
+The shell has a top bar (course progress, command palette, Tools menu, theme
+toggle), a stage rail grouped by module, the stage page, and a results panel.
+The default theme follows the operating system and can be switched; the choice
+is remembered. The interface uses vendored Geist fonts and makes no network
+requests of its own.
 
-Reveal hints in order: level 1 gives a conceptual nudge, level 2 suggests a
-structure, and level 3 gives pseudocode. The later hints are more specific.
+- **Overview** (`#/overview`, the brand link): progress ring and status counts,
+  module progress, recent runs, and four figures from `/api/stats`: runs per
+  day for the last 14 days, pass rate, median *active* time per stage, and
+  hints used. Active time excludes gaps longer than 30 minutes, so it is not
+  elapsed time. Each figure has an empty state before any data exists.
+- **Stage page** with five sections: **Learn** (the lesson, previous/next
+  stage), **Read** (LearnCpp and PDF readings), **Build** (tracked exercises and
+  per-lesson practice prompts), **Check** (contracts, compile investigations,
+  validation history), and **Reflect** (required explanations and the two
+  evidence forms). Old links such as `#/stage/04/exercises` still resolve.
+- **Stage tools** (status by category, learner file paths, hints) sit in a
+  sticky column beside the lesson on wide screens and in a collapsible strip
+  above it on narrow ones.
+- **Source audit** (`#/audit/learncpp`), **Course documents** (`#/documents`)
+  and the Markdown **document reader** (`#/document/...`).
+- **Command palette**: `/` or Ctrl/Cmd+K searches stages, readings, pages and
+  actions.
+
+The generated source crosswalk stays out of the lesson text. Source links point
+to LearnCpp readings (online) and the supplied `cplusplus.pdf` (offline).
+
+Hints are revealed in order: level 1 is a conceptual nudge, level 2 a
+structure, level 3 pseudocode. Each reveal is recorded locally
+(`POST /api/hints`) and counted in the overview.
 
 ## Checks and progress
 
-The UI keeps lab, compilation, unit, and wire results distinct from learner
-review notes and real-client reports. Review and client evidence is
-self-reported: recording a report does not run an instructor review or turn it
-into an automated pass. A successful C++23 probe is reported separately from
-an unsupported toolchain; unsupported required features retain their analysis
-exercise instead of being counted as passing executable checks. Source edits
-can make earlier results stale, while historical records remain available.
+The UI keeps lab, compile, unit and wire results distinct from learner review
+notes and real-client reports. Review and client evidence is self-reported:
+recording a report does not run an instructor review or turn it into an
+automated pass. An unsupported toolchain is shown as **Unsupported**, never as
+a pass, and the analysis exercise stays required. Source edits make earlier
+results **Stale**; historical records remain in the Check section and in the
+results panel's History view.
 
-Use **Test this stage** or **Test through stage** beside the lesson. The live
-output panel shows individual results and expandable diagnostics, including
-expected/actual values. Large runs have a **Show next** control for the remaining
-results. **Cancel running job** stops the command and its child processes.
-Under **Course tools**, run the environment doctor, check C++23 support, or run
-the source audit. **Browse course documents** opens local Markdown in the reader;
-PDF and frozen protocol files open in separate tabs. Large diagrams scroll
-horizontally and can receive keyboard focus.
+Use **Test this stage** (Ctrl+Enter, Cmd+Enter on macOS) or **Test through
+stage** in the run bar. The results panel shows each case with expandable
+expected/actual values, a **Show next** control for large runs, the bounded
+console output, and **Cancel running job** while a job is active. Pick the
+build directory in the run bar. **Tools** runs the environment doctor, the
+C++23 check and the source audit job.
 
-Progress and evidence are stored in this local project under `.blocksmith/`.
-The browser interface does not replace the CLI; `./course progress`,
-`./course test`, `./course hint`, and `./course doctor` remain available.
+Progress, evidence and statistics are stored in this local project under
+`.blocksmith/`. There is no separate CLI; the same actions are available
+through the JSON API (see [web/API.md](web/API.md)).
+
+## Frontend structure
+
+No build step. `web/index.html` loads `css/tokens.css` and `css/components.css`
+(the Blocksmith design system), `styles.css` (layout) and ES modules in
+`web/js/`: `lib.js` (API, status model), `ui.js` (components), `content.js`
+(Markdown, code, diagrams), `views.js` (screens), `main.js` (shell and router).
+marked, DOMPurify, highlight.js and Mermaid are vendored in `web/vendor/` with
+their licences; Geist is in `web/vendor/fonts/` (SIL OFL). Design decisions are
+recorded in [UI_REDESIGN_SPEC.md](UI_REDESIGN_SPEC.md).
 
 ## Keep CLion as the editor
 
@@ -96,7 +122,9 @@ python3 -m unittest discover -s tests -p 'test_*.py'
 
 The optional browser smoke test uses a separately installed Playwright package
 and Chromium. It reads the running workspace without recording progress or
-running learner checks:
+running learner checks (job and hint traffic is mocked). It covers routing,
+keyboard use, the audit, diagrams, font loading, the stats overview, both color
+schemes and widths from 1440 to 320 px:
 
 ```sh
 node tests/web_ui_smoke.cjs

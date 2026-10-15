@@ -63,7 +63,7 @@ foreach(LAB_SOURCE IN LISTS LAB_SOURCES)
   target_include_directories(lab_${STAGE} PRIVATE learner/include)
   target_link_libraries(lab_${STAGE} PRIVATE Threads::Threads ZLIB::ZLIB)
   add_test(NAME stage_${STAGE} COMMAND ${Python3_EXECUTABLE}
-    ${CMAKE_SOURCE_DIR}/tools/check_lab.py --root ${CMAKE_SOURCE_DIR}
+    ${CMAKE_SOURCE_DIR}/blocksmith/check_lab.py --root ${CMAKE_SOURCE_DIR}
     --stage ${STAGE} --binary $<TARGET_FILE:lab_${STAGE}>)
   set_tests_properties(stage_${STAGE} PROPERTIES TIMEOUT 30)
 endforeach()

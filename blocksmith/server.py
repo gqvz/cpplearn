@@ -7,8 +7,6 @@ lesson/document resources.
 from __future__ import annotations
 
 import argparse
-from collections import OrderedDict
-from datetime import datetime, timezone
 import hashlib
 import ipaddress
 import json
@@ -17,29 +15,24 @@ import os
 from pathlib import Path
 import re
 import secrets
-import signal
 import socket
 import subprocess
 import sys
 import threading
-import time
 from http import HTTPStatus
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from urllib.parse import parse_qs, quote, unquote, urlsplit
 import uuid
 
 ROOT = Path(__file__).resolve().parents[1]
-TOOLS = ROOT / "tools"
-if str(TOOLS) not in sys.path:
-    sys.path.insert(0, str(TOOLS))
-import course_cli as cli  # noqa: E402
+from . import core as cli  # noqa: E402
+from . import stats as learning  # noqa: E402
+from .jobs import JobManager, _now, _validate_build_dir  # noqa: E402,F401
+from .jobs import JOB_TIMEOUT_SECONDS, MAX_JOB_JSON, MAX_JOB_OUTPUT  # noqa: E402,F401
 
 WEB_ROOT = ROOT / "web"
 MAX_BODY_BYTES = 1024 * 1024
 MAX_CONTENT_BYTES = 12 * 1024 * 1024
-MAX_JOB_OUTPUT = 128 * 1024
-MAX_JOB_JSON = 8 * 1024 * 1024
-JOB_TIMEOUT_SECONDS = 6 * 60 * 60
 SESSION_COOKIE = "blocksmith_session"
 CSRF_HEADER = "X-Blocksmith-CSRF"
 STAGE_RE = re.compile(r"\d{1,2}[ab]?")
@@ -182,6 +175,10 @@ def _source_objectives(stage_id: str):
                     "exercises": objective.get("exercises", []),
                     "checks": objective.get("checks", []),
                     "review_evidence": objective.get("review_evidence", []),
+                "practice": objective.get("practice", []),
+                "reflection": objective.get("reflection", []),
+                    "practice": objective.get("practice", []),
+                    "reflection": objective.get("reflection", []),
                     "location": location,
                     "version": objective.get("version"),
                     "duplicates": objective.get("duplicates", []),
@@ -217,6 +214,8 @@ def _all_source_objectives(source: str):
                 "exercises": objective.get("exercises", []),
                 "checks": objective.get("checks", []),
                 "review_evidence": objective.get("review_evidence", []),
+                "practice": objective.get("practice", []),
+                "reflection": objective.get("reflection", []),
                 "concept_id": objective.get("concept_id"),
                 "concept_label": objective.get("concept_label"),
                 "related_concept_ids": objective.get("related_concept_ids", []),
@@ -447,24 +446,6 @@ def allowed_content_path(root: Path, relative: str) -> Path | None:
         return None
 
 
-def _validate_build_dir(root: Path, raw: str | None) -> Path:
-    value = raw or ".blocksmith/web-build"
-    candidate = Path(value)
-    if not candidate.is_absolute():
-        candidate = root / candidate
-    # Resolve parents but allow a not-yet-created final build directory.
-    resolved = candidate.resolve(strict=False)
-    if not resolved.is_relative_to(root.resolve()):
-        raise ValueError("Build directory must stay inside the course project")
-    relative = resolved.relative_to(root.resolve()).as_posix()
-    if relative == ".blocksmith/web-build" and not candidate.is_symlink():
-        return resolved
-    if (resolved.parent == root.resolve() and resolved.name.startswith("cmake-build") and
-            resolved.is_dir() and not candidate.is_symlink()):
-        return resolved
-    raise ValueError("Choose .blocksmith/web-build or an existing top-level cmake-build-* directory")
-
-
 def _valid_loopback_host(host: str) -> bool:
     if host == "localhost":
         return True
@@ -520,27 +501,6 @@ def progress_snapshot(root: Path = ROOT):
                 payload = stable_bytes(path)
                 return default if payload is None else json.loads(payload)
 
-            def lesson_dependencies(lesson: Path):
-                pending, visited = [lesson], set()
-                while pending:
-                    path = pending.pop().resolve()
-                    if path in visited or not path.is_relative_to(root):
-                        continue
-                    visited.add(path)
-                    if path.suffix != ".md":
-                        continue
-                    payload = stable_bytes(path)
-                    if payload is None:
-                        continue
-                    for target in re.findall(r"\]\(([^)]+)\)", payload.decode("utf-8")):
-                        target = target.split("#", 1)[0].strip().strip("<>")
-                        if not target or "://" in target or target.startswith("mailto:"):
-                            continue
-                        linked = path.parent / target
-                        if linked.suffix == ".md":
-                            pending.append(linked)
-                return visited
-
             compiler = cli.compiler_identity()
             raw_stages = stable_json(root / "course_data/stages.json", [])
             stages = raw_stages if isinstance(raw_stages, list) else raw_stages.get("stages", [])
@@ -561,36 +521,19 @@ def progress_snapshot(root: Path = ROOT):
                 if key in fingerprint_cache:
                     return fingerprint_cache[key]
                 stage = stage_map[stage_id]
-                files = {root / "CMakeLists.txt", root / "tools/course_cli.py",
-                         root / "tools/modernization.py", root / "sources/dependencies.lock.json",
-                         root / "learner/labs" / f"{stage_id}.cpp"}
-                files.update((root / "learner/include").rglob("*"))
                 lesson = root / stage.get("lesson", f"course_data/lessons/{stage_id}.md")
-                files.update(lesson_dependencies(lesson))
-                if category == "lab":
-                    files.update((root / "tests/lab_driver.cpp", root / "tools/check_lab.py"))
-                elif category == "compile":
-                    files.update((root / "learner/investigations" / stage_id).rglob("*"))
-                else:
-                    files.update((root / "learner/src").rglob("*"))
-                    files.update({root / "tests/wire.py", root / "tests/offline.py",
-                                  root / "tests/wire_stages.json", root / "tests/offline_stages.json",
-                                  root / "tests/protocol_unit.cpp"})
-                    files.update((root / "sources/protocol").rglob("*"))
-                if category in ("review", "client"):
-                    files.update((root / "learner/src").rglob("*"))
-                digest = hashlib.sha256()
-                digest.update(compiler.encode())
-                digest.update(json.dumps(stage, sort_keys=True).encode())
-                digest.update(json.dumps(checks.get(stage_id, []), sort_keys=True).encode())
-                digest.update(json.dumps(compile_checks.get(stage_id, []), sort_keys=True).encode())
-                for path in sorted(files):
+
+                def read_text(path: Path):
+                    payload = stable_bytes(path)
+                    return None if payload is None else payload.decode("utf-8")
+
+                files = cli.fingerprint_inputs(
+                    root, stage_id, category, cli.lesson_dependencies(lesson, root, read_text))
+                for path in files:
                     watch(path)
-                    payload = stable_bytes(path) if path.is_file() else None
-                    if payload is not None:
-                        digest.update(str(path.relative_to(root)).encode())
-                        digest.update(payload)
-                value = digest.hexdigest()
+                value = cli.fingerprint_digest(
+                    root, compiler, stage, checks.get(stage_id, []), compile_checks.get(stage_id, []),
+                    files, lambda path: stable_bytes(path) if path.is_file() else None)
                 fingerprint_cache[key] = value
                 return value
 
@@ -634,346 +577,6 @@ def progress_snapshot(root: Path = ROOT):
     raise RuntimeError("Unable to obtain a stable progress snapshot")
 
 
-class JobManager:
-    """One subprocess job at a time, with bounded live output retained for polling."""
-
-    def __init__(self, root: Path, mutation_lock: threading.Lock):
-        self.root = root.resolve()
-        self.mutation_lock = mutation_lock
-        self.lock = threading.RLock()
-        self.jobs: OrderedDict[str, dict] = OrderedDict()
-        self.active_id: str | None = None
-        self.full_output: dict[str, dict[str, str]] = {}
-        self.output_overflow: set[str] = set()
-        self.processes: dict[str, subprocess.Popen] = {}
-        self.workers: dict[str, threading.Thread] = {}
-
-    def submit(self, payload: dict):
-        action = payload.get("action")
-        if action not in {"test", "doctor", "audit"}:
-            raise ValueError("action must be test, doctor, or audit")
-        stage = None
-        through_value = payload.get("through", False)
-        if not isinstance(through_value, bool):
-            raise ValueError("through must be a boolean")
-        through = through_value
-        build_dir = None
-        if action == "test":
-            raw_stage = payload.get("stage")
-            if not isinstance(raw_stage, str):
-                raise ValueError("test jobs require a stage")
-            try:
-                stage = cli.stage_id(raw_stage)
-            except (argparse.ArgumentTypeError, TypeError) as error:
-                raise ValueError(str(error)) from error
-            build_dir = _validate_build_dir(self.root, payload.get("build_dir"))
-        elif payload.get("stage") is not None or through:
-            raise ValueError("stage/through are only valid for test jobs")
-        modernization = payload.get("modernization", False)
-        if not isinstance(modernization, bool):
-            raise ValueError("modernization must be a boolean")
-        if action != "doctor" and modernization:
-            raise ValueError("modernization is only valid for doctor jobs")
-
-        if not self.mutation_lock.acquire(blocking=False):
-            raise RuntimeError("Another course mutation is already active")
-        try:
-            with self.lock:
-                if self.active_id is not None:
-                    active = self.jobs.get(self.active_id, {})
-                    if active.get("status") in {"queued", "running"}:
-                        raise RuntimeError("Another course job is already active")
-                job_id = uuid.uuid4().hex
-                job = {
-                    "job_id": job_id, "action": action, "stage": stage, "through": through,
-                    "modernization": modernization,
-                    "status": "queued", "created_at": _now(), "started_at": None,
-                    "finished_at": None, "exit_code": None, "stdout": "", "stderr": "",
-                    "stdout_truncated": False, "stderr_truncated": False, "result": None,
-                }
-                self.jobs[job_id] = job
-                self.full_output[job_id] = {"stdout": "", "stderr": ""}
-                self.active_id = job_id
-                while len(self.jobs) > 100:
-                    old_id, old_job = next(iter(self.jobs.items()))
-                    if old_job.get("status") in {"queued", "running"}:
-                        break
-                    self.jobs.pop(old_id)
-                    self.full_output.pop(old_id, None)
-                    self.output_overflow.discard(old_id)
-                thread = threading.Thread(target=self._run, args=(job_id, build_dir, modernization),
-                                          daemon=True, name=f"blocksmith-job-{job_id[:8]}")
-                self.workers[job_id] = thread
-                thread.start()
-                return self._snapshot(job)
-        except Exception:
-            self.mutation_lock.release()
-            raise
-
-    def cancel(self, job_id: str):
-        with self.lock:
-            job = self.jobs.get(job_id)
-            if job is None:
-                return None, "missing"
-            if job.get("status") not in {"queued", "running", "cancelling"}:
-                return self._snapshot(job), "finished"
-            job["cancel_requested"] = True
-            job["status"] = "cancelling"
-            proc = self.processes.get(job_id)
-            snapshot = self._snapshot(job)
-        if proc is not None:
-            self._signal_process(proc, signal.SIGTERM)
-            threading.Thread(target=self._escalate_cancel, args=(proc,), daemon=True,
-                             name=f"blocksmith-cancel-{job_id[:8]}").start()
-        return snapshot, "cancelling"
-
-    @staticmethod
-    def _signal_process(proc: subprocess.Popen, sig):
-        if proc.poll() is not None:
-            return
-        try:
-            if os.name == "posix":
-                os.killpg(proc.pid, sig)
-            elif sig == signal.SIGTERM:
-                proc.terminate()
-            else:
-                proc.kill()
-        except (ProcessLookupError, PermissionError):
-            pass
-
-    def _escalate_cancel(self, proc: subprocess.Popen):
-        time.sleep(5)
-        if proc.poll() is None:
-            self._signal_process(proc, signal.SIGKILL)
-
-    def shutdown(self, wait_seconds=8):
-        with self.lock:
-            active = self.active_id
-            workers = list(self.workers.values())
-        if active is not None:
-            self.cancel(active)
-        deadline = time.monotonic() + wait_seconds
-        for worker in workers:
-            worker.join(max(0, deadline - time.monotonic()))
-
-    def _append(self, job_id: str, field: str, chunk: str):
-        with self.lock:
-            job = self.jobs.get(job_id)
-            if job:
-                updated = job.get(field, "") + chunk
-                if len(updated) > MAX_JOB_OUTPUT:
-                    job[f"{field}_truncated"] = True
-                job[field] = updated[-MAX_JOB_OUTPUT:]
-                full = self.full_output.setdefault(job_id, {"stdout": "", "stderr": ""})
-                if len(full[field]) + len(chunk) <= MAX_JOB_JSON:
-                    full[field] += chunk
-                else:
-                    self.output_overflow.add(job_id)
-
-    def _snapshot(self, job: dict):
-        return json.loads(json.dumps(job))
-
-    def get(self, job_id: str):
-        with self.lock:
-            item = self.jobs.get(job_id)
-            return self._snapshot(item) if item else None
-
-    def _argv(self, job: dict, build_dir: Path | None, modernization: bool):
-        script = self.root / "tools/course_cli.py"
-        argv = [sys.executable, str(script), job["action"]]
-        if job["action"] == "test":
-            if job["through"]:
-                argv += ["--through", job["stage"]]
-            else:
-                argv += [job["stage"]]
-            argv += ["--build-dir", str(build_dir), "--json"]
-        else:
-            argv.append("--json")
-            if job["action"] == "doctor" and modernization:
-                argv.append("--modernization")
-        return argv
-
-    def _reader(self, job_id: str, pipe, field: str):
-        try:
-            for line in iter(pipe.readline, ""):
-                self._append(job_id, field, line)
-        finally:
-            pipe.close()
-
-    def _run(self, job_id: str, build_dir: Path | None, modernization: bool):
-        with self.lock:
-            job = self.jobs[job_id]
-            job["started_at"] = _now()
-            if job.get("cancel_requested"):
-                job["status"] = "cancelled"
-                job["result"] = {"status": "cancelled", "reason": "cancelled before process start"}
-                job["finished_at"] = _now()
-                if self.active_id == job_id:
-                    self.active_id = None
-                self.full_output.pop(job_id, None)
-                self.mutation_lock.release()
-                self.workers.pop(job_id, None)
-                return
-            job["status"] = "running"
-        proc = None
-        try:
-            env = os.environ.copy()
-            local_prefix = self.root / ".blocksmith/deps"
-            existing_prefix = env.get("CMAKE_PREFIX_PATH", "")
-            prefix_list = [p for p in existing_prefix.split(os.pathsep) if p]
-            if local_prefix.is_dir() and str(local_prefix) not in prefix_list:
-                prefix_list.insert(0, str(local_prefix))
-            if prefix_list:
-                env["CMAKE_PREFIX_PATH"] = os.pathsep.join(prefix_list)
-            kwargs = {"cwd": self.root, "env": env, "stdout": subprocess.PIPE,
-                      "stderr": subprocess.PIPE, "text": True, "bufsize": 1}
-            if os.name == "posix":
-                kwargs["start_new_session"] = True
-            proc = subprocess.Popen(self._argv(job, build_dir, modernization), **kwargs)
-            with self.lock:
-                self.processes[job_id] = proc
-                cancel_requested = self.jobs[job_id].get("cancel_requested", False)
-                if cancel_requested:
-                    self.jobs[job_id]["status"] = "cancelling"
-            if cancel_requested:
-                self._signal_process(proc, signal.SIGTERM)
-                threading.Thread(target=self._escalate_cancel, args=(proc,), daemon=True).start()
-            out_reader = threading.Thread(target=self._reader, args=(job_id, proc.stdout, "stdout"), daemon=True)
-            err_reader = threading.Thread(target=self._reader, args=(job_id, proc.stderr, "stderr"), daemon=True)
-            out_reader.start(); err_reader.start()
-            try:
-                returncode = proc.wait(timeout=JOB_TIMEOUT_SECONDS)
-            except subprocess.TimeoutExpired:
-                if os.name == "posix":
-                    import signal
-                    try:
-                        os.killpg(proc.pid, signal.SIGTERM)
-                    except ProcessLookupError:
-                        pass
-                    try:
-                        proc.wait(timeout=5)
-                    except subprocess.TimeoutExpired:
-                        try:
-                            os.killpg(proc.pid, signal.SIGKILL)
-                        except ProcessLookupError:
-                            pass
-                        proc.wait()
-                else:
-                    proc.terminate()
-                    proc.wait(timeout=5)
-                returncode = proc.returncode
-                self._append(job_id, "stderr", "\nWeb job timed out and was terminated.\n")
-                out_reader.join(timeout=5); err_reader.join(timeout=5)
-                result = {"status": "failed", "reason": "timeout"}
-                final_status = "failed"
-            else:
-                out_reader.join(timeout=5); err_reader.join(timeout=5)
-                with self.lock:
-                    complete_output = dict(self.full_output.get(job_id, {}))
-                    output_overflow = job_id in self.output_overflow
-                    cancel_requested = self.jobs[job_id].get("cancel_requested", False)
-                if cancel_requested:
-                    result, final_status = ({"status": "cancelled", "reason": "cancelled by user"},
-                                            "cancelled")
-                elif output_overflow:
-                    result, final_status = ({"status": "failed", "reason":
-                                             "CLI JSON exceeded the 8 MiB job-result limit"}, "failed")
-                else:
-                    result, final_status = self._interpret(job["action"], returncode,
-                                                           complete_output.get("stdout", ""),
-                                                           complete_output.get("stderr", ""), job)
-            with self.lock:
-                final = self.jobs[job_id]
-                final["exit_code"] = returncode
-                final["result"] = result
-                final["status"] = final_status
-                final.pop("cancel_requested", None)
-                final["finished_at"] = _now()
-                if self.active_id == job_id:
-                    self.active_id = None
-                self.full_output.pop(job_id, None)
-                self.output_overflow.discard(job_id)
-                self.processes.pop(job_id, None)
-                self.workers.pop(job_id, None)
-            self.mutation_lock.release()
-        except Exception as error:  # keep service alive and make failures visible in poll response
-            if proc is not None and proc.poll() is None:
-                self._signal_process(proc, signal.SIGTERM)
-            with self.lock:
-                final = self.jobs[job_id]
-                cancelled = final.get("cancel_requested", False)
-                final["status"] = "cancelled" if cancelled else "failed"
-                final["finished_at"] = _now()
-                final["result"] = ({"status": "cancelled", "reason": "cancelled by user"} if cancelled
-                                   else {"status": "failed", "reason": f"job backend error: {error}"})
-                final.pop("cancel_requested", None)
-                final["stderr"] = (final["stderr"] + f"\n{error}\n")[-MAX_JOB_OUTPUT:]
-                if self.active_id == job_id:
-                    self.active_id = None
-                self.full_output.pop(job_id, None)
-                self.output_overflow.discard(job_id)
-                self.processes.pop(job_id, None)
-                self.workers.pop(job_id, None)
-            try:
-                self.mutation_lock.release()
-            except RuntimeError:
-                pass
-
-    def _interpret(self, action: str, returncode: int, stdout: str, stderr: str, job: dict):
-        try:
-            parsed = json.loads(stdout)
-        except json.JSONDecodeError as error:
-            result = {"status": "failed", "reason": "CLI returned invalid JSON",
-                      "parse_error": str(error), "stdout": stdout[-4000:], "stderr": stderr[-4000:]}
-            return result, "failed"
-        result = {"cli_status": "passed" if returncode == 0 else "failed", "data": parsed}
-        if action == "audit":
-            status = "passed" if returncode == 0 and isinstance(parsed, dict) and parsed.get("complete") else "failed"
-        elif action == "doctor":
-            caps = parsed.get("capabilities", {}) if isinstance(parsed, dict) else {}
-            required = (caps.get("c++20", {}).get("status"), caps.get("zlib", {}).get("status"))
-            status = "passed" if required == ("supported", "supported") else "unsupported"
-            result["required_capabilities"] = {"c++20": required[0], "zlib": required[1]}
-            result["unsupported_capabilities"] = [name for name, item in caps.items()
-                                                   if isinstance(item, dict) and item.get("status") != "supported"]
-            if job.get("modernization") and result["unsupported_capabilities"] and status == "passed":
-                status = "unsupported"
-        else:
-            rows = parsed if isinstance(parsed, list) else []
-            failed = False
-            unsupported = False
-            for row in rows:
-                if not isinstance(row, dict):
-                    failed = True
-                    continue
-                stage = row.get("stage")
-                required = [row.get("lab", {}).get("status"),
-                            row.get("compile", {}).get("status")]
-                if row.get("unit", {}).get("status") != "not-required":
-                    required.append(row.get("unit", {}).get("status"))
-                if stage in cli.wire_stages() and row.get("wire", {}).get("status") != "not-required":
-                    required.append(row.get("wire", {}).get("status"))
-                for value in required:
-                    if value == "unsupported":
-                        unsupported = True
-                    elif value not in {"passed", "not-required"}:
-                        failed = True
-            if failed:
-                status = "failed"
-            elif unsupported:
-                status = "unsupported"
-            elif returncode == 0:
-                status = "passed"
-            else:
-                status = "failed"
-        result["status"] = status
-        if returncode != 0:
-            result["cli_exit_code"] = returncode
-        return result, status
-
-
-def _now():
-    return datetime.now(timezone.utc).isoformat()
 
 
 class WebApplication:
@@ -1117,6 +720,12 @@ def make_handler(app: WebApplication):
                 snapshot = self._progress()
                 if snapshot is not None:
                     self._json(HTTPStatus.OK, snapshot)
+                return
+            if path == "/api/stats":
+                try:
+                    self._json(HTTPStatus.OK, learning.learning_stats(app.root))
+                except (OSError, json.JSONDecodeError, KeyError) as error:
+                    self._error(HTTPStatus.SERVICE_UNAVAILABLE, f"Statistics are unavailable: {error}")
                 return
             if path == "/api/history":
                 try:
@@ -1332,6 +941,17 @@ def make_handler(app: WebApplication):
                 else:
                     self._json(HTTPStatus.ACCEPTED, {"job_id": job_id, "status": state})
                 return
+            if path == "/api/hints":
+                stage = payload.get("stage")
+                level = payload.get("level")
+                if not isinstance(stage, str) or not STAGE_RE.fullmatch(stage) or stage not in cli.ORDER:
+                    self._error(HTTPStatus.BAD_REQUEST, "Unknown stage")
+                    return
+                if level not in (1, 2, 3):
+                    self._error(HTTPStatus.BAD_REQUEST, "level must be 1, 2 or 3")
+                    return
+                self._json(HTTPStatus.CREATED, learning.record_hint(app.root, stage, level))
+                return
             if path == "/api/evidence":
                 if not app.mutation_lock.acquire(blocking=False):
                     self._json(HTTPStatus.CONFLICT, {"error": "A course job or evidence write is already active"})
@@ -1404,9 +1024,8 @@ def make_handler(app: WebApplication):
                 reports.mkdir(parents=True, exist_ok=True)
                 temporary.write_text(text.rstrip() + "\n", encoding="utf-8")
                 temporary.replace(report)
-                command = [sys.executable, str(app.root / "tools/course_cli.py"),
-                           "record-review" if category == "review" else "record-client",
-                           stage, "--evidence", str(report)]
+                command = [sys.executable, "-m", "blocksmith.worker", "record-evidence",
+                           stage, category, "--evidence", str(report)]
                 result = subprocess.run(command, cwd=app.root, capture_output=True,
                                         text=True, timeout=30)
                 if result.returncode != 0:

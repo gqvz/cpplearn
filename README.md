@@ -23,11 +23,11 @@ private prefix. Preserve its download cache and prefix for offline use; pass
 Start the web workspace:
 
 ```sh
-./course web
+python3 -m blocksmith
 ```
 
 It opens **http://127.0.0.1:8040**. Keep this process running while you use the UI;
-`Ctrl+C` stops it. Use `./course web --port 8041 --no-browser` to choose another
+`Ctrl+C` stops it. Use `python3 -m blocksmith --port 8041 --no-browser` to choose another
 port or open the page yourself.
 
 Open this same project in **CLion** and edit the files under `learner/` there.
@@ -42,15 +42,8 @@ and diagrams. No Node installation or build step is required. LearnCpp article
 links need internet access; the supplied PDF and course documents are local.
 See [the web workspace guide](docs/WEB_UI.md) for the full workflow.
 
-The CLI remains available for automation:
-
-```sh
-./course doctor
-./course list
-./course show 01
-./course test 01
-./course hint 01 --level 1
-```
+There is no separate command-line interface: the workspace is the interface.
+Individual labs also run through CTest (`ctest --test-dir build -R lab_01`).
 
 The unfinished scaffold builds, then fails learner checks with explicit
 unimplemented messages. That is the intended starting state. Implement a lab
@@ -64,29 +57,21 @@ There is no automatic download during builds or stage execution. Source reading
 uses the supplied `cplusplus.pdf` and LearnCpp links; LearnCpp articles are not
 redistributed. Setup/source-authoring refresh is separate from offline testing.
 
-Useful commands:
-
-```sh
-./course show 14a
-./course show 14a --sources
-./course test 14a
-./course test --through 14a
-./course hint 14a --level 2
-./course progress
-./course progress --history
-./course coverage --source learncpp
-./course coverage --source riptutorial --strict
-./course doctor --modernization
-./course audit
-```
+Everything is available in the workspace (and its JSON API, see
+[docs/web/API.md](docs/web/API.md)): stage lessons (with the full source
+crosswalk on demand), hints, test runs, cumulative `through` runs, progress and
+history, source coverage, the environment doctor (including C++23 probes), and
+the authoring audit. Repository invariants (audit, lesson lint, generated
+sources current) run as `python3 -m unittest discover -s tests`.
 
 Suffix stages are mandatory and run immediately after their numbered stage.
 Direct access remains available; prerequisites guide the recommended order.
-`show` displays the lesson with a compact reading list; `show STAGE --sources`
-adds the required source exercises, exact evidence mappings, and freeze metadata.
+Lessons show a compact reading list; the source crosswalk (required source
+exercises, exact evidence mappings, freeze metadata) lives beside each lesson in
+`course_data/lessons/NN.sources.md` and is generated.
 Every lesson has an objective, frozen source references, required server
 work, a companion contract, boundary cases, review prompts, and three hints.
-Required compilation investigations appear in `course show` and
+Required compilation investigations appear in the stage view and
 `course_data/compile_checks.json`; unfinished investigations are missing evidence,
 not successful expected-rejection checks.
 
@@ -94,9 +79,8 @@ Validation categories remain separate: companion output, compiled language
 investigations, shared-code unit tests, wire behavior, learner reviews, and
 real-client reports. Code changes invalidate relevant current results while
 history remains available. See [docs/VALIDATION.md](docs/VALIDATION.md).
-Run `./course record-review STAGE --evidence REPORT.md` and
-`./course record-client STAGE --evidence REPORT.md` to record hashed,
-**self-reported** investigations. These do not become automated passes.
+Submit review and real-client reports from the stage page's evidence forms to
+record hashed, **self-reported** investigations. These do not become automated passes.
 
 Build/test commands:
 
@@ -131,7 +115,7 @@ The source ledger records body-reviewed objectives, shared and distinct concepts
 exact source locations, corrections, and assessment evidence.
 [docs/SOURCE_AUDIT.md](docs/SOURCE_AUDIT.md) records the inventory and reconciliation.
 
-The instructor references pass all 249 companion fixtures and the available
+The instructor references pass all 720 companion fixtures and the available
 compiler checks (90 passed; one C++23 standard-module case unsupported).
 The module case retains a required analysis exercise. Server validation includes
 21 cumulative checks, earlier feature-stage implementations, sanitizer workloads,

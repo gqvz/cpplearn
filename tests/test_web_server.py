@@ -10,8 +10,8 @@ import unittest
 from unittest.mock import patch
 
 ROOT = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(ROOT / "tools"))
-import web_server  # noqa: E402
+sys.path.insert(0, str(ROOT))
+from blocksmith import server as web_server  # noqa: E402
 
 
 class WebApiTests(unittest.TestCase):
@@ -56,6 +56,23 @@ class WebApiTests(unittest.TestCase):
         if origin:
             values["Origin"] = f"http://127.0.0.1:{self.port}"
         return values
+
+    def test_stats_endpoint_and_hint_validation(self):
+        status, _, data = self.request("GET", "/api/stats")
+        self.assertEqual(status, 200)
+        body = json.loads(data)
+        self.assertIn("activity", body)
+        self.assertIn("pass_rate", body)
+        cookie, token = self.session()
+        headers = self.post_headers(cookie, token)
+        for payload in ({"stage": "nope", "level": 1}, {"stage": "01", "level": 9}):
+            status, _, _ = self.request("POST", "/api/hints", payload, headers)
+            self.assertEqual(status, 400)
+        with patch.object(web_server.learning, "record_hint", return_value={"ok": True}) as record:
+            status, _, _ = self.request("POST", "/api/hints",
+                                        {"stage": "01", "level": 2}, headers)
+        self.assertEqual(status, 201)
+        record.assert_called_once()
 
     def test_course_and_lesson_views_separate_readings_and_hints(self):
         cookie, token = self.session()
@@ -106,7 +123,7 @@ class WebApiTests(unittest.TestCase):
         self.assertEqual(result["next_offset"], 7)
         row = result["objectives"][0]
         self.assertTrue(row["id"])
-        self.assertTrue(row["exercises"] or row["review_evidence"])
+        self.assertTrue(row["exercises"] or row["review_evidence"] or row["practice"] or row["reflection"])
         self.assertIn("source_evidence", row)
         status, _, data = self.request("GET", "/api/sources?source=riptutorial&offset=0&limit=3")
         self.assertEqual(status, 200)

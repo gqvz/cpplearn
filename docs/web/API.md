@@ -1,10 +1,10 @@
 # Local course web API
 
 The web workspace is served by the Python standard library on loopback by default, normally at
-`http://127.0.0.1:8040`. Start it with `./course web`; `./course web --no-browser`
+`http://127.0.0.1:8040`. Start it with `python3 -m blocksmith`; `python3 -m blocksmith --no-browser`
 leaves browser launch to the user. The API does not expose learner C++ files and
 does not edit them.
-Use `./course web --host INTERFACE_IP` to bind an explicit network interface;
+Use `python3 -m blocksmith --host INTERFACE_IP` to bind an explicit network interface;
 requests must use that exact address and port in their Host header.
 
 ## Read routes
@@ -31,6 +31,10 @@ requests must use that exact address and port in their Host header.
 - `GET /api/progress` recomputes current evidence fingerprints in a batched snapshot.
   If files change during both snapshot attempts, it returns HTTP 503 rather than
   presenting an unstable mixture. Review and client evidence remain self-reported.
+- `GET /api/stats` returns local learning statistics: `activity` (the last 14
+  days as `{date, runs}`), `pass_rate` (per category `{passed, total, rate}`),
+  `attempts_by_stage`, `active_seconds_by_stage` (time between recorded events,
+  excluding gaps over 30 minutes), `hints_by_stage` and `hints_total`.
 - `GET /api/history` returns the recorded CLI history. `GET /api/coverage?source=...`
   returns the source coverage audit for `learncpp` or `riptutorial`.
 - `GET /api/jobs/{job_id}` polls an asynchronous job. Output fields are bounded
@@ -63,6 +67,10 @@ Test jobs may select the default private web build directory or an existing
 top-level `cmake-build-*` directory such as a CLion build. A test run through a
 stage uses `through: true`. Only one job or evidence write may be active at a time.
 Jobs have a six-hour ceiling and terminate their process group on timeout.
+
+`POST /api/hints` accepts `{"stage": "04", "level": 1}` (`level` 1 to 3) and
+records that a hint was revealed. It returns 201 and is counted in
+`/api/stats`; it does not require, and never blocks, a job.
 
 `POST /api/evidence` accepts `stage`, `category` (`review` or `client`), and either
 `text` or a project-relative `evidence_path`. Evidence must contain at least 40

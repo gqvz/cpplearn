@@ -9,15 +9,25 @@ import unittest
 from unittest.mock import patch
 
 ROOT = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(ROOT / "tools"))
-import course_cli as cli
-from check_lab import run_cases
+sys.path.insert(0, str(ROOT))
+from blocksmith import core as cli
+from blocksmith.check_lab import run_cases
 wire_spec = importlib.util.spec_from_file_location("blocksmith_wire", ROOT / "tests/wire.py")
 wire = importlib.util.module_from_spec(wire_spec)
 wire_spec.loader.exec_module(wire)
 
 
 class InventoryTests(unittest.TestCase):
+    def test_generated_crosswalk_lives_outside_the_lesson_file(self):
+        stage = cli.get_stage("09")
+        lesson = (ROOT / stage["lesson"]).read_text()
+        sources = ROOT / stage["lesson"].replace(".md", ".sources.md")
+        self.assertTrue(sources.is_file())
+        self.assertNotIn("Source identity", lesson)
+        self.assertLess(len(lesson), 20000)
+        self.assertIn("Source identity", cli.lesson_view(stage, include_sources=True))
+        self.assertNotIn("Source identity", cli.lesson_view(stage))
+
     def test_unsupported_calibration_requires_reviewed_analysis(self):
         original = cli.read_json
         calibration = original(ROOT / "course_data/calibration.json")

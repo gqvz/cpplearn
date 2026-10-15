@@ -4,11 +4,11 @@
 directory implements the Minecraft server. Build and run one stage at a time:
 
 ```sh
-../course show 01
-../course test 01
+cmake -S .. -B ../build && cmake --build ../build -j
+ctest --test-dir ../build -R lab_01 --output-on-failure
 ```
 
-Run those commands from here, or use `./course` from the repository root. Each
+Or open the workspace (`python3 -m blocksmith` from the repository root) and run the stage there. Each
 lab implements `blocksmith::solve(std::string_view)` and is built separately.
 The runner compares exact returned text, without adding a newline. It launches a
 fresh process per case; do not depend on state across cases. Lab output tests
@@ -37,8 +37,7 @@ execution, and explain the original failure with the standard's rules.
 Write review notes under a location you choose, then use:
 
 ```sh
-../course record-review 14a --evidence /absolute/path/14a-review.md
-../course record-client 66 --evidence /absolute/path/client-session.md
+# in the workspace: stage 14a -> Review evidence, stage 66 -> Real-client evidence
 ```
 
 These record **self-reported** evidence, never an automated or instructor review.

@@ -1,134 +1,115 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#171b19">
+  <meta name="theme-color" content="#08090a">
+  <meta name="color-scheme" content="dark light">
   <meta name="description" content="A local C++ course workspace for building a Minecraft Java server.">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <title>Blocksmith · C++ server course</title>
+  <script>
+    /* Apply the saved theme before first paint to avoid a flash. */
+    try {
+      var t = localStorage.getItem("blocksmith:theme");
+      if (t !== "light" && t !== "dark") t = matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark";
+      document.documentElement.dataset.theme = t;
+    } catch (e) { /* default theme */ }
+  </script>
+  <link rel="stylesheet" href="/css/tokens.css">
+  <link rel="stylesheet" href="/css/components.css">
   <link rel="stylesheet" href="/styles.css">
-  <link rel="stylesheet" href="/vendor/highlight.css">
   <script defer src="/vendor/marked.js"></script>
   <script defer src="/vendor/purify.js"></script>
   <script defer src="/vendor/highlight.js"></script>
-  <script defer src="/app.js"></script>
+  <script type="module" src="/js/main.js"></script>
 </head>
-<body>
-  <a class="skip-link" href="#main-content">Skip to lesson</a>
-  <div class="app-shell">
-    <header class="topbar">
-      <button class="icon-button mobile-menu-button" id="mobile-menu-button" type="button" aria-label="Open course navigation" aria-expanded="false" aria-controls="course-sidebar">
-        <span class="menu-glyph" aria-hidden="true"></span>
+<body class="bs-app">
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <div class="app" id="app">
+    <div class="bs-backdrop bs-backdrop-quiet" aria-hidden="true"></div>
+
+    <header class="topbar bs-above">
+      <button class="bs-btn bs-btn-ghost bs-btn-md bs-btn-icon menu-button" id="menu-button" type="button" aria-label="Open stage list" aria-expanded="false" aria-controls="rail">
+        <svg class="bs-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
       </button>
-      <a class="brand" href="#/stage/01/lesson" aria-label="Blocksmith course home">
-        <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
-        <span class="brand-word">blocksmith<span class="brand-period">.</span></span>
+      <a class="brand-link" href="#/overview" aria-label="Blocksmith course overview">
+        <span class="bs-brand"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3.5" y="3.5" width="11" height="11" rx="3" stroke="currentColor" stroke-width="1.75"/><rect x="9.5" y="9.5" width="11" height="11" rx="3" fill="var(--accent)"/></svg>blocksmith</span>
       </a>
       <span class="topbar-divider" aria-hidden="true"></span>
-      <div class="course-name" id="course-name">C++ server course</div>
-      <div class="topbar-spacer"></div>
-      <button class="global-search-trigger" id="global-search-trigger" type="button" aria-label="Search the course">
-        <span class="search-icon" aria-hidden="true"></span><span>Search stages</span><kbd>/</kbd>
+      <span class="course-name" id="course-name">C++ server course</span>
+      <span class="bs-spacer"></span>
+      <div class="header-progress" id="header-progress" aria-live="off"></div>
+      <button class="bs-search" id="search-trigger" type="button" aria-label="Search stages and actions" aria-keyshortcuts="Control+K Meta+K /">
+        <svg class="bs-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+        <span class="bs-search-label">Search stages</span><kbd class="bs-kbd"><span class="kbd-mod">Ctrl</span> K</kbd>
       </button>
-      <button class="audit-link" id="audit-link" type="button">
-        <span class="audit-dot" aria-hidden="true"></span> Source audit
+      <button class="bs-btn bs-btn-ghost bs-btn-md bs-btn-icon search-icon-button" id="search-icon-button" type="button" aria-label="Search stages and actions">
+        <svg class="bs-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
       </button>
+      <div class="tools-wrap">
+        <button class="bs-btn bs-btn-ghost bs-btn-md" id="tools-button" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="tools-menu">
+          <svg class="bs-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+          <span class="tools-label">Tools</span>
+        </button>
+        <div class="tools-menu" id="tools-menu" hidden>
+          <button class="menu-item" type="button" data-tool="doctor">Run environment doctor</button>
+          <button class="menu-item" type="button" data-tool="cpp23">Check C++23 support</button>
+          <button class="menu-item" type="button" data-tool="audit">Run source audit</button>
+          <hr>
+          <a class="menu-item" id="audit-link" href="#/audit/learncpp">Source coverage audit</a>
+          <a class="menu-item" href="#/documents">Course documents</a>
+          <a class="menu-item" href="#/overview">Course overview</a>
+          <hr>
+          <button class="menu-item" type="button" data-tool="refresh">Refresh course data</button>
+        </div>
+      </div>
+      <button class="bs-btn bs-btn-ghost bs-btn-md bs-btn-icon" id="theme-toggle" type="button" aria-label="Switch theme"></button>
     </header>
 
-    <div class="workspace">
-      <div class="drawer-scrim" id="drawer-scrim" hidden></div>
-      <aside class="course-sidebar" id="course-sidebar" aria-label="Course navigation">
-        <div class="sidebar-head">
-          <div class="eyebrow">Learning path</div>
-          <div class="sidebar-title-row"><h1>Course stages</h1><span class="stage-total" id="stage-total">80</span></div>
-          <label class="sidebar-search">
-            <span class="search-icon" aria-hidden="true"></span>
-            <input id="stage-search" type="search" placeholder="Find a stage or topic" autocomplete="off" aria-label="Search stages and topics">
-            <kbd>⌘ K</kbd>
+    <div class="workspace bs-above">
+      <div class="scrim" id="scrim" aria-hidden="true"></div>
+      <nav class="rail" id="rail" aria-label="Course stages">
+        <div class="rail-search">
+          <label class="bs-input-wrap">
+            <svg class="bs-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+            <input class="bs-input" id="stage-search" type="search" placeholder="Find a stage or topic" autocomplete="off" aria-label="Filter stages by number, title or topic">
           </label>
-          <div class="path-progress" aria-label="Current validation progress">
-            <div class="path-progress-line"><span id="path-progress-label">Loading progress…</span><span id="path-progress-count">—</span></div>
-            <div class="progress-track" aria-hidden="true"><span id="path-progress-bar"></span></div>
-          </div>
         </div>
-        <nav class="stage-tree" id="stage-tree" aria-label="Stages">
-          <div class="loading-state small"><span class="spinner" aria-hidden="true"></span> Loading course…</div>
-        </nav>
-        <div class="sidebar-footer">
-          <span class="local-indicator" aria-hidden="true"></span>
-          <span>Local workspace</span>
-          <button class="text-button" id="refresh-data" type="button">Refresh</button>
-        </div>
-      </aside>
+        <div class="rail-list" id="stage-tree"></div>
+      </nav>
 
-      <main class="main-column" id="main-content" tabindex="-1">
-        <div class="mobile-stage-context" id="mobile-stage-context"></div>
-        <section class="content-view" id="stage-view" aria-live="polite">
-          <div class="loading-page"><span class="spinner" aria-hidden="true"></span><p>Loading your course…</p></div>
-        </section>
-        <section class="content-view audit-view" id="audit-view" hidden></section>
+      <main class="main" id="main-content" tabindex="-1">
+        <div class="view" id="view"></div>
+        <div class="bs-runbar runbar" id="runbar" role="region" aria-label="Run checks" hidden></div>
       </main>
 
-      <aside class="context-panel" aria-label="Stage checks and evidence">
-        <div class="context-head">
-          <div><div class="eyebrow">Stage workspace</div><h2 id="context-stage-title">—</h2></div>
-          <span class="context-stage-id" id="context-stage-id">—</span>
-        </div>
-        <div class="build-setting">
-          <label for="build-dir">Build directory</label>
-          <select id="build-dir" disabled><option>Loading…</option></select>
-          <div class="field-note" id="build-dir-note">The course keeps generated files in a separate build folder.</div>
-        </div>
-        <div class="run-actions">
-          <button class="button button-primary run-button" id="run-stage" type="button" disabled>
-            <span class="play-glyph" aria-hidden="true"></span><span>Test this stage</span>
+      <aside class="results-panel" id="results-panel" aria-label="Results" tabindex="-1">
+        <div class="results-head">
+          <h2 class="results-title">Results</h2>
+          <div id="results-seg"></div>
+          <button class="bs-btn bs-btn-ghost bs-btn-md bs-btn-icon results-close" id="results-close" type="button" aria-label="Close results">
+            <svg class="bs-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
           </button>
-          <button class="button button-secondary" id="run-through" type="button" disabled>Test through stage</button>
         </div>
-        <div class="job-status" id="job-status" role="status" aria-live="polite" hidden></div>
-        <button class="button button-secondary cancel-job" id="cancel-job" type="button" hidden>Cancel running job</button>
-        <div class="check-summary-heading"><h3>Validation</h3><span id="validation-freshness" class="freshness-label">Current status</span></div>
-        <div class="check-list" id="check-list"><div class="loading-state small">Waiting for course status</div></div>
-        <details class="tool-actions">
-          <summary>Course tools <span class="chevron" aria-hidden="true"></span></summary>
-          <div class="tool-buttons">
-            <button class="button button-secondary" id="run-doctor" type="button">Run doctor</button>
-            <button class="button button-secondary" id="run-modernization" type="button">Check C++23 support</button>
-            <button class="button button-secondary" id="run-audit" type="button">Run source audit</button>
-          </div>
-          <details class="document-index" id="document-index" hidden>
-            <summary>Browse course documents</summary>
-            <label class="document-filter-label" for="document-filter">Search files</label>
-            <input class="filter-input" id="document-filter" type="search" placeholder="Search docs and protocol data">
-            <div class="document-index-list" id="document-index-list"></div>
-          </details>
-        </details>
-        <section class="job-output-section" id="job-output-section" hidden>
-          <div class="output-heading"><h3>Run output</h3><button class="text-button" id="clear-output" type="button">Clear</button></div>
-          <div class="job-result-summary" id="job-result-summary"></div>
-          <details class="output-details" open>
-            <summary>Console output</summary>
-            <pre id="job-console"><code></code></pre>
-          </details>
-          <div class="job-cases" id="job-cases"></div>
-        </section>
-        <div class="project-location" id="project-location" hidden>
-          <div class="eyebrow">Open in your IDE</div>
-          <p>Keep C++ editing in CLion. Copy a project or learner file path from the lesson.</p>
-          <button class="text-button" id="copy-project-path" type="button">Copy project path</button>
-        </div>
+        <div class="results-body" id="results-body"></div>
       </aside>
     </div>
   </div>
 
-  <dialog class="search-dialog" id="search-dialog" aria-labelledby="search-dialog-title">
-    <div class="search-dialog-head"><h2 id="search-dialog-title">Search the course</h2><button class="icon-button" id="close-search" type="button" aria-label="Close search">×</button></div>
-    <label class="dialog-search"><span class="search-icon" aria-hidden="true"></span><input id="global-search" type="search" placeholder="Stage, concept, or reading title" autocomplete="off"><kbd>Esc</kbd></label>
-    <div class="search-results" id="search-results"><p class="muted">Search by stage number, topic, or lesson title.</p></div>
-    <div class="search-dialog-foot"><span>Use ↑ ↓ to move · Enter to open</span><span>Esc to close</span></div>
+  <dialog class="palette-dialog" id="palette-dialog" aria-label="Search stages and actions">
+    <div class="bs-palette">
+      <div class="bs-palette-input">
+        <svg class="bs-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+        <input id="palette-input" type="search" placeholder="Search stages, readings and actions" autocomplete="off" role="combobox" aria-expanded="true" aria-controls="palette-list" aria-label="Search stages, readings and actions">
+      </div>
+      <div class="bs-palette-list" id="palette-list" role="listbox" aria-label="Results"></div>
+      <div class="bs-palette-foot"><span><kbd class="bs-kbd">↑</kbd><kbd class="bs-kbd">↓</kbd> move</span><span><kbd class="bs-kbd">Enter</kbd> open</span><span><kbd class="bs-kbd">Esc</kbd> close</span></div>
+    </div>
   </dialog>
 
-  <div class="toast-region" id="toast-region" aria-live="polite" aria-atomic="true"></div>
+  <div class="toast-region" id="toast-region"></div>
+  <div class="bs-sr" id="live-region" role="status" aria-live="polite" aria-atomic="true"></div>
+  <noscript><p class="pad">The course workspace needs JavaScript. Start it with python3 -m blocksmith.</p></noscript>
 </body>
 </html>

@@ -73,8 +73,8 @@ def evidence_indexes(stage: dict):
 
 
 def render_stage(sid: str, stage: dict, refs: list[tuple[dict, dict]]) -> str:
-    out = [START, "### Generated source-objective crosswalk", "",
-           "Each row is an authored source objective assigned to this teaching or application stage. Frozen metadata and evidence are repeated here so the lesson is independently auditable; broader concept reconciliation is tracked separately.", ""]
+    out = [START, "### Source reading objectives", "",
+           "Each row is a source objective assigned to this teaching or application stage, with its frozen metadata. Practice and reflection prompts are optional study aids; the stage's own exercises are what complete it.", ""]
     if not refs:
         out += ["No source objectives are currently assigned to this stage in the frozen ledgers.", ""]
     ex_by_id, rev_by_id = evidence_indexes(stage)
@@ -87,9 +87,6 @@ def render_stage(sid: str, stage: dict, refs: list[tuple[dict, dict]]) -> str:
             loc = f"[{md(label)}]({url})"
             metadata = (f"URL: `{md(url)}`; retrieved `{md(entry.get('retrieved_at'))}`; "
                         f"body SHA-256 `{md(entry.get('content_sha256'))}`")
-            basis = entry.get("hash_basis")
-            if basis:
-                metadata += f". Hash basis: {md(basis)}"
             page = "LearnCpp"
         else:
             page_no = obj.get("source_evidence", {}).get("pdf_page", entry.get("pdf_page"))
@@ -111,27 +108,17 @@ def render_stage(sid: str, stage: dict, refs: list[tuple[dict, dict]]) -> str:
             out.append(f"- **Version qualification/correction:** {md(correction)}")
         if obj.get("duplicates"):
             out.append(f"- **Duplicate relationship:** {md('; '.join(map(str, obj['duplicates'])))}")
-        exercise_ids = obj.get("exercises", [])
-        check_ids = obj.get("checks", [])
-        review_ids = obj.get("review_evidence", [])
-        for eid in exercise_ids:
+        for eid in obj.get("exercises", []):
             item = ex_by_id.get(eid, {})
-            desc = item.get("description") or obj.get("exercise")
-            if desc:
-                out.append(f"- **Required exercise `{md(eid)}`:** {md(desc)}")
-            else:
-                out.append(f"- **Required exercise:** `{md(eid)}`")
-        if check_ids:
-            out.append("- **Automated checks:** " + ", ".join(f"`{md(x)}`" for x in check_ids))
-        for rid in review_ids:
-            review = rev_by_id.get(rid, {})
-            prompt = review.get("prompt") or obj.get("required_review_evidence")
-            if prompt:
-                out.append(f"- **Required review `{md(rid)}`:** {md(prompt)}")
-            else:
-                out.append(f"- **Required review evidence:** `{md(rid)}`")
-        if obj.get("required_review_evidence") and not review_ids:
-            out.append(f"- **Required review evidence:** {md(obj['required_review_evidence'])}")
+            desc = item.get("description")
+            out.append(f"- **Stage exercise `{md(eid)}`:** {md(desc)}" if desc
+                       else f"- **Stage exercise:** `{md(eid)}`")
+        if obj.get("checks"):
+            out.append("- **Automated checks:** " + ", ".join(f"`{md(x)}`" for x in obj["checks"]))
+        for text in obj.get("practice", []):
+            out.append(f"- **Practice prompt (optional):** {md(text)}")
+        for text in obj.get("reflection", []):
+            out.append(f"- **Reflection (optional):** {md(text)}")
         teach_path = obj.get("teaching_evidence")
         if teach_path:
             out.append(f"- **Primary teaching evidence:** {rel_link(teach_path, teach_path)}; [stage lesson](./{sid}.md).")
@@ -221,18 +208,23 @@ def main() -> int:
         sid = stage["id"]
         lesson_path = ROOT / stage["lesson"]
         old = lesson_path.read_text(encoding="utf-8")
-        new = replace_marked(clean_stale(old, stage), render_stage(sid, stage, refs.get(sid, [])))
-        if new != old:
-            changed.append((stage, lesson_path, new))
+        generated = render_stage(sid, stage, refs.get(sid, []))
+        new = replace_marked(clean_stale(old, stage), START + "\n" + END)
+        sources_path = lesson_path.with_name(f"{lesson_path.stem}.sources.md")
+        sources_old = sources_path.read_text(encoding="utf-8") if sources_path.is_file() else ""
+        sources_new = generated.replace(START, "").replace(END, "").strip() + "\n"
+        if new != old or sources_new != sources_old:
+            changed.append((stage, lesson_path, new, sources_path, sources_new))
     if args.check:
         if changed:
-            print(f"stale generated readings in {len(changed)} lesson(s): " + ", ".join(s["id"] for s, _, _ in changed))
+            print(f"stale generated readings in {len(changed)} lesson(s): " + ", ".join(s["id"] for s, *_ in changed))
             return 1
         print("all 80 generated reading sections are current")
         return 0
     refreshed = []
-    for stage, path, new in changed:
+    for stage, path, new, sources_path, sources_new in changed:
         path.write_text(new, encoding="utf-8")
+        sources_path.write_text(sources_new, encoding="utf-8")
         record = review_by_stage.get(stage["id"])
         if record is not None:
             record["lesson_sha256"] = hashlib.sha256(new.encode("utf-8")).hexdigest()

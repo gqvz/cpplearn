@@ -1,0 +1,120 @@
+/* Blocksmith — generated from tokens.json */
+:root, [data-theme="dark"] {
+  --background: #08090a;
+  --surface: #0d0e10;
+  --surface-raised: #141519;
+  --surface-muted: #1b1c21;
+  --surface-sunken: #050506;
+  --foreground: #f4f5f6;
+  --text-secondary: #a5a8b0;
+  --text-muted: #858993;
+  --border: rgba(255, 255, 255, 0.08);
+  --border-subtle: rgba(255, 255, 255, 0.05);
+  --border-strong: rgba(255, 255, 255, 0.14);
+  --border-control: rgba(255, 255, 255, 0.36);
+  --accent: #b9a8ff;
+  --accent-strong: #d6ccff;
+  --accent-subtle: rgba(185, 168, 255, 0.14);
+  --on-accent: #0b0814;
+  --focus: var(--accent-strong);
+  --success: #46d8c0;
+  --success-subtle: rgba(70, 216, 192, 0.14);
+  --warning: #f2c14e;
+  --warning-subtle: rgba(242, 193, 78, 0.14);
+  --danger: #ff7b7b;
+  --danger-subtle: rgba(255, 123, 123, 0.14);
+  --info: #6aaeff;
+  --info-subtle: rgba(106, 174, 255, 0.14);
+  --series-1: var(--accent);
+  --series-2: var(--success);
+  --series-3: var(--warning);
+  --series-4: var(--info);
+  --code-keyword: #c6b6ff;
+  --code-type: #7fc8ff;
+  --code-string: #86e0b8;
+  --code-number: #f2c14e;
+  --code-function: #ff9d8a;
+  --code-comment: var(--text-muted);
+  --glow: rgba(185, 168, 255, 0.16);
+  --grid-line: rgba(255, 255, 255, 0.04);
+  --shadow-rim: inset 0 1px 0 rgba(255, 255, 255, 0.05);
+  --shadow-raised: 0 1px 0 rgba(255, 255, 255, 0.05) inset, 0 8px 24px rgba(0, 0, 0, 0.35);
+  --shadow-floating: 0 0 0 1px rgba(255, 255, 255, 0.08), 0 24px 64px rgba(0, 0, 0, 0.6);
+  color-scheme: dark;
+}
+[data-theme="light"] {
+  --background: #f5f5f6;
+  --surface: #ffffff;
+  --surface-raised: #ffffff;
+  --surface-muted: #ebebed;
+  --surface-sunken: #f0f0f2;
+  --foreground: #0b0b0d;
+  --text-secondary: #44474f;
+  --text-muted: #62656d;
+  --border: rgba(11, 11, 13, 0.10);
+  --border-subtle: rgba(11, 11, 13, 0.06);
+  --border-strong: rgba(11, 11, 13, 0.20);
+  --border-control: rgba(11, 11, 13, 0.46);
+  --accent: #5640d4;
+  --accent-strong: #3e2aa8;
+  --accent-subtle: rgba(86, 64, 212, 0.10);
+  --on-accent: #ffffff;
+  --focus: var(--accent-strong);
+  --success: #0a7667;
+  --success-subtle: rgba(10, 118, 103, 0.10);
+  --warning: #8a5a00;
+  --warning-subtle: rgba(138, 90, 0, 0.10);
+  --danger: #c4262e;
+  --danger-subtle: rgba(196, 38, 46, 0.10);
+  --info: #1457c2;
+  --info-subtle: rgba(20, 87, 194, 0.10);
+  --series-1: var(--accent);
+  --series-2: var(--success);
+  --series-3: var(--warning);
+  --series-4: var(--info);
+  --code-keyword: #5640d4;
+  --code-type: #1457c2;
+  --code-string: #0a7667;
+  --code-number: #8a5a00;
+  --code-function: #b3361f;
+  --code-comment: var(--text-muted);
+  --glow: rgba(86, 64, 212, 0.10);
+  --grid-line: rgba(11, 11, 13, 0.05);
+  --shadow-rim: inset 0 1px 0 rgba(255, 255, 255, 0.9);
+  --shadow-raised: 0 1px 0 rgba(255, 255, 255, 0.9) inset, 0 8px 24px rgba(11, 11, 13, 0.08);
+  --shadow-floating: 0 0 0 1px rgba(11, 11, 13, 0.10), 0 24px 64px rgba(11, 11, 13, 0.18);
+  color-scheme: light;
+}
+:root {
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-12: 48px;
+  --space-16: 64px;
+  --space-24: 96px;
+  --radius-xs: 4px;
+  --radius-control: 8px;
+  --radius-panel: 12px;
+  --radius-surface: 16px;
+  --radius-pill: 9999px;
+  --control-sm: 28px;
+  --control-md: 32px;
+  --control-lg: 40px;
+  --control-touch: 44px;
+  --font-sans: Geist, ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: "Geist Mono", ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+}
+.display { font-family: var(--font-sans); font-size: 52px; line-height: 56px; font-weight: 500; letter-spacing: -0.035em; }
+.title { font-family: var(--font-sans); font-size: 32px; line-height: 38px; font-weight: 500; letter-spacing: -0.03em; }
+.heading { font-family: var(--font-sans); font-size: 20px; line-height: 28px; font-weight: 500; letter-spacing: -0.02em; }
+.subheading { font-family: var(--font-sans); font-size: 16px; line-height: 24px; font-weight: 500; letter-spacing: -0.01em; }
+.reading { font-family: var(--font-sans); font-size: 16px; line-height: 26px; font-weight: 400; letter-spacing: -0.005em; }
+.ui { font-family: var(--font-sans); font-size: 14px; line-height: 20px; font-weight: 400; letter-spacing: -0.005em; }
+.ui-medium { font-family: var(--font-sans); font-size: 14px; line-height: 20px; font-weight: 500; letter-spacing: -0.005em; }
+.ui-sm { font-family: var(--font-sans); font-size: 13px; line-height: 18px; font-weight: 400; }
+.caption { font-family: var(--font-sans); font-size: 12px; line-height: 16px; font-weight: 400; }
+.code { font-family: var(--font-mono); font-size: 13px; line-height: 20px; font-weight: 400; }
+.code-sm { font-family: var(--font-mono); font-size: 12px; line-height: 18px; font-weight: 400; }

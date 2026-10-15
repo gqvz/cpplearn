@@ -1,0 +1,528 @@
+{
+ "33": [
+  {
+   "name": "33.extra1",
+   "input": "glass,glass,air"
+  },
+  {
+   "name": "33.extra2",
+   "input": "air"
+  },
+  {
+   "name": "33.extra3",
+   "input": "dirt,glass,stone,air,air,dirt,stone,glass,air,dirt"
+  },
+  {
+   "name": "33.extra4",
+   "input": ""
+  },
+  {
+   "name": "33.extra5",
+   "input": "Air"
+  },
+  {
+   "name": "33.extra6",
+   "input": "air,,dirt"
+  }
+ ],
+ "34": [
+  {
+   "name": "34.extra1",
+   "input": "subscribe 3 subscribe 1 subscribe 2 emit"
+  },
+  {
+   "name": "34.extra2",
+   "input": "subscribe 1 emit unsubscribe 1 emit subscribe 1 emit"
+  },
+  {
+   "name": "34.extra3",
+   "input": "subscribe 10 subscribe 9 emit",
+   "notes": "reference sorts IDs as strings (10,9); 'unsubscribe' of unknown ID is accepted silently; non-numeric IDs accepted"
+  },
+  {
+   "name": "34.extra4",
+   "input": "unsubscribe 1 emit"
+  },
+  {
+   "name": "34.extra5",
+   "input": "subscribe 1 emit emit unsubscribe 2 emit"
+  },
+  {
+   "name": "34.extra6",
+   "input": "subscribe"
+  }
+ ],
+ "35": [
+  {
+   "name": "35.extra1",
+   "input": "make stone 1 make dirt 2 clone 1 3 clone 2 4"
+  },
+  {
+   "name": "35.extra2",
+   "input": "make stone 1 clone 1 2 clone 2 3 drop 1 drop 3"
+  },
+  {
+   "name": "35.extra3",
+   "input": "make stone 10 make dirt 9",
+   "notes": "reference sorts IDs lexically (10,9)"
+  },
+  {
+   "name": "35.extra4",
+   "input": "make glass 1"
+  },
+  {
+   "name": "35.extra5",
+   "input": "make stone 1 clone 1 1"
+  },
+  {
+   "name": "35.extra6",
+   "input": "make stone 1 drop 1 clone 1 2"
+  }
+ ],
+ "36": [
+  {
+   "name": "36.extra1",
+   "input": "1 1 1 1 2 2 2 2"
+  },
+  {
+   "name": "36.extra2",
+   "input": "2147483646 -2147483647 1 1"
+  },
+  {
+   "name": "36.extra3",
+   "input": "5 5 -5 -5"
+  },
+  {
+   "name": "36.extra4",
+   "input": "1 2 3"
+  },
+  {
+   "name": "36.extra5",
+   "input": "-2147483648 0 -1 0"
+  },
+  {
+   "name": "36.extra6",
+   "input": ""
+  }
+ ],
+ "36a": [
+  {
+   "name": "36a.extra1",
+   "input": "-3 4"
+  },
+  {
+   "name": "36a.extra2",
+   "input": "2147483646 1"
+  },
+  {
+   "name": "36a.extra3",
+   "input": "2147483646 2"
+  },
+  {
+   "name": "36a.extra4",
+   "input": "10 -1"
+  },
+  {
+   "name": "36a.extra5",
+   "input": "5 0"
+  },
+  {
+   "name": "36a.extra6",
+   "input": "-2147483648 2"
+  }
+ ],
+ "37": [
+  {
+   "name": "37.extra1",
+   "input": "1 1 1 1 1 1 1 1"
+  },
+  {
+   "name": "37.extra2",
+   "input": "1 2 4 8 8 4 2 1"
+  },
+  {
+   "name": "37.extra3",
+   "input": "",
+   "notes": "reference outputs 0 for empty input"
+  },
+  {
+   "name": "37.extra4",
+   "input": "16"
+  },
+  {
+   "name": "37.extra5",
+   "input": "  8\n8  "
+  },
+  {
+   "name": "37.extra6",
+   "input": "1 x"
+  }
+ ],
+ "38": [
+  {
+   "name": "38.extra1",
+   "input": "A,a",
+   "notes": "names are case-sensitive; whitespace inside names is kept verbatim by reference"
+  },
+  {
+   "name": "38.extra2",
+   "input": "save,load,chat,quit,help,join,ping"
+  },
+  {
+   "name": "38.extra3",
+   "input": "a,,b"
+  },
+  {
+   "name": "38.extra4",
+   "input": "a,b,a"
+  },
+  {
+   "name": "38.extra5",
+   "input": "a,"
+  },
+  {
+   "name": "38.extra6",
+   "input": "x1,x2,x10"
+  }
+ ],
+ "39": [
+  {
+   "name": "39.extra1",
+   "input": "1 1 1"
+  },
+  {
+   "name": "39.extra2",
+   "input": "4294967295 4294967297"
+  },
+  {
+   "name": "39.extra3",
+   "input": "4294967296 4294967296"
+  },
+  {
+   "name": "39.extra4",
+   "input": "18446744073709551615 1"
+  },
+  {
+   "name": "39.extra5",
+   "input": "3 6148914691236517206"
+  },
+  {
+   "name": "39.extra6",
+   "input": "1 0"
+  }
+ ],
+ "40": [
+  {
+   "name": "40.extra1",
+   "input": "0 0"
+  },
+  {
+   "name": "40.extra2",
+   "input": "0 1"
+  },
+  {
+   "name": "40.extra3",
+   "input": "2147483648 1"
+  },
+  {
+   "name": "40.extra4",
+   "input": "18446744073709551615 18446744073709551615"
+  },
+  {
+   "name": "40.extra5",
+   "input": "1 1 1"
+  },
+  {
+   "name": "40.extra6",
+   "input": "7"
+  }
+ ],
+ "40a": [
+  {
+   "name": "40a.extra1",
+   "input": "int 1 string -1 double 0"
+  },
+  {
+   "name": "40a.extra2",
+   "input": "int 1 pointer 2"
+  },
+  {
+   "name": "40a.extra3",
+   "input": "double -3"
+  },
+  {
+   "name": "40a.extra4",
+   "input": "float 1"
+  },
+  {
+   "name": "40a.extra5",
+   "input": "int 99999999999"
+  },
+  {
+   "name": "40a.extra6",
+   "input": "int x",
+   "notes": "reference outputs rejected (not error) for non-numeric count"
+  }
+ ],
+ "41": [
+  {
+   "name": "41.extra1",
+   "input": "int,float,string,bytes"
+  },
+  {
+   "name": "41.extra2",
+   "input": "bytes,bytes"
+  },
+  {
+   "name": "41.extra3",
+   "input": "string,float,bytes,int,int"
+  },
+  {
+   "name": "41.extra4",
+   "input": ""
+  },
+  {
+   "name": "41.extra5",
+   "input": "int,"
+  },
+  {
+   "name": "41.extra6",
+   "input": "Int"
+  }
+ ],
+ "42": [
+  {
+   "name": "42.extra1",
+   "input": "u16 2 u16 1"
+  },
+  {
+   "name": "42.extra2",
+   "input": "u32 4 u32 8 u32 2"
+  },
+  {
+   "name": "42.extra3",
+   "input": "u8 1 u16 2 u32 4 u64 8"
+  },
+  {
+   "name": "42.extra4",
+   "input": "u32 4 u8 1 u16 2 u64 8 u8 8 u16 4 u32 2 u64 1"
+  },
+  {
+   "name": "42.extra5",
+   "input": "i32 4",
+   "notes": "reference outputs no (not error) for unknown type name"
+  },
+  {
+   "name": "42.extra6",
+   "input": "u8"
+  }
+ ],
+ "43": [
+  {
+   "name": "43.extra1",
+   "input": "-1 -1 -1"
+  },
+  {
+   "name": "43.extra2",
+   "input": "2147483647 2147483647 2147483647 2147483647"
+  },
+  {
+   "name": "43.extra3",
+   "input": "-2147483648 -2147483648"
+  },
+  {
+   "name": "43.extra4",
+   "input": "2147483647 -2147483648"
+  },
+  {
+   "name": "43.extra5",
+   "input": "-2147483649"
+  },
+  {
+   "name": "43.extra6",
+   "input": "1 2 x"
+  }
+ ],
+ "43a": [
+  {
+   "name": "43a.extra1",
+   "input": "string"
+  },
+  {
+   "name": "43a.extra2",
+   "input": "int int int int int"
+  },
+  {
+   "name": "43a.extra3",
+   "input": "double double string int string double"
+  },
+  {
+   "name": "43a.extra4",
+   "input": "int int double double string string int"
+  },
+  {
+   "name": "43a.extra5",
+   "input": "Int"
+  },
+  {
+   "name": "43a.extra6",
+   "input": "string string bool"
+  }
+ ],
+ "44": [
+  {
+   "name": "44.extra1",
+   "input": "R L R L"
+  },
+  {
+   "name": "44.extra2",
+   "input": "L L"
+  },
+  {
+   "name": "44.extra3",
+   "input": "L R X"
+  },
+  {
+   "name": "44.extra4",
+   "input": ""
+  },
+  {
+   "name": "44.extra5",
+   "input": "  R\nL "
+  },
+  {
+   "name": "44.extra6",
+   "input": "l"
+  }
+ ],
+ "45": [
+  {
+   "name": "45.extra1",
+   "input": "stone,stone"
+  },
+  {
+   "name": "45.extra2",
+   "input": "dirt,glass,stone"
+  },
+  {
+   "name": "45.extra3",
+   "input": "glass,glass,glass"
+  },
+  {
+   "name": "45.extra4",
+   "input": "glass,dirt,glass,dirt,stone,stone,glass"
+  },
+  {
+   "name": "45.extra5",
+   "input": "air"
+  },
+  {
+   "name": "45.extra6",
+   "input": "stone,"
+  }
+ ],
+ "46": [
+  {
+   "name": "46.extra1",
+   "input": "T&F|T&T"
+  },
+  {
+   "name": "46.extra2",
+   "input": "(T|F)&F"
+  },
+  {
+   "name": "46.extra3",
+   "input": "!!!F"
+  },
+  {
+   "name": "46.extra4",
+   "input": "!(!(!(T)))"
+  },
+  {
+   "name": "46.extra5",
+   "input": "T&&T"
+  },
+  {
+   "name": "46.extra6",
+   "input": "T)"
+  }
+ ],
+ "47": [
+  {
+   "name": "47.extra1",
+   "input": "start join start join"
+  },
+  {
+   "name": "47.extra2",
+   "input": "start start join"
+  },
+  {
+   "name": "47.extra3",
+   "input": "join start"
+  },
+  {
+   "name": "47.extra4",
+   "input": "start join join"
+  },
+  {
+   "name": "47.extra5",
+   "input": ""
+  },
+  {
+   "name": "47.extra6",
+   "input": "start  join\n"
+  }
+ ],
+ "48": [
+  {
+   "name": "48.extra1",
+   "input": "push push pop push"
+  },
+  {
+   "name": "48.extra2",
+   "input": "push pop push pop push pop"
+  },
+  {
+   "name": "48.extra3",
+   "input": "push close pop"
+  },
+  {
+   "name": "48.extra4",
+   "input": "close close"
+  },
+  {
+   "name": "48.extra5",
+   "input": "push close push"
+  },
+  {
+   "name": "48.extra6",
+   "input": ""
+  }
+ ],
+ "49": [
+  {
+   "name": "49.extra1",
+   "input": "3 3 3 1 1 2 2 2"
+  },
+  {
+   "name": "49.extra2",
+   "input": "1 3 2 3 1"
+  },
+  {
+   "name": "49.extra3",
+   "input": "7 7 1 1"
+  },
+  {
+   "name": "49.extra4",
+   "input": "0 0"
+  },
+  {
+   "name": "49.extra5",
+   "input": "10 9 8 7 6 5 4 3 2 1"
+  },
+  {
+   "name": "49.extra6",
+   "input": "1 x"
+  }
+ ]
+}

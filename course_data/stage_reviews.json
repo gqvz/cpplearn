@@ -7,10 +7,10 @@
       "reviewed_at": "2026-10-07",
       "reviewer": "lesson-authoring agent",
       "lesson": "course_data/lessons/01.md",
-      "lesson_sha256": "aed605c1cc40d019e60778b94a8d577290afc00aa410c4966697d54ab0024afc",
+      "lesson_sha256": "ef24784ecc45015f296cab8dafcb6c527dcd24bd581242a51b4256b33cdae2e4",
       "method": "Original explanation, server application, observable contract, boundary cases, automated companion contract, hints, and review tasks. Source inventory evidence was checked separately; this record does not claim server/client acceptance or full stage completion.",
       "limitations": "frozen inventory evidence available; displayed refs are refreshed separately from lesson-body review",
-      "generated_refreshed_at": "2026-10-07",
+      "generated_refreshed_at": "2026-10-15",
       "generated_refresh_method": "Refreshed only the BLOCKSMITH_SOURCE_SYNC section from frozen LearnCpp and RIP Tutorial objective ledgers; preserved the authored lesson body and original technical review method."
     },
     {
@@ -19,10 +19,10 @@
       "reviewed_at": "2026-10-07",
       "reviewer": "lesson-authoring agent",
       "lesson": "course_data/lessons/02.md",
-      "lesson_sha256": "47ec378da7e9df8b07ea90ac8533caf21d772b6a4ea4ca039419ecd5b66390a5",
+      "lesson_sha256": "d88aa9ef52077582cf603f775a9ded82e7466b48974aeb5519c81b75439b3756",
       "method": "Original explanation, server application, observable contract, boundary cases, automated companion contract, hints, and review tasks. Source inventory evidence was checked separately; this record does not claim server/client acceptance or full stage completion.",
       "limitations": "frozen inventory evidence available; displayed refs are refreshed separately from lesson-body review",
-      "generated_refreshed_at": "2026-10-07",
+      "generated_refreshed_at": "2026-10-15",
       "generated_refresh_method": "Refreshed only the BLOCKSMITH_SOURCE_SYNC section from frozen LearnCpp and RIP Tutorial objective ledgers; preserved the authored lesson body and original technical review method."
     },
     {
@@ -31,10 +31,10 @@
       "reviewed_at": "2026-10-07",
       "reviewer": "lesson-authoring agent",
       "lesson": "course_data/lessons/03.md",
-      "lesson_sha256": "e8593ac9f98f21c84080e8de362686bf542fd51448dd605eb5c21a1adcf24ee4",
+      "lesson_sha256": "dc7c7af5f3cf24b3048230644ace79b3d96d2eefd42da32dd7d8516b50183508",
       "method": "Original explanation, server application, observable contract, boundary cases, automated companion contract, hints, and review tasks. Source inventory evidence was checked separately; this record does not claim server/client acceptance or full stage completion.",
       "limitations": "frozen inventory evidence available; displayed refs are refreshed separately from lesson-body review",
-      "generated_refreshed_at": "2026-10-07",
+      "generated_refreshed_at": "2026-10-15",
       "generated_refresh_method": "Refreshed only the BLOCKSMITH_SOURCE_SYNC section from frozen LearnCpp and RIP Tutorial objective ledgers; preserved the authored lesson body and original technical review method."
     },
     {
@@ -43,10 +43,10 @@
       "reviewed_at": "2026-10-07",
       "reviewer": "lesson-authoring agent",
       "lesson": "course_data/lessons/04.md",
-      "lesson_sha256": "add8a7524ee1e0ad575c774a1ff3210c83633b6aad1c48214ab576dd29562b09",
+      "lesson_sha256": "ffb9371279ff794b5c35050e90afaa3ceda76522a7e2c62f53c1ca5c60780306",
       "method": "Original explanation, server application, observable contract, boundary cases, automated companion contract, hints, and review tasks. Source inventory evidence was checked separately; this record does not claim server/client acceptance or full stage completion.",
       "limitations": "frozen inventory evidence available; displayed refs are refreshed separately from lesson-body review",
-      "generated_refreshed_at": "2026-10-07",
+      "generated_refreshed_at": "2026-10-15",
       "generated_refresh_method": "Refreshed only the BLOCKSMITH_SOURCE_SYNC section from frozen LearnCpp and RIP Tutorial objective ledgers; preserved the authored lesson body and original technical review method."
     },
     {
@@ -55,10 +55,10 @@
       "reviewed_at": "2026-10-07",
       "reviewer": "lesson-authoring agent",
       "lesson": "course_data/lessons/05.md",
-      "lesson_sha256": "06beb78fb2cd667c9bfc99fe593b6f21dc07f6d2b77d9879aec13455f9bc40bb",
+      "lesson_sha256": "f0c2ec4a4bc8755eba41d5ebd1e5243e12e5203212ee30e13003eb82bdc0d8e0",
       "method": "Original explanation, server application, observable contract, boundary cases, automated companion contract, hints, and review tasks. Source inventory evidence was checked separately; this record does not claim server/client acceptance or full stage completion.",
       "limitations": "frozen inventory evidence available; displayed refs are refreshed separately from lesson-body review",
-      "generated_refreshed_at": "2026-10-07",
+      "generated_refreshed_at": "2026-10-15",
       "generated_refresh_method": "Refreshed only the BLOCKSMITH_SOURCE_SYNC section from frozen LearnCpp and RIP Tutorial objective ledgers; preserved the authored lesson body and original technical review method."
     },
     {
@@ -67,10 +67,10 @@
       "reviewed_at": "2026-10-07",
       "reviewer": "lesson-authoring agent",
       "lesson": "course_data/lessons/06.md",
-      "lesson_sha256": "236ad40b1e6ce3294d59abd698ed5be4f6ef1f71035290092e8f081cbd886d55",
+      "lesson_sha256": "a9fe1677a09f2a744434fb0c9dbb5105436b45d8c7213e65f52c471b32e7f745",
       "method": "Original explanation, server application, observable contract, boundary cases, automated companion contract, hints, and review tasks. Source inventory evidence was checked separately; this record does not claim server/client acceptance or full stage completion.",
       "limitations": "frozen inventory evidence available; displayed refs are refreshed separately from lesson-body review",
-      "generated_refreshed_at": "2026-10-07",
+      "generated_refreshed_at": "2026-10-15",
       "generated_refresh_method": "Refreshed only the BLOCKSMITH_SOURCE_SYNC section from frozen LearnCpp and RIP Tutorial objective ledgers; preserved the authored lesson body and original technical review method."
     },
     {
@@ -79,10 +79,10 @@
       "reviewed_at": "2026-10-07",
       "reviewer": "lesson-authoring agent",
       "lesson": "course_data/lessons/06a.md",
-      "lesson_sha256": "f39d3018b4d0e8e3d8a8e2108a6609b64933aeea2ed9d9692db66167e0d6b666",
+      "lesson_sha256": "9128e013ff6595016994e2e0c17e575ed9888e27b88bd7239f1cb1df44290d44",
       "method": "Original explanation, server application, observable contract, boundary cases, automated companion contract, hints, and review tasks. Source inventory evidence was checked separately; this record does not claim server/client acceptance or full stage completion.",
       "limitations": "frozen inventory evidence available; displayed refs are refreshed separately from lesson-body review",
-      "generated_refreshed_at": "2026-10-07",
+      "generated_refreshed_at": "2026-10-15",
       "generated_refresh_method": "Refreshed only the BLOCKSMITH_SOURCE_SYNC section from frozen LearnCpp and RIP Tutorial objective ledgers; preserved the authored lesson body and original technical review method."
     },
     {
@@ -91,10 +91,10 @@
       "reviewed_at": "2026-10-07",
       "reviewer": "lesson-authoring agent",
       "lesson": "course_data/lessons/06b.md",
-      "lesson_sha256": "410a17cefdbecc78c5a7ca2783ffb06ba8a63192eb20e2e90e4ef5dbd560da87",
+      "lesson_sha256": "5da064eec96425d4f35159841681cea00e5996b0697b5bcf44ab43aa9baaef78",
       "method": "Original explanation, server application, observable contract, boundary cases, automated companion contract, hints, and review tasks. Source inventory evidence was checked separately; this record does not claim server/client acceptance or full stage completion.",
       "limitations": "frozen inventory evidence available; displayed refs are refreshed separately from lesson-body review",
-      "generated_refreshed_at": "2026-10-07",
+      "generated_refreshed_at": "2026-10-15",
       "generated_refresh_method": "Refreshed only the BLOCKSMITH_SOURCE_SYNC section from frozen LearnCpp and RIP Tutorial objective ledgers; preserved the authored lesson body and original technical review method."
     },
     {
@@ -103,10 +103,10 @@
       "reviewed_at": "2026-10-07",
       "reviewer": "lesson-authoring agent",
       "lesson": "course_data/lessons/07.md",
-      "lesson_sha256": "298e014b971be9c91a86d56ef54e338646b2ae2222970dce6bcb06bde84942ef",
+      "lesson_sha256": "48efdb8d3233921a20c8e85f6511b42a765fea9a98105a7280b259f229eb67eb",
       "method": "Original explanation, server application, observable contract, boundary cases, automated companion contract, hints, and review tasks. Source inventory evidence was checked separately; this record does not claim server/client acceptance or full stage completion.",
       "limitations": "frozen inventory evidence available; displayed refs are refreshed separately from lesson-body review",
-      "generated_refreshed_at": "2026-10-07",
+      "generated_refreshed_at": "2026-10-15",
       "generated_refresh_method": "Refreshed only the BLOCKSMITH_SOURCE_SYNC section from frozen LearnCpp and RIP Tutorial objective ledgers; preserved the authored lesson body and original technical review method."
     },
     {
@@ -115,10 +115,10 @@
       "reviewed_at": "2026-10-07",
       "reviewer": "lesson-authoring agent",
       "lesson": "course_data/lessons/07a.md",
-      "lesson_sha256": "1bb6a4394ce570e460c648c4a16e4b5f584fc664b42d11b9732cc565c0656d0a",
+      "lesson_sha256": "3f28e34b9d293da78b33b3412d7bbf334baea27eccbf0293792edb4a9086a2ab",
       "method": "Original explanation, server application, observable contract, boundary cases, automated companion contract, hints, and review tasks. Source inventory evidence was checked separately; this record does not claim server/client acceptance or full stage completion.",
       "limitations": "frozen inventory evidence available; displayed refs are refreshed separately from lesson-body review",
-      "generated_refreshed_at": "2026-10-07",
+      "generated_refreshed_at": "2026-10-15",
       "generated_refresh_method": "Refreshed only the BLOCKSMITH_SOURCE_SYNC section from frozen LearnCpp and RIP Tutorial objective ledgers; preserved the authored lesson body and original technical review method."
     },
     {
@@ -127,10 +127,10 @@
       "reviewed_at": "2026-10-07",
       "reviewer": "lesson-authoring agent",
       "lesson": "course_data/lessons/08.md",
-      "lesson_sha256": "df733d1da29a7e138dd2b6530f2932dab0f90516060250f37b2a637ac1295d3e",
+      "lesson_sha256": "520d56e6a0f1587507569143cb3c3cabce7f5bb2f81f0802e323920d185e9c99",
       "method": "Original explanation, server application, observable contract, boundary cases, automated companion contract, hints, and review tasks. Source inventory evidence was checked separately; this record does not claim server/client acceptance or full stage completion.",
       "limitations": "frozen inventory evidence available; displayed refs are refreshed separately from lesson-body review",
-      "generated_refreshed_at": "2026-10-07",
+      "generated_refreshed_at": "2026-10-15",
       "generated_refresh_method": "Refreshed only the BLOCKSMITH_SOURCE_SYNC section from frozen LearnCpp and RIP Tutorial objective ledgers; preserved the authored lesson body and original technical review method."
     },
     {
@@ -139,10 +139,10 @@
       "reviewed_at": "2026-10-07",
       "reviewer": "lesson-authoring agent",
       "lesson": "course_data/lessons/09.md",
-      "lesson_sha256": "11e97952844fbe0ada1d74b96a2e6272b116e90519337255ff80609f558f3d12",
+      "lesson_sha256": "f5de419b9e6df72704749172c3e197154575258f2c630e42fd4d8f20a81a936d",
       "method": "Original explanation, server application, observable contract, boundary cases, automated companion contract, hints, and review tasks. Source inventory evidence was checked separately; this record does not claim server/client acceptance or full stage completion.",
       "limitations": "frozen inventory evidence available; displayed refs are refreshed separately from lesson-body review",
-      "generated_refreshed_at": "2026-10-07",
+      "generated_refreshed_at": "2026-10-15",
       "generated_refresh_method": "Refreshed only the BLOCKSMITH_SOURCE_SYNC section from frozen LearnCpp and RIP Tutorial objective ledgers; preserved the authored lesson body and original technical review method."
     },
     {
@@ -151,10 +151,10 @@
       "reviewed_at": "2026-10-07",
       "reviewer": "lesson-authoring agent",
       "lesson": "course_data/lessons/10.md",
-      "lesson_sha256": "23291a4f2238853d6b802208e6fbc2316634c4a467dd9f12ab860f856154da50",
+      "lesson_sha256": "69e0673b0069394a54f607688f8efbadd89dbadda65aee0b68f53ddacf800d03",
       "method": "Original explanation, server application, observable contract, boundary cases, automated companion contract, hints, and review tasks. Source inventory evidence was checked separately; this record does not claim server/client acceptance or full stage completion.",
       "limitations": "frozen inventory evidence available; displayed refs are refreshed separately from lesson-body review",
-      "generated_refreshed_at": "2026-10-07",
+      "generated_refreshed_at": "2026-10-15",
       "generated_refresh_method": "Refreshed only the BLOCKSMITH_SOURCE_SYNC section from frozen LearnCpp and RIP Tutorial objective ledgers; preserved the authored lesson body and original technical review method."
     },
     {
@@ -163,10 +163,10 @@
       "reviewed_at": "2026-10-07",
       "reviewer": "lesson-authoring agent",
       "lesson": "course_data/lessons/11.md",
-      "lesson_sha256": "63b9c9d1d62aa0f00c06f20e92cce50d31dfdf283310fea6a30fc933f335217a",
+      "lesson_sha256": "73ca410ae430bd8213b4bcc83b2f2c57ec6f478f412237781563ff9810336153",
       "method": "Original explanation, server application, observable contract, boundary cases, automated companion contract, hints, and review tasks. Source inventory evidence was checked separately; this record does not claim server/client acceptance or full stage completion.",
       "limitations": "frozen inventory evidence available; displayed refs are refreshed separately from lesson-body review",
-      "generated_refreshed_at": "2026-10-07",
+      "generated_refreshed_at": "2026-10-15",
       "generated_refresh_method": "Refreshed only the BLOCKSMITH_SOURCE_SYNC section from frozen LearnCpp and RIP Tutorial objective ledgers; preserved the authored lesson body and original technical review method."
     },
     {
@@ -175,10 +175,10 @@
       "reviewed_at": "2026-10-07",
       "reviewer": "lesson-authoring agent",
       "lesson": "course_data/lessons/12.md",
-      "lesson_sha256": "3454c2e55f2a18b7770e3ebb6b66dbf8e2ef2569273270ebbedcb8f397af3af4",
+      "lesson_sha256": "3332f926de7d8b0ee6682e0802fb68727bba070afd096ac0714d37898a0845d8",
       "method": "Original explanation, server application, observable contract, boundary cases, automated companion contract, hints, and review tasks. Source inventory evidence was checked separately; this record does not claim server/client acceptance or full stage completion.",
       "limitations": "frozen inventory evidence available; displayed refs are refreshed separately from lesson-body review",
-      "generated_refreshed_at": "2026-10-07",
+      "generated_refreshed_at": "2026-10-15",
       "generated_refresh_method": "Refreshed only the BLOCKSMITH_SOURCE_SYNC section from frozen LearnCpp and RIP Tutorial objective ledgers; preserved the authored lesson body and original technical review method."
     },
     {
@@ -187,10 +187,10 @@
       "reviewed_at": "2026-10-07",
       "reviewer": "lesson-authoring agent",
       "lesson": "course_data/lessons/13.md",
-      "lesson_sha256": "56b1ba132bccb7f4f469e50d73081c96b1cb9ff14adb074994be43d32897045f",
+      "lesson_sha256": "68de9e08e96cecd628b9d963ee673c1c02547cd1b8d487e8ab739fd9322df1fc",
       "method": "Original explanation, server application, observable contract, boundary cases, automated companion contract, hints, and review tasks. Source inventory evidence was checked separately; this record does not claim server/client acceptance or full stage completion.",
       "limitations": "frozen inventory evidence available; displayed refs are refreshed separately from lesson-body review",
-      "generated_refreshed_at": "2026-10-07",
+      "generated_refreshed_at": "2026-10-15",
       "generated_refresh_method": "Refreshed only the BLOCKSMITH_SOURCE_SYNC section from frozen LearnCpp and RIP Tutorial objective ledgers; preserved the authored lesson body and original technical review method.",
       "additional_typed_probe_reviewed_at": "2026-10-07"
     },
@@ -200,10 +200,10 @@
       "reviewed_at": "2026-10-07",
       "reviewer": "lesson-authoring agent",
       "lesson": "course_data/lessons/14.md",
-      "lesson_sha256": "7a6d91a5e4887db15ab4a6d4deaa22eefb3ced60a367f5fb0118ada7118574e6",
+      "lesson_sha256": "f32725efaf4b1b7b2587e950a3d22553881e37c1e85791758413caf6d36f0fc0",
       "method": "Original explanation, server application, observable contract, boundary cases, automated companion contract, hints, and review tasks. Source inventory evidence was checked separately; this record does not claim server/client acceptance or full stage completion.",
       "limitations": "frozen inventory evidence available; displayed refs are refreshed separately from lesson-body review",
-      "generated_refreshed_at": "2026-10-07",
+      "generated_refreshed_at": "2026-10-15",
       "generated_refresh_method": "Refreshed only the BLOCKSMITH_SOURCE_SYNC section from frozen LearnCpp and RIP Tutorial objective ledgers; preserved the authored lesson body and original technical review method."
     },
     {
@@ -212,10 +212,10 @@
       "reviewed_at": "2026-10-07",
       "reviewer": "lesson-authoring agent",
       "lesson": "course_data/lessons/14a.md",
-      "lesson_sha256": "f3de0ae8416ba44b44a951e82220cb8be97bcb51533ea676c1a273bb3296e803",
+      "lesson_sha256": "6bc7b470d34e19578aeb4a60518002917327c6d34f7ae11c3a5de10057314657",
       "method": "Original explanation, server application, observable contract, boundary cases, automated companion contract, hints, and review tasks. Source inventory evidence was checked separately; this record does not claim server/client acceptance or full stage completion.",
       "limitations": "frozen inventory evidence available; displayed refs are refreshed separately from lesson-body review",
-      "generated_refreshed_at": "2026-10-07",
+      "generated_refreshed_at": "2026-10-15",
       "generated_refresh_method": "Refreshed only the BLOCKSMITH_SOURCE_SYNC section from frozen LearnCpp and RIP Tutorial objective ledgers; preserved the authored lesson body and original technical review method."
     },
     {
@@ -224,10 +224,10 @@
       "reviewed_at": "2026-10-07",
       "reviewer": "lesson-authoring agent",
       "lesson": "course_data/lessons/15.md",
-      "lesson_sha256": "6d69fab588338ef1deea80dd1b9fbed68c08be050523809a421085fdc90e4dd7",
+      "lesson_sha256": "bee39ec9b9c36242cd68bfc3528b57b01a603e983e1abd0acaf1e4c4d0059ab9",
       "method": "Original explanation, server application, observable contract, boundary cases, automated companion contract, hints, and review tasks. Source inventory evidence was checked separately; this record does not claim server/client acceptance or full stage completion.",
       "limitations": "frozen inventory evidence available; displayed refs are refreshed separately from lesson-body review",
-      "generated_refreshed_at": "2026-10-07",
+      "generated_refreshed_at": "2026-10-15",
       "generated_refresh_method": "Refreshed only the BLOCKSMITH_SOURCE_SYNC section from frozen LearnCpp and RIP Tutorial objective ledgers; preserved the authored lesson body and original technical review method.",
       "additional_typed_probe_reviewed_at": "2026-10-07"
     },
@@ -237,10 +237,10 @@
       "reviewed_at": "2026-10-07",
       "reviewer": "lesson-authoring agent",
       "lesson": "course_data/lessons/15a.md",
-      "lesson_sha256": "e49851bf550858b61ca0b149eb65419a76291e1d6ba0f783175b9b08d06b9534",
+      "lesson_sha256": "dbb899ee1ceb9960eab9bcda9a0e35c40ea4259eefca49c57ad5e5e31638101b",
       "method": "Original explanation, server application, observable contract, boundary cases, automated companion contract, hints, and review tasks. Source inventory evidence was checked separately; this record does not claim server/client acceptance or full stage completion.",
       "limitations": "frozen inventory evidence available; displayed refs are refreshed separately from lesson-body review",
-      "generated_refreshed_at": "2026-10-07",
+      "generated_refreshed_at": "2026-10-15",
       "generated_refresh_method": "Refreshed only the BLOCKSMITH_SOURCE_SYNC section from frozen LearnCpp and RIP Tutorial objective ledgers; preserved the authored lesson body and original technical review method."
     },
     {
@@ -249,10 +249,10 @@
       "reviewed_at": "2026-10-07",
       "reviewer": "lesson-authoring agent",
       "lesson": "course_data/lessons/16.md",
-      "lesson_sha256": "7a66760467b0013af89076f97cee994a276fc846608946cc444cf7987cce9f12",
+      "lesson_sha256": "028ede31b7494df63aa4e0612d0334d9ab7a7d467e53776cb36fedc7535a43fd",
       "method": "Original explanation, server application, observable contract, boundary cases, automated companion contract, hints, and review tasks. Source inventory evidence was checked separately; this record does not claim server/client acceptance or full stage completion.",
       "limitations": "frozen inventory evidence available; displayed refs are refreshed separately from lesson-body review",
-      "generated_refreshed_at": "2026-10-07",
+      "generated_refreshed_at": "2026-10-15",
       "generated_refresh_method": "Refreshed only the BLOCKSMITH_SOURCE_SYNC section from frozen LearnCpp and RIP Tutorial objective ledgers; preserved the authored lesson body and original technical review method."
     },
     {
@@ -261,10 +261,10 @@
       "reviewed_at": "2026-10-07",
       "reviewer": "lesson-authoring agent",
       "lesson": "course_data/lessons/17.md",
-      "lesson_sha256": "e3bf577c3d90dffbdb6bb24299129f7540c660119af90c0771f9b37dd4f2c4ee",
+      "lesson_sha256": "ea8245426b37321373df03b40a750195bd65da3ee810db01338fb0229dad5e69",
       "method": "Original explanation, server application, observable contract, boundary cases, automated companion contract, hints, and review tasks. Source inventory evidence was checked separately; this record does not claim server/client acceptance or full stage completion.",
       "limitations": "frozen inventory evidence available; displayed refs are refreshed separately from lesson-body review",
-      "generated_refreshed_at": "2026-10-07",
+      "generated_refreshed_at": "2026-10-15",
       "generated_refresh_method": "Refreshed only the BLOCKSMITH_SOURCE_SYNC section from frozen LearnCpp and RIP Tutorial objective ledgers; preserved the authored lesson body and original technical review method."
     },
     {
@@ -273,10 +273,10 @@
       "reviewed_at": "2026-10-07",
       "reviewer": "lesson-authoring agent",
       "lesson": "course_data/lessons/18.md",
-      "lesson_sha256": "604ddc76ae3cd38ffdc6c23c734144e18a43022daab7e7d9b38da0c85b8611bb",
+      "lesson_sha256": "ee2dda1b7e63f72f43df53ead3e5da5cef847a22692268c4b9a84d1b42d5634f",
       "method": "Original explanation, server application, observable contract, boundary cases, automated companion contract, hints, and review tasks. Source inventory evidence was checked separately; this record does not claim server/client acceptance or full stage completion.",
       "limitations": "frozen inventory evidence available; displayed refs are refreshed separately from lesson-body review",
-      "generated_refreshed_at": "2026-10-07",
+      "generated_refreshed_at": "2026-10-15",
       "generated_refresh_method": "Refreshed only the BLOCKSMITH_SOURCE_SYNC section from frozen LearnCpp and RIP Tutorial objective ledgers; preserved the authored lesson body and original technical review method."
     },
     {
@@ -285,10 +285,10 @@
       "reviewed_at": "2026-10-07",
       "reviewer": "lesson-authoring agent",
       "lesson": "course_data/lessons/19.md",
-      "lesson_sha256": "fe4656dab5be4332718485990a0c25fc0c068d1e4f3001cc71f17fc2e26a0562",
+      "lesson_sha256": "32dc1bf077f85c5205d05a640f88260ed186d690da8b65f5b3a3e6519763fca9",
       "method": "Original explanation, server application, observable contract, boundary cases, automated companion contract, hints, and review tasks. Source inventory evidence was checked separately; this record does not claim server/client acceptance or full stage completion.",
       "limitations": "frozen inventory evidence available; displayed refs are refreshed separately from lesson-body review",
-      "generated_refreshed_at": "2026-10-07",
+      "generated_refreshed_at": "2026-10-15",
       "generated_refresh_method": "Refreshed only the BLOCKSMITH_SOURCE_SYNC section from frozen LearnCpp and RIP Tutorial objective ledgers; preserved the authored lesson body and original technical review method."
     },
     {
@@ -297,10 +297,10 @@
       "reviewed_at": "2026-10-07",
       "reviewer": "lesson-authoring agent",
       "lesson": "course_data/lessons/20.md",
-      "lesson_sha256": "9c0514e04f8410f6b47b24674adb9ec1aa1d191d7ab487ca450878f14b43a3b9",
+      "lesson_sha256": "5d01d11e8172672f5dc66a5fea4dcd088dc53692c20bc5a5543072d8c626c70d",
       "method": "Original explanation, server application, observable contract, boundary cases, automated companion contract, hints, and review tasks. Source inventory evidence was checked separately; this record does not claim server/client acceptance or full stage completion.",
       "limitations": "frozen inventory evidence available; displayed refs are refreshed separately from lesson-body review",
-      "generated_refreshed_at": "2026-10-07",
+      "generated_refreshed_at": "2026-10-15",
       "generated_refresh_method": "Refreshed only the BLOCKSMITH_SOURCE_SYNC section from frozen LearnCpp and RIP Tutorial objective ledgers; preserved the authored lesson body and original technical review method."
     },
     {
@@ -309,10 +309,10 @@
       "reviewed_at": "2026-10-07",
       "reviewer": "lesson-authoring agent",
       "lesson": "course_data/lessons/20a.md",
-      "lesson_sha256": "59cb089116967a394c6180597403ff424ee98a88ce68935be5f2c2aafbd6a5c3",
+      "lesson_sha256": "940e61c11932a07de51ea723fc1a27497366b32240d3d8dd0ff96f3f0286b23e",
       "method": "Original explanation, server application, observable contract, boundary cases, automated companion contract, hints, and review tasks. Source inventory evidence was checked separately; this record does not claim server/client acceptance or full stage completion.",
       "limitations": "frozen inventory evidence available; displayed refs are refreshed separately from lesson-body review",
-      "generated_refreshed_at": "2026-10-07",
+      "generated_refreshed_at": "2026-10-15",
       "generated_refresh_method": "Refreshed only the BLOCKSMITH_SOURCE_SYNC section from frozen LearnCpp and RIP Tutorial objective ledgers; preserved the authored lesson body and original technical review method."
     },
     {
@@ -321,10 +321,10 @@
       "reviewed_at": "2026-10-07",
       "reviewer": "lesson-authoring agent",
       "lesson": "course_data/lessons/21.md",
-      "lesson_sha256": "bee9ea95a0a7e4119516767458b64947dd2a9ac3f5737a3303b6073ae9507a2d",
+      "lesson_sha256": "1cd74c12e48a24899527459ba9e9fd3d26ecf3504457e0378c6c098948e1efa3",
       "method": "Original explanation, server application, observable contract, boundary cases, automated companion contract, hints, and review tasks. Source inventory evidence was checked separately; this record does not claim server/client acceptance or full stage completion.",
       "limitations": "frozen inventory evidence available; displayed refs are refreshed separately from lesson-body review",
-      "generated_refreshed_at": "2026-10-07",
+      "generated_refreshed_at": "2026-10-15",
       "generated_refresh_method": "Refreshed only the BLOCKSMITH_SOURCE_SYNC section from frozen LearnCpp and RIP Tutorial objective ledgers; preserved the authored lesson body and original technical review method."
     },
     {
@@ -333,10 +333,10 @@
       "reviewed_at": "2026-10-07",
       "reviewer": "lesson-authoring agent",
       "lesson": "course_data/lessons/22.md",
-      "lesson_sha256": "b8217309c20f449a00aa4482034e03c632cba793a58619c5591136bbf58816d8",
+      "lesson_sha256": "1dae9c72ffa04bc34df6e8992fac6b9cf8e3fdaf7b604265cec4355d17b626cd",
       "method": "Original explanation, server application, observable contract, boundary cases, automated companion contract, hints, and review tasks. Source inventory evidence was checked separately; this record does not claim server/client acceptance or full stage completion.",
       "limitations": "frozen inventory evidence available; displayed refs are refreshed separately from lesson-body review",
-      "generated_refreshed_at": "2026-10-07",
+      "generated_refreshed_at": "2026-10-15",
       "generated_refresh_method": "Refreshed only the BLOCKSMITH_SOURCE_SYNC section from frozen LearnCpp and RIP Tutorial objective ledgers; preserved the authored lesson body and original technical review method."
     },
     {
@@ -345,10 +345,10 @@
       "reviewed_at": "2026-10-07",
       "reviewer": "lesson-authoring agent",
       "lesson": "course_data/lessons/23.md",
-      "lesson_sha256": "7502f08857f0e9c984e686b70fc7905decd617f3d7e9ac080949924f24fb7824",
+      "lesson_sha256": "22692d00f9997eee4e699f368b31bebfefaacbe456bf8fad49516c53cf81f778",
       "method": "Original explanation, server application, observable contract, boundary cases, automated companion contract, hints, and review tasks. Source inventory evidence was checked separately; this record does not claim server/client acceptance or full stage completion.",
       "limitations": "frozen inventory evidence available; displayed refs are refreshed separately from lesson-body review",
-      "generated_refreshed_at": "2026-10-07",
+      "generated_refreshed_at": "2026-10-15",
       "generated_refresh_method": "Refreshed only the BLOCKSMITH_SOURCE_SYNC section from frozen LearnCpp and RIP Tutorial objective ledgers; preserved the authored lesson body and original technical review method."
     },
     {
@@ -357,10 +357,10 @@
       "reviewed_at": "2026-10-07",
       "reviewer": "lesson-authoring agent",
       "lesson": "course_data/lessons/24.md",
-      "lesson_sha256": "eba08dd71768a4723719d97a9b0953a2d78707503d76d6dfea91bff4cc1066ab",
+      "lesson_sha256": "771c3dd8f9f165a4823d45c1fcd019b2808f35770ead7cd91c69e21c1db2eea9",
       "method": "Original explanation, server application, observable contract, boundary cases, automated companion contract, hints, and review tasks. Source inventory evidence was checked separately; this record does not claim server/client acceptance or full stage completion.",
       "limitations": "frozen inventory evidence available; displayed refs are refreshed separately from lesson-body review",
-      "generated_refreshed_at": "2026-10-07",
+      "generated_refreshed_at": "2026-10-15",
       "generated_refresh_method": "Refreshed only the BLOCKSMITH_SOURCE_SYNC section from frozen LearnCpp and RIP Tutorial objective ledgers; preserved the authored lesson body and original technical review method."
     },
     {
@@ -369,10 +369,10 @@
       "reviewed_at": "2026-10-07",
       "reviewer": "lesson-authoring agent",
       "lesson": "course_data/lessons/25.md",
-      "lesson_sha256": "cc26e858a537a0c7c763a39e3febbc1f5b2e4cef6e6ff441f74c4fbd444f96ce",
+      "lesson_sha256": "62f9357d3fc20a859aa43a879cab95cc3f2f9e096eeeaf546e1ad15efbf74b6e",
       "method": "Original explanation, server application, observable contract, boundary cases, automated companion contract, hints, and review tasks. Source inventory evidence was checked separately; this record does not claim server/client acceptance or full stage completion.",
       "limitations": "frozen inventory evidence available; displayed refs are refreshed separately from lesson-body review",
-      "generated_refreshed_at": "2026-10-07",
+      "generated_refreshed_at": "2026-10-15",
       "generated_refresh_method": "Refreshed only the BLOCKSMITH_SOURCE_SYNC section from frozen LearnCpp and RIP Tutorial objective ledgers; preserved the authored lesson body and original technical review method."
     },
     {
@@ -381,10 +381,10 @@
       "reviewed_at": "2026-10-07",
       "reviewer": "lesson-authoring agent",
       "lesson": "course_data/lessons/26.md",
-      "lesson_sha256": "a282facb2d3037960f8e36f340edbadf9871af64183dbdbe7101b4f5d3e66771",
+      "lesson_sha256": "01418d7a51fd49e578e4ca3270246629a74ca1768081a2cc8cf2d03bd4beeeea",
       "method": "Original explanation, server application, observable contract, boundary cases, automated companion contract, hints, and review tasks. Source inventory evidence was checked separately; this record does not claim server/client acceptance or full stage completion.",
       "limitations": "frozen inventory evidence available; displayed refs are refreshed separately from lesson-body review",
-      "generated_refreshed_at": "2026-10-07",
+      "generated_refreshed_at": "2026-10-15",
       "generated_refresh_method": "Refreshed only the BLOCKSMITH_SOURCE_SYNC section from frozen LearnCpp and RIP Tutorial objective ledgers; preserved the authored lesson body and original technical review method."
     },
     {
@@ -393,10 +393,10 @@
       "reviewed_at": "2026-10-07",
       "reviewer": "instructor",
       "lesson": "course_data/lessons/55.md",
-      "lesson_sha256": "3d6f6b533474c5ae6af77cda63f68f3c356d32e39a893be120b1d16ec3eeec36",
+      "lesson_sha256": "c77e3ee821db576bda5616d35592715eda9117d29eb08182cb621bdf545c51ff",
       "method": "Complete technical lesson review by instructor agent against source objectives, deterministic fixtures and registered compiler/offline/wire interfaces.",
       "limitations": "Lesson-body review does not establish learner completion, real-client acceptance or full calibration.",
-      "generated_refreshed_at": "2026-10-07",
+      "generated_refreshed_at": "2026-10-15",
       "generated_refresh_method": "Refreshed only the BLOCKSMITH_SOURCE_SYNC section from frozen LearnCpp and RIP Tutorial objective ledgers; preserved the authored lesson body and original technical review method."
     },
     {
@@ -405,10 +405,10 @@
       "reviewed_at": "2026-10-07",
       "reviewer": "instructor",
       "lesson": "course_data/lessons/56.md",
-      "lesson_sha256": "5044d30e3e24586267a2aecdaa185bc4f3f294ba56752bb1dc3662d65949f248",
+      "lesson_sha256": "fdaab949f4bfd64eb812a3f9eb0dcf346fc4c00fed82023d7eee53f05197571c",
       "method": "Complete technical lesson review by instructor agent against source objectives, deterministic fixtures and registered compiler/offline/wire interfaces.",
       "limitations": "Lesson-body review does not establish learner completion, real-client acceptance or full calibration.",
-      "generated_refreshed_at": "2026-10-07",
+      "generated_refreshed_at": "2026-10-15",
       "generated_refresh_method": "Refreshed only the BLOCKSMITH_SOURCE_SYNC section from frozen LearnCpp and RIP Tutorial objective ledgers; preserved the authored lesson body and original technical review method."
     },
     {
@@ -417,10 +417,10 @@
       "reviewed_at": "2026-10-07",
       "reviewer": "instructor",
       "lesson": "course_data/lessons/57.md",
-      "lesson_sha256": "4dad24599246eaf1c6d0bf41047b43c56a8ea0fdea2ea7c5253fa76e82c3611e",
+      "lesson_sha256": "c085dcd436d20d2ca48d7f9f79eb987ed236ef666862f7e70ff0a49d1c71a8e5",
       "method": "Complete technical lesson review by instructor agent against source objectives, deterministic fixtures and registered compiler/offline/wire interfaces.",
       "limitations": "Lesson-body review does not establish learner completion, real-client acceptance or full calibration.",
-      "generated_refreshed_at": "2026-10-07",
+      "generated_refreshed_at": "2026-10-15",
       "generated_refresh_method": "Refreshed only the BLOCKSMITH_SOURCE_SYNC section from frozen LearnCpp and RIP Tutorial objective ledgers; preserved the authored lesson body and original technical review method."
     },
     {
@@ -429,10 +429,10 @@
       "reviewed_at": "2026-10-07",
       "reviewer": "instructor",
       "lesson": "course_data/lessons/58.md",
-      "lesson_sha256": "93fdd6e9b480869be59cae951879a456f079e4a0b6a954e06e949b9c907934aa",
+      "lesson_sha256": "777672d51b9c5d1428c2f542e9d8ef3465856c2a3619f4767082992149d453ff",
       "method": "Complete technical lesson review by instructor agent against source objectives, deterministic fixtures and registered compiler/offline/wire interfaces.",
       "limitations": "Lesson-body review does not establish learner completion, real-client acceptance or full calibration.",
-      "generated_refreshed_at": "2026-10-07",
+      "generated_refreshed_at": "2026-10-15",
       "generated_refresh_method": "Refreshed only the BLOCKSMITH_SOURCE_SYNC section from frozen LearnCpp and RIP Tutorial objective ledgers; preserved the authored lesson body and original technical review method."
     },
     {
@@ -441,10 +441,10 @@
       "reviewed_at": "2026-10-07",
       "reviewer": "instructor",
       "lesson": "course_data/lessons/59.md",
-      "lesson_sha256": "4dbf79ee207fcfac21edf38ffcd9891bc78222de759f44e4a27c88d3224497dd",
+      "lesson_sha256": "a8115ca85a279cf2a21d4b726b5b1f469e39dfdd52deb9636fc9794fdd13e634",
       "method": "Complete technical lesson review by instructor agent against source objectives, deterministic fixtures and registered compiler/offline/wire interfaces.",
       "limitations": "Lesson-body review does not establish learner completion, real-client acceptance or full calibration.",
-      "generated_refreshed_at": "2026-10-07",
+      "generated_refreshed_at": "2026-10-15",
       "generated_refresh_method": "Refreshed only the BLOCKSMITH_SOURCE_SYNC section from frozen LearnCpp and RIP Tutorial objective ledgers; preserved the authored lesson body and original technical review method."
     },
     {
@@ -453,10 +453,10 @@
       "reviewed_at": "2026-10-07",
       "reviewer": "instructor",
       "lesson": "course_data/lessons/59a.md",
-      "lesson_sha256": "b8127c38b592ee30434757b7d47796ef4270d9289a1e8091609e35a19f3e8eb0",
+      "lesson_sha256": "94d87edbe3372afd06263dd41f89f4ab3712079a87967007b020744556000c21",
       "method": "Complete technical lesson review by instructor agent against source objectives, deterministic fixtures and registered compiler/offline/wire interfaces.",
       "limitations": "Lesson-body review does not establish learner completion, real-client acceptance or full calibration.",
-      "generated_refreshed_at": "2026-10-07",
+      "generated_refreshed_at": "2026-10-15",
       "generated_refresh_method": "Refreshed only the BLOCKSMITH_SOURCE_SYNC section from frozen LearnCpp and RIP Tutorial objective ledgers; preserved the authored lesson body and original technical review method."
     },
     {
@@ -465,10 +465,10 @@
       "reviewed_at": "2026-10-07",
       "reviewer": "instructor",
       "lesson": "course_data/lessons/60.md",
-      "lesson_sha256": "d989d9084f49581d644671a517a0ee3fb66de32c4900c3cbcfeeb4e8cc91d090",
+      "lesson_sha256": "1c148b112a4a8601e34913c4429c096dd0ebe9cbe252545b15ed4792f9588211",
       "method": "Complete technical lesson review by instructor agent against source objectives, deterministic fixtures and registered compiler/offline/wire interfaces.",
       "limitations": "Lesson-body review does not establish learner completion, real-client acceptance or full calibration.",
-      "generated_refreshed_at": "2026-10-07",
+      "generated_refreshed_at": "2026-10-15",
       "generated_refresh_method": "Refreshed only the BLOCKSMITH_SOURCE_SYNC section from frozen LearnCpp and RIP Tutorial objective ledgers; preserved the authored lesson body and original technical review method."
     },
     {
@@ -477,10 +477,10 @@
       "reviewed_at": "2026-10-07",
       "reviewer": "instructor",
       "lesson": "course_data/lessons/61.md",
-      "lesson_sha256": "88695e42b7213fff672b47fc57d422488aaddd992dcb8d15dd93101b97b1f787",
+      "lesson_sha256": "1abff91486b77e5fde5b85590be05e9ddbbd552ee3694119f90176400ce5ad5b",
       "method": "Complete technical lesson review by instructor agent against source objectives, deterministic fixtures and registered compiler/offline/wire interfaces.",
       "limitations": "Lesson-body review does not establish learner completion, real-client acceptance or full calibration.",
-      "generated_refreshed_at": "2026-10-07",
+      "generated_refreshed_at": "2026-10-15",
       "generated_refresh_method": "Refreshed only the BLOCKSMITH_SOURCE_SYNC section from frozen LearnCpp and RIP Tutorial objective ledgers; preserved the authored lesson body and original technical review method."
     },
     {
@@ -489,10 +489,10 @@
       "reviewed_at": "2026-10-07",
       "reviewer": "instructor",
       "lesson": "course_data/lessons/62.md",
-      "lesson_sha256": "727dcadc96f4060b45925711134731a9a64726079e848117e2e67851e1fa7ef4",
+      "lesson_sha256": "3056e4ce3bd4fac4d3a4ec7974f12dfa13b7fc9ff78e6659c0df5f9c8a709f09",
       "method": "Complete technical lesson review by instructor agent against source objectives, deterministic fixtures and registered compiler/offline/wire interfaces.",
       "limitations": "Lesson-body review does not establish learner completion, real-client acceptance or full calibration.",
-      "generated_refreshed_at": "2026-10-07",
+      "generated_refreshed_at": "2026-10-15",
       "generated_refresh_method": "Refreshed only the BLOCKSMITH_SOURCE_SYNC section from frozen LearnCpp and RIP Tutorial objective ledgers; preserved the authored lesson body and original technical review method."
     },
     {
@@ -501,10 +501,10 @@
       "reviewed_at": "2026-10-07",
       "reviewer": "instructor",
       "lesson": "course_data/lessons/63.md",
-      "lesson_sha256": "4dcb778cf92facdd656de36357c48fad3803e5c53a65b72593e3eea06c3dbb57",
+      "lesson_sha256": "2399c97e42ee180bf11c47ef4ff21c06e35afbbc3c904066c17f6efdab4aa5e4",
       "method": "Complete technical lesson review by instructor agent against source objectives, deterministic fixtures and registered compiler/offline/wire interfaces.",
       "limitations": "Lesson-body review does not establish learner completion, real-client acceptance or full calibration.",
-      "generated_refreshed_at": "2026-10-07",
+      "generated_refreshed_at": "2026-10-15",
       "generated_refresh_method": "Refreshed only the BLOCKSMITH_SOURCE_SYNC section from frozen LearnCpp and RIP Tutorial objective ledgers; preserved the authored lesson body and original technical review method."
     },
     {
@@ -513,10 +513,10 @@
       "reviewed_at": "2026-10-07",
       "reviewer": "instructor",
       "lesson": "course_data/lessons/64.md",
-      "lesson_sha256": "674d38e0ade9a6adda2e620ea6b7b6b00ffde38377df18240897a3f699c6dc22",
+      "lesson_sha256": "5bedb7fb3fd5beeca733631e1c28d831b157f0c5c7bd9cdc900e4ed57556194d",
       "method": "Complete technical lesson review by instructor agent against source objectives, deterministic fixtures and registered compiler/offline/wire interfaces.",
       "limitations": "Lesson-body review does not establish learner completion, real-client acceptance or full calibration.",
-      "generated_refreshed_at": "2026-10-07",
+      "generated_refreshed_at": "2026-10-15",
       "generated_refresh_method": "Refreshed only the BLOCKSMITH_SOURCE_SYNC section from frozen LearnCpp and RIP Tutorial objective ledgers; preserved the authored lesson body and original technical review method."
     },
     {
@@ -525,10 +525,10 @@
       "reviewed_at": "2026-10-07",
       "reviewer": "instructor",
       "lesson": "course_data/lessons/65.md",
-      "lesson_sha256": "9b37bbad2b76343222b796c863a71a07b0e94ce3c89fdb2e251367b6024b4656",
+      "lesson_sha256": "3b44ab51de695bb0168f79b225932750561aaf88b77fcd5dba45a8ad28850f1d",
       "method": "Complete technical lesson review by instructor agent against source objectives, deterministic fixtures and registered compiler/offline/wire interfaces.",
       "limitations": "Lesson-body review does not establish learner completion, real-client acceptance or full calibration.",
-      "generated_refreshed_at": "2026-10-07",
+      "generated_refreshed_at": "2026-10-15",
       "generated_refresh_method": "Refreshed only the BLOCKSMITH_SOURCE_SYNC section from frozen LearnCpp and RIP Tutorial objective ledgers; preserved the authored lesson body and original technical review method."
     },
     {
@@ -537,10 +537,10 @@
       "reviewed_at": "2026-10-07",
       "reviewer": "instructor",
       "lesson": "course_data/lessons/65a.md",
-      "lesson_sha256": "27bf99a5d8cea116032c6cb6e4f3286ec9ccb17b34baede31b812da75fcf3abd",
+      "lesson_sha256": "f1ab18ecf959c15fecd69eeee3ee88deb2e3465dc8d8fcf1e0aa35671d66a654",
       "method": "Complete technical lesson review by instructor agent against source objectives, deterministic fixtures and registered compiler/offline/wire interfaces.",
       "limitations": "Lesson-body review does not establish learner completion, real-client acceptance or full calibration.",
-      "generated_refreshed_at": "2026-10-07",
+      "generated_refreshed_at": "2026-10-15",
       "generated_refresh_method": "Refreshed only the BLOCKSMITH_SOURCE_SYNC section from frozen LearnCpp and RIP Tutorial objective ledgers; preserved the authored lesson body and original technical review method."
     },
     {
@@ -549,10 +549,10 @@
       "reviewed_at": "2026-10-07",
       "reviewer": "instructor",
       "lesson": "course_data/lessons/65b.md",
-      "lesson_sha256": "ea42c5ff7e61f9374df4bfc1e1d25ad7d99f3f584b7a2a366b4a34db9f5046ad",
+      "lesson_sha256": "14a981d6e6494da378e31458d6ee93c69193406b9ff4d9aa1c498d94f2c8e9f0",
       "method": "Complete technical lesson review by instructor agent against source objectives, deterministic fixtures and registered compiler/offline/wire interfaces.",
       "limitations": "Lesson-body review does not establish learner completion, real-client acceptance or full calibration.",
-      "generated_refreshed_at": "2026-10-07",
+      "generated_refreshed_at": "2026-10-15",
       "generated_refresh_method": "Refreshed only the BLOCKSMITH_SOURCE_SYNC section from frozen LearnCpp and RIP Tutorial objective ledgers; preserved the authored lesson body and original technical review method."
     },
     {
@@ -561,10 +561,10 @@
       "reviewed_at": "2026-10-07",
       "reviewer": "instructor",
       "lesson": "course_data/lessons/66.md",
-      "lesson_sha256": "a438d919fde180f014d1f239b92082e26d27548697ad177bfd2bfa7de2337392",
+      "lesson_sha256": "cf0e750b1cbb369e3c2c0967afad3f898874164d2d6820f1a6fcd1fcd3ca1492",
       "method": "Complete technical lesson review by instructor agent against source objectives, deterministic fixtures and registered compiler/offline/wire interfaces.",
       "limitations": "Lesson-body review does not establish learner completion, real-client acceptance or full calibration.",
-      "generated_refreshed_at": "2026-10-07",
+      "generated_refreshed_at": "2026-10-15",
       "generated_refresh_method": "Refreshed only the BLOCKSMITH_SOURCE_SYNC section from frozen LearnCpp and RIP Tutorial objective ledgers; preserved the authored lesson body and original technical review method."
     },
     {
@@ -573,7 +573,7 @@
       "reviewed_at": "2026-10-07",
       "reviewer": "root",
       "lesson": "course_data/lessons/27.md",
-      "lesson_sha256": "0e3105e22299074a2fa936497f601a13b0e97a0c619f64ed7466407f9ecf97be",
+      "lesson_sha256": "370d2383bfd8528c9111f2a4ebb3c91baada8366552f73adb4cf10fe84957078",
       "method": "Authored and reviewed original server/lab explanation, exact interfaces and boundary cases, worked observation, source-topic investigations, actual registered checks and three challenge-specific hints; read mapped teaching evidence and source qualifications.",
       "source_objectives": {
         "learncpp": [
@@ -630,7 +630,7 @@
         ]
       },
       "limitations": "This technical lesson review does not claim learner completion, all-source objective completeness, full instructor calibration or graphical Minecraft client acceptance.",
-      "generated_refreshed_at": "2026-10-07",
+      "generated_refreshed_at": "2026-10-15",
       "generated_refresh_method": "Refreshed only the BLOCKSMITH_SOURCE_SYNC section from frozen LearnCpp and RIP Tutorial objective ledgers; preserved the authored lesson body and original technical review method."
     },
     {
@@ -639,7 +639,7 @@
       "reviewed_at": "2026-10-07",
       "reviewer": "root",
       "lesson": "course_data/lessons/28.md",
-      "lesson_sha256": "c16a38e92490da82cabc6bf7c788bf0ab4d0b39f6e055a493126963f99fbd636",
+      "lesson_sha256": "6f988f753e12480c307f7f59529d527a9b43ad5c31332bd01f957f0171ee07a6",
       "method": "Authored and reviewed original server/lab explanation, exact interfaces and boundary cases, worked observation, source-topic investigations, actual registered checks and three challenge-specific hints; read mapped teaching evidence and source qualifications.",
       "source_objectives": {
         "learncpp": [
@@ -691,7 +691,7 @@
         ]
       },
       "limitations": "This technical lesson review does not claim learner completion, all-source objective completeness, full instructor calibration or graphical Minecraft client acceptance.",
-      "generated_refreshed_at": "2026-10-07",
+      "generated_refreshed_at": "2026-10-15",
       "generated_refresh_method": "Refreshed only the BLOCKSMITH_SOURCE_SYNC section from frozen LearnCpp and RIP Tutorial objective ledgers; preserved the authored lesson body and original technical review method."
     },
     {
@@ -700,7 +700,7 @@
       "reviewed_at": "2026-10-07",
       "reviewer": "root",
       "lesson": "course_data/lessons/29.md",
-      "lesson_sha256": "7c13951832c8928553d1127505d367c379dd1628ede862d8404ce9bf6404f82c",
+      "lesson_sha256": "dd23baa9b9d299b1f627a1fb41a92ad4123b6983e18b822c186e2fd1b6a20c2c",
       "method": "Authored and reviewed original server/lab explanation, exact interfaces and boundary cases, worked observation, source-topic investigations, actual registered checks and three challenge-specific hints; read mapped teaching evidence and source qualifications.",
       "source_objectives": {
         "learncpp": [
@@ -709,7 +709,7 @@
         "riptutorial": []
       },
       "limitations": "This technical lesson review does not claim learner completion, all-source objective completeness, full instructor calibration or graphical Minecraft client acceptance.",
-      "generated_refreshed_at": "2026-10-07",
+      "generated_refreshed_at": "2026-10-15",
       "generated_refresh_method": "Refreshed only the BLOCKSMITH_SOURCE_SYNC section from frozen LearnCpp and RIP Tutorial objective ledgers; preserved the authored lesson body and original technical review method."
     },
     {
@@ -718,7 +718,7 @@
       "reviewed_at": "2026-10-07",
       "reviewer": "root",
       "lesson": "course_data/lessons/30.md",
-      "lesson_sha256": "cc8609078795e77e1dfac6799a03176ab576428d055a05573a9794bd3050aac0",
+      "lesson_sha256": "501e9595356e76d9fac49392f72ecf7514a43c672868d8e246295f74c6ff81a2",
       "method": "Authored and reviewed original server/lab explanation, exact interfaces and boundary cases, worked observation, source-topic investigations, actual registered checks and three challenge-specific hints; read mapped teaching evidence and source qualifications.",
       "source_objectives": {
         "learncpp": [
@@ -739,7 +739,7 @@
         ]
       },
       "limitations": "This technical lesson review does not claim learner completion, all-source objective completeness, full instructor calibration or graphical Minecraft client acceptance.",
-      "generated_refreshed_at": "2026-10-07",
+      "generated_refreshed_at": "2026-10-15",
       "generated_refresh_method": "Refreshed only the BLOCKSMITH_SOURCE_SYNC section from frozen LearnCpp and RIP Tutorial objective ledgers; preserved the authored lesson body and original technical review method."
     },
     {
@@ -748,14 +748,14 @@
       "reviewed_at": "2026-10-07",
       "reviewer": "root",
       "lesson": "course_data/lessons/31.md",
-      "lesson_sha256": "207cc76f96a2af976127bbff961636d05dca6971c4b1a9fa68b6630e64d0fe54",
+      "lesson_sha256": "e8aeecb0876696ae956be5f7f349d562d5d666e097ccf9a33716f6be416d696f",
       "method": "Authored and reviewed original server/lab explanation, exact interfaces and boundary cases, worked observation, source-topic investigations, actual registered checks and three challenge-specific hints; read mapped teaching evidence and source qualifications.",
       "source_objectives": {
         "learncpp": [],
         "riptutorial": []
       },
       "limitations": "This technical lesson review does not claim learner completion, all-source objective completeness, full instructor calibration or graphical Minecraft client acceptance.",
-      "generated_refreshed_at": "2026-10-07",
+      "generated_refreshed_at": "2026-10-15",
       "generated_refresh_method": "Refreshed only the BLOCKSMITH_SOURCE_SYNC section from frozen LearnCpp and RIP Tutorial objective ledgers; preserved the authored lesson body and original technical review method."
     },
     {
@@ -764,7 +764,7 @@
       "reviewed_at": "2026-10-07",
       "reviewer": "root",
       "lesson": "course_data/lessons/32.md",
-      "lesson_sha256": "67f3aac8c54c22aae228c81a15bf55e6df3f023b79e6ff87a5d6935afd468065",
+      "lesson_sha256": "50a047c00f5629722b02645ed0a52a0c0d029429b5135d0678261064c8f2ec65",
       "method": "Authored and reviewed original server/lab explanation, exact interfaces and boundary cases, worked observation, source-topic investigations, actual registered checks and three challenge-specific hints; read mapped teaching evidence and source qualifications.",
       "source_objectives": {
         "learncpp": [
@@ -805,7 +805,7 @@
         ]
       },
       "limitations": "This technical lesson review does not claim learner completion, all-source objective completeness, full instructor calibration or graphical Minecraft client acceptance.",
-      "generated_refreshed_at": "2026-10-07",
+      "generated_refreshed_at": "2026-10-15",
       "generated_refresh_method": "Refreshed only the BLOCKSMITH_SOURCE_SYNC section from frozen LearnCpp and RIP Tutorial objective ledgers; preserved the authored lesson body and original technical review method."
     },
     {
@@ -814,7 +814,7 @@
       "reviewed_at": "2026-10-07",
       "reviewer": "root",
       "lesson": "course_data/lessons/32a.md",
-      "lesson_sha256": "92310c12f259c81e917b8a4132978a1bf1db3c250924d4a2e69a48c5dc374f80",
+      "lesson_sha256": "672f7061faa8312c6d75cf63de4c51166a84bdf57e515680526baeb673a94111",
       "method": "Authored and reviewed original server/lab explanation, exact interfaces and boundary cases, worked observation, source-topic investigations, actual registered checks and three challenge-specific hints; read mapped teaching evidence and source qualifications.",
       "source_objectives": {
         "learncpp": [
@@ -883,7 +883,7 @@
         ]
       },
       "limitations": "This technical lesson review does not claim learner completion, all-source objective completeness, full instructor calibration or graphical Minecraft client acceptance.",
-      "generated_refreshed_at": "2026-10-07",
+      "generated_refreshed_at": "2026-10-15",
       "generated_refresh_method": "Refreshed only the BLOCKSMITH_SOURCE_SYNC section from frozen LearnCpp and RIP Tutorial objective ledgers; preserved the authored lesson body and original technical review method."
     },
     {
@@ -892,7 +892,7 @@
       "reviewed_at": "2026-10-07",
       "reviewer": "root",
       "lesson": "course_data/lessons/32b.md",
-      "lesson_sha256": "7b1b7765f86bc63ce714c3cd9d13e44ca1f24e42fbd658272f9e9e1492f1f363",
+      "lesson_sha256": "0551901243ed098608f3a7871c396bcf0fab1ebaba5c12e62992048afe2df2e9",
       "method": "Authored and reviewed original server/lab explanation, exact interfaces and boundary cases, worked observation, source-topic investigations, actual registered checks and three challenge-specific hints; read mapped teaching evidence and source qualifications.",
       "source_objectives": {
         "learncpp": [
@@ -909,7 +909,7 @@
         "riptutorial": []
       },
       "limitations": "This technical lesson review does not claim learner completion, all-source objective completeness, full instructor calibration or graphical Minecraft client acceptance.",
-      "generated_refreshed_at": "2026-10-07",
+      "generated_refreshed_at": "2026-10-15",
       "generated_refresh_method": "Refreshed only the BLOCKSMITH_SOURCE_SYNC section from frozen LearnCpp and RIP Tutorial objective ledgers; preserved the authored lesson body and original technical review method."
     },
     {
@@ -918,7 +918,7 @@
       "reviewed_at": "2026-10-07",
       "reviewer": "root",
       "lesson": "course_data/lessons/33.md",
-      "lesson_sha256": "5112d809712171dda38fe1b53747cb2ac69bcff0a0a3037e7c6276b04f659b53",
+      "lesson_sha256": "ff9763a0e09c8678e5df4596109432dc592422987e8f4ea2ae56cba05a413abd",
       "method": "Authored and reviewed original server/lab explanation, exact interfaces and boundary cases, worked observation, source-topic investigations, actual registered checks and three challenge-specific hints; read mapped teaching evidence and source qualifications.",
       "source_objectives": {
         "learncpp": [
@@ -962,7 +962,7 @@
         ]
       },
       "limitations": "This technical lesson review does not claim learner completion, all-source objective completeness, full instructor calibration or graphical Minecraft client acceptance.",
-      "generated_refreshed_at": "2026-10-07",
+      "generated_refreshed_at": "2026-10-15",
       "generated_refresh_method": "Refreshed only the BLOCKSMITH_SOURCE_SYNC section from frozen LearnCpp and RIP Tutorial objective ledgers; preserved the authored lesson body and original technical review method.",
       "additional_typed_probe_reviewed_at": "2026-10-07"
     },
@@ -972,7 +972,7 @@
       "reviewed_at": "2026-10-07",
       "reviewer": "root",
       "lesson": "course_data/lessons/34.md",
-      "lesson_sha256": "9046a5a8d1c2b4f51a9dc626086bbebec63bcc473b564f82109974ed576c5457",
+      "lesson_sha256": "fac762e5ad8e8101f8ab510d17e23955748dcf269f77bb5349cb082a864aefa1",
       "method": "Authored and reviewed original server/lab explanation, exact interfaces and boundary cases, worked observation, source-topic investigations, actual registered checks and three challenge-specific hints; read mapped teaching evidence and source qualifications.",
       "source_objectives": {
         "learncpp": [
@@ -993,7 +993,7 @@
         ]
       },
       "limitations": "This technical lesson review does not claim learner completion, all-source objective completeness, full instructor calibration or graphical Minecraft client acceptance.",
-      "generated_refreshed_at": "2026-10-07",
+      "generated_refreshed_at": "2026-10-15",
       "generated_refresh_method": "Refreshed only the BLOCKSMITH_SOURCE_SYNC section from frozen LearnCpp and RIP Tutorial objective ledgers; preserved the authored lesson body and original technical review method.",
       "additional_typed_probe_reviewed_at": "2026-10-07"
     },
@@ -1003,7 +1003,7 @@
       "reviewed_at": "2026-10-07",
       "reviewer": "root",
       "lesson": "course_data/lessons/35.md",
-      "lesson_sha256": "bc64469d895b640e2f0aa542b58ab0dcb93215e812f56ba1e96698533f1f1986",
+      "lesson_sha256": "5677fe0b33adc9fc8807840b814914376ee5c03d2613b1b6ef43c457633426e4",
       "method": "Authored and reviewed original server/lab explanation, exact interfaces and boundary cases, worked observation, source-topic investigations, actual registered checks and three challenge-specific hints; read mapped teaching evidence and source qualifications.",
       "source_objectives": {
         "learncpp": [
@@ -1031,7 +1031,7 @@
         ]
       },
       "limitations": "This technical lesson review does not claim learner completion, all-source objective completeness, full instructor calibration or graphical Minecraft client acceptance.",
-      "generated_refreshed_at": "2026-10-07",
+      "generated_refreshed_at": "2026-10-15",
       "generated_refresh_method": "Refreshed only the BLOCKSMITH_SOURCE_SYNC section from frozen LearnCpp and RIP Tutorial objective ledgers; preserved the authored lesson body and original technical review method."
     },
     {
@@ -1040,14 +1040,14 @@
       "reviewed_at": "2026-10-07",
       "reviewer": "root",
       "lesson": "course_data/lessons/36.md",
-      "lesson_sha256": "1b3744b1266f6cfbe387e9e7391131f9a27e064c6384f0081fc0a44aa2838842",
+      "lesson_sha256": "0ab388832bcacf12ebafe73525336c5f22bce756a8555720e7c2a04214853e88",
       "method": "Authored and reviewed original server/lab explanation, exact interfaces and boundary cases, worked observation, source-topic investigations, actual registered checks and three challenge-specific hints; read mapped teaching evidence and source qualifications.",
       "source_objectives": {
         "learncpp": [],
         "riptutorial": []
       },
       "limitations": "This technical lesson review does not claim learner completion, all-source objective completeness, full instructor calibration or graphical Minecraft client acceptance.",
-      "generated_refreshed_at": "2026-10-07",
+      "generated_refreshed_at": "2026-10-15",
       "generated_refresh_method": "Refreshed only the BLOCKSMITH_SOURCE_SYNC section from frozen LearnCpp and RIP Tutorial objective ledgers; preserved the authored lesson body and original technical review method."
     },
     {
@@ -1056,7 +1056,7 @@
       "reviewed_at": "2026-10-07",
       "reviewer": "root",
       "lesson": "course_data/lessons/36a.md",
-      "lesson_sha256": "2b2eef7d2202a6d3937fcd4810ce9f740a309d57636ea1507941791594bdf598",
+      "lesson_sha256": "c74066e4ea8d4c1fa70f76288d4437d717b1a8438a48d05395c4e7df734873cd",
       "method": "Authored and reviewed original server/lab explanation, exact interfaces and boundary cases, worked observation, source-topic investigations, actual registered checks and three challenge-specific hints; read mapped teaching evidence and source qualifications.",
       "source_objectives": {
         "learncpp": [
@@ -1119,7 +1119,7 @@
         "riptutorial": []
       },
       "limitations": "This technical lesson review does not claim learner completion, all-source objective completeness, full instructor calibration or graphical Minecraft client acceptance.",
-      "generated_refreshed_at": "2026-10-07",
+      "generated_refreshed_at": "2026-10-15",
       "generated_refresh_method": "Refreshed only the BLOCKSMITH_SOURCE_SYNC section from frozen LearnCpp and RIP Tutorial objective ledgers; preserved the authored lesson body and original technical review method."
     },
     {
@@ -1128,14 +1128,14 @@
       "reviewed_at": "2026-10-07",
       "reviewer": "root",
       "lesson": "course_data/lessons/37.md",
-      "lesson_sha256": "4a98c5e1b10fb96cd51bcd358fefce8101fafeb05a28c06914424df59df7aa83",
+      "lesson_sha256": "bb2699b4a3712c6f154cd7924190a1b4f262a86b0ea740916ccc2b8922c84db2",
       "method": "Authored and reviewed original server/lab explanation, exact interfaces and boundary cases, worked observation, source-topic investigations, actual registered checks and three challenge-specific hints; read mapped teaching evidence and source qualifications.",
       "source_objectives": {
         "learncpp": [],
         "riptutorial": []
       },
       "limitations": "This technical lesson review does not claim learner completion, all-source objective completeness, full instructor calibration or graphical Minecraft client acceptance.",
-      "generated_refreshed_at": "2026-10-07",
+      "generated_refreshed_at": "2026-10-15",
       "generated_refresh_method": "Refreshed only the BLOCKSMITH_SOURCE_SYNC section from frozen LearnCpp and RIP Tutorial objective ledgers; preserved the authored lesson body and original technical review method.",
       "additional_typed_probe_reviewed_at": "2026-10-07"
     },
@@ -1145,7 +1145,7 @@
       "reviewed_at": "2026-10-07",
       "reviewer": "root",
       "lesson": "course_data/lessons/38.md",
-      "lesson_sha256": "53dfbad76a376037e5e9853b0720960a83fcfb0ab964cc44c7aa026c7310ea0c",
+      "lesson_sha256": "add857e3893d212cfa1a1e32c9956d3e8dbca2c1309dbe62221c75f3dd071601",
       "method": "Authored and reviewed original server/lab explanation, exact interfaces and boundary cases, worked observation, source-topic investigations, actual registered checks and three challenge-specific hints; read mapped teaching evidence and source qualifications.",
       "source_objectives": {
         "learncpp": [
@@ -1185,7 +1185,7 @@
         ]
       },
       "limitations": "This technical lesson review does not claim learner completion, all-source objective completeness, full instructor calibration or graphical Minecraft client acceptance.",
-      "generated_refreshed_at": "2026-10-07",
+      "generated_refreshed_at": "2026-10-15",
       "generated_refresh_method": "Refreshed only the BLOCKSMITH_SOURCE_SYNC section from frozen LearnCpp and RIP Tutorial objective ledgers; preserved the authored lesson body and original technical review method."
     },
     {
@@ -1194,7 +1194,7 @@
       "reviewed_at": "2026-10-07",
       "reviewer": "root",
       "lesson": "course_data/lessons/39.md",
-      "lesson_sha256": "09d8f5e3553cab9d56cdcfa9a1ee2fc7f2384787cbae74e24b66cdaf8eb6c2e0",
+      "lesson_sha256": "2edad1bed6ac4932a2a69a022376d9fcf0fa1a8a613a5f6452d01d32e9902a3c",
       "method": "Authored and reviewed original server/lab explanation, exact interfaces and boundary cases, worked observation, source-topic investigations, actual registered checks and three challenge-specific hints; read mapped teaching evidence and source qualifications.",
       "source_objectives": {
         "learncpp": [
@@ -1382,7 +1382,7 @@
         ]
       },
       "limitations": "This technical lesson review does not claim learner completion, all-source objective completeness, full instructor calibration or graphical Minecraft client acceptance.",
-      "generated_refreshed_at": "2026-10-07",
+      "generated_refreshed_at": "2026-10-15",
       "generated_refresh_method": "Refreshed only the BLOCKSMITH_SOURCE_SYNC section from frozen LearnCpp and RIP Tutorial objective ledgers; preserved the authored lesson body and original technical review method."
     },
     {
@@ -1391,7 +1391,7 @@
       "reviewed_at": "2026-10-07",
       "reviewer": "root",
       "lesson": "course_data/lessons/40.md",
-      "lesson_sha256": "10bcebf52702e539f3de3d5b202d29353bcbc4658260a1eebad98681e27f7b2a",
+      "lesson_sha256": "16679ad5aa5b10069535e3c3ec3957bf5e83c483ce7c7b4ba3ba4d474de2dd0f",
       "method": "Authored and reviewed original server/lab explanation, exact interfaces and boundary cases, worked observation, source-topic investigations, actual registered checks and three challenge-specific hints; read mapped teaching evidence and source qualifications.",
       "source_objectives": {
         "learncpp": [
@@ -1412,7 +1412,7 @@
         ]
       },
       "limitations": "This technical lesson review does not claim learner completion, all-source objective completeness, full instructor calibration or graphical Minecraft client acceptance.",
-      "generated_refreshed_at": "2026-10-07",
+      "generated_refreshed_at": "2026-10-15",
       "generated_refresh_method": "Refreshed only the BLOCKSMITH_SOURCE_SYNC section from frozen LearnCpp and RIP Tutorial objective ledgers; preserved the authored lesson body and original technical review method.",
       "additional_typed_probe_reviewed_at": "2026-10-07"
     },
@@ -1422,7 +1422,7 @@
       "reviewed_at": "2026-10-07",
       "reviewer": "root",
       "lesson": "course_data/lessons/40a.md",
-      "lesson_sha256": "92e07e3ddbb08faddddc9018a01eb0c531bb2df21f153c81996729229f781a0f",
+      "lesson_sha256": "95be0b171eb6242545c5eac8587f0a5a8901d4e36eea918e50622575802b0303",
       "method": "Authored and reviewed original server/lab explanation, exact interfaces and boundary cases, worked observation, source-topic investigations, actual registered checks and three challenge-specific hints; read mapped teaching evidence and source qualifications.",
       "source_objectives": {
         "learncpp": [
@@ -1525,7 +1525,7 @@
         ]
       },
       "limitations": "This technical lesson review does not claim learner completion, all-source objective completeness, full instructor calibration or graphical Minecraft client acceptance.",
-      "generated_refreshed_at": "2026-10-07",
+      "generated_refreshed_at": "2026-10-15",
       "generated_refresh_method": "Refreshed only the BLOCKSMITH_SOURCE_SYNC section from frozen LearnCpp and RIP Tutorial objective ledgers; preserved the authored lesson body and original technical review method."
     },
     {
@@ -1534,7 +1534,7 @@
       "reviewed_at": "2026-10-07",
       "reviewer": "root",
       "lesson": "course_data/lessons/41.md",
-      "lesson_sha256": "e16c081ee5b7efdfac6172bab97fe5ee2b53b0f6875a36fdaad59939d8e3f0b7",
+      "lesson_sha256": "7ccf8169f2c12fe2398bd2c18cabe5fe1edc531756dce5b27e70183f3d64f461",
       "method": "Authored and reviewed original server/lab explanation, exact interfaces and boundary cases, worked observation, source-topic investigations, actual registered checks and three challenge-specific hints; read mapped teaching evidence and source qualifications.",
       "source_objectives": {
         "learncpp": [
@@ -1558,7 +1558,7 @@
         ]
       },
       "limitations": "This technical lesson review does not claim learner completion, all-source objective completeness, full instructor calibration or graphical Minecraft client acceptance.",
-      "generated_refreshed_at": "2026-10-07",
+      "generated_refreshed_at": "2026-10-15",
       "generated_refresh_method": "Refreshed only the BLOCKSMITH_SOURCE_SYNC section from frozen LearnCpp and RIP Tutorial objective ledgers; preserved the authored lesson body and original technical review method."
     },
     {
@@ -1567,7 +1567,7 @@
       "reviewed_at": "2026-10-07",
       "reviewer": "root",
       "lesson": "course_data/lessons/42.md",
-      "lesson_sha256": "85b3d85baddbac8008844967bef809780f038a5e8970295f16926c0d15e53a8a",
+      "lesson_sha256": "b1c0c9c59ece17f174dc905b2bfe3dfd4b751fb9ddfb4a18437ad523eaf9c2f8",
       "method": "Authored and reviewed original server/lab explanation, exact interfaces and boundary cases, worked observation, source-topic investigations, actual registered checks and three challenge-specific hints; read mapped teaching evidence and source qualifications.",
       "source_objectives": {
         "learncpp": [
@@ -1596,7 +1596,7 @@
         ]
       },
       "limitations": "This technical lesson review does not claim learner completion, all-source objective completeness, full instructor calibration or graphical Minecraft client acceptance.",
-      "generated_refreshed_at": "2026-10-07",
+      "generated_refreshed_at": "2026-10-15",
       "generated_refresh_method": "Refreshed only the BLOCKSMITH_SOURCE_SYNC section from frozen LearnCpp and RIP Tutorial objective ledgers; preserved the authored lesson body and original technical review method."
     },
     {
@@ -1605,7 +1605,7 @@
       "reviewed_at": "2026-10-07",
       "reviewer": "root",
       "lesson": "course_data/lessons/43.md",
-      "lesson_sha256": "d248e8e9b8700e0044473ee0ccb45c6280d8145faffa4868408853ae619b976f",
+      "lesson_sha256": "b75cd5713cda90d5366b92cd46e5cd341e6287410504813eb95b1ddf41fc9144",
       "method": "Authored and reviewed original server/lab explanation, exact interfaces and boundary cases, worked observation, source-topic investigations, actual registered checks and three challenge-specific hints; read mapped teaching evidence and source qualifications.",
       "source_objectives": {
         "learncpp": [
@@ -1637,7 +1637,7 @@
         ]
       },
       "limitations": "This technical lesson review does not claim learner completion, all-source objective completeness, full instructor calibration or graphical Minecraft client acceptance.",
-      "generated_refreshed_at": "2026-10-07",
+      "generated_refreshed_at": "2026-10-15",
       "generated_refresh_method": "Refreshed only the BLOCKSMITH_SOURCE_SYNC section from frozen LearnCpp and RIP Tutorial objective ledgers; preserved the authored lesson body and original technical review method."
     },
     {
@@ -1646,7 +1646,7 @@
       "reviewed_at": "2026-10-07",
       "reviewer": "root",
       "lesson": "course_data/lessons/43a.md",
-      "lesson_sha256": "f2423b6e67fe444c99c7b4e996e70d27065219b3633d00e86711e2634253b0d2",
+      "lesson_sha256": "e28111a80c652be2ab77e4f14a453b1e014d983eaa79e837bc682c99f72ffc1e",
       "method": "Authored and reviewed original server/lab explanation, exact interfaces and boundary cases, worked observation, source-topic investigations, actual registered checks and three challenge-specific hints; read mapped teaching evidence and source qualifications.",
       "source_objectives": {
         "learncpp": [
@@ -1663,7 +1663,7 @@
         "riptutorial": []
       },
       "limitations": "This technical lesson review does not claim learner completion, all-source objective completeness, full instructor calibration or graphical Minecraft client acceptance.",
-      "generated_refreshed_at": "2026-10-07",
+      "generated_refreshed_at": "2026-10-15",
       "generated_refresh_method": "Refreshed only the BLOCKSMITH_SOURCE_SYNC section from frozen LearnCpp and RIP Tutorial objective ledgers; preserved the authored lesson body and original technical review method."
     },
     {
@@ -1672,7 +1672,7 @@
       "reviewed_at": "2026-10-07",
       "reviewer": "root",
       "lesson": "course_data/lessons/44.md",
-      "lesson_sha256": "03c1062fb47e733e4f202a241369132acb868080e39d1c4dc4ea5233718cb0a9",
+      "lesson_sha256": "ed65e737d7d3ee0c1c20fd88cd4faed9d7e1f53e855bc32487df98f339991cff",
       "method": "Authored and reviewed original server/lab explanation, exact interfaces and boundary cases, worked observation, source-topic investigations, actual registered checks and three challenge-specific hints; read mapped teaching evidence and source qualifications.",
       "source_objectives": {
         "learncpp": [
@@ -1712,7 +1712,7 @@
         ]
       },
       "limitations": "This technical lesson review does not claim learner completion, all-source objective completeness, full instructor calibration or graphical Minecraft client acceptance.",
-      "generated_refreshed_at": "2026-10-07",
+      "generated_refreshed_at": "2026-10-15",
       "generated_refresh_method": "Refreshed only the BLOCKSMITH_SOURCE_SYNC section from frozen LearnCpp and RIP Tutorial objective ledgers; preserved the authored lesson body and original technical review method."
     },
     {
@@ -1721,7 +1721,7 @@
       "reviewed_at": "2026-10-07",
       "reviewer": "root",
       "lesson": "course_data/lessons/45.md",
-      "lesson_sha256": "a422d016f45173505d7b762c877c338136980ee574027c56fb979d63e935ab07",
+      "lesson_sha256": "1e2de3b480d6087bf08055193dfb0c45d551ae6734e9e4dda9b87a20606f4f46",
       "method": "Authored and reviewed original server/lab explanation, exact interfaces and boundary cases, worked observation, source-topic investigations, actual registered checks and three challenge-specific hints; read mapped teaching evidence and source qualifications.",
       "source_objectives": {
         "learncpp": [
@@ -1735,7 +1735,7 @@
         ]
       },
       "limitations": "This technical lesson review does not claim learner completion, all-source objective completeness, full instructor calibration or graphical Minecraft client acceptance.",
-      "generated_refreshed_at": "2026-10-07",
+      "generated_refreshed_at": "2026-10-15",
       "generated_refresh_method": "Refreshed only the BLOCKSMITH_SOURCE_SYNC section from frozen LearnCpp and RIP Tutorial objective ledgers; preserved the authored lesson body and original technical review method."
     },
     {
@@ -1744,14 +1744,14 @@
       "reviewed_at": "2026-10-07",
       "reviewer": "root",
       "lesson": "course_data/lessons/46.md",
-      "lesson_sha256": "fa878572197e4c15de5442f9f5dc600054520599f5e2562b3b36a6fa6d3013fe",
+      "lesson_sha256": "d38bcee5e1af51ce2c9f98c9df1615fa67678c5015f35afc7c7a305edeb0f8eb",
       "method": "Authored and reviewed original server/lab explanation, exact interfaces and boundary cases, worked observation, source-topic investigations, actual registered checks and three challenge-specific hints; read mapped teaching evidence and source qualifications.",
       "source_objectives": {
         "learncpp": [],
         "riptutorial": []
       },
       "limitations": "This technical lesson review does not claim learner completion, all-source objective completeness, full instructor calibration or graphical Minecraft client acceptance.",
-      "generated_refreshed_at": "2026-10-07",
+      "generated_refreshed_at": "2026-10-15",
       "generated_refresh_method": "Refreshed only the BLOCKSMITH_SOURCE_SYNC section from frozen LearnCpp and RIP Tutorial objective ledgers; preserved the authored lesson body and original technical review method.",
       "additional_typed_probe_reviewed_at": "2026-10-07"
     },
@@ -1761,7 +1761,7 @@
       "reviewed_at": "2026-10-07",
       "reviewer": "root",
       "lesson": "course_data/lessons/47.md",
-      "lesson_sha256": "ff4e3421ea54a14b2e264a698ec43147d885586b54f8280ed249cb58fd4d9435",
+      "lesson_sha256": "d6573162a908ca105e8a4f87ad92bffc4601aa4120da189fe16630ea1aedd596",
       "method": "Authored and reviewed original server/lab explanation, exact interfaces and boundary cases, worked observation, source-topic investigations, actual registered checks and three challenge-specific hints; read mapped teaching evidence and source qualifications.",
       "source_objectives": {
         "learncpp": [
@@ -1817,7 +1817,7 @@
         ]
       },
       "limitations": "This technical lesson review does not claim learner completion, all-source objective completeness, full instructor calibration or graphical Minecraft client acceptance.",
-      "generated_refreshed_at": "2026-10-07",
+      "generated_refreshed_at": "2026-10-15",
       "generated_refresh_method": "Refreshed only the BLOCKSMITH_SOURCE_SYNC section from frozen LearnCpp and RIP Tutorial objective ledgers; preserved the authored lesson body and original technical review method."
     },
     {
@@ -1826,7 +1826,7 @@
       "reviewed_at": "2026-10-07",
       "reviewer": "root",
       "lesson": "course_data/lessons/48.md",
-      "lesson_sha256": "92293384d225dae2842b011dcf256074e045a5afeec7c589ed67d5b0a31370eb",
+      "lesson_sha256": "d16e9dc30188b29ef1e4cadd854fcc12f8f0b887e21282601cac557cbb6db4d9",
       "method": "Authored and reviewed original server/lab explanation, exact interfaces and boundary cases, worked observation, source-topic investigations, actual registered checks and three challenge-specific hints; read mapped teaching evidence and source qualifications.",
       "source_objectives": {
         "learncpp": [],
@@ -1844,7 +1844,7 @@
         ]
       },
       "limitations": "This technical lesson review does not claim learner completion, all-source objective completeness, full instructor calibration or graphical Minecraft client acceptance.",
-      "generated_refreshed_at": "2026-10-07",
+      "generated_refreshed_at": "2026-10-15",
       "generated_refresh_method": "Refreshed only the BLOCKSMITH_SOURCE_SYNC section from frozen LearnCpp and RIP Tutorial objective ledgers; preserved the authored lesson body and original technical review method."
     },
     {
@@ -1853,7 +1853,7 @@
       "reviewed_at": "2026-10-07",
       "reviewer": "root",
       "lesson": "course_data/lessons/49.md",
-      "lesson_sha256": "8c13cf9e979fad95965ce82401ceec30ec16e81539abcf0a3e1706edf8b6a6b2",
+      "lesson_sha256": "d8e1cbd36286814dfee0cb8b0393975c813559b00117243de88272e9243b88b0",
       "method": "Authored and reviewed original server/lab explanation, exact interfaces and boundary cases, worked observation, source-topic investigations, actual registered checks and three challenge-specific hints; read mapped teaching evidence and source qualifications.",
       "source_objectives": {
         "learncpp": [],
@@ -1882,7 +1882,7 @@
         ]
       },
       "limitations": "This technical lesson review does not claim learner completion, all-source objective completeness, full instructor calibration or graphical Minecraft client acceptance.",
-      "generated_refreshed_at": "2026-10-07",
+      "generated_refreshed_at": "2026-10-15",
       "generated_refresh_method": "Refreshed only the BLOCKSMITH_SOURCE_SYNC section from frozen LearnCpp and RIP Tutorial objective ledgers; preserved the authored lesson body and original technical review method."
     },
     {
@@ -1891,7 +1891,7 @@
       "reviewed_at": "2026-10-07",
       "reviewer": "root",
       "lesson": "course_data/lessons/50.md",
-      "lesson_sha256": "6c4b7d33a1de4a9958abe4bf2eacf4fdd23f2effdc3ca8b8a306de13cf210758",
+      "lesson_sha256": "49356f870c9100eec1d40aecc1ddc9777af5e501ef1b8daadba06fa8a97a825a",
       "method": "Authored and reviewed original server/lab explanation, exact interfaces and boundary cases, worked observation, source-topic investigations, actual registered checks and three challenge-specific hints; read mapped teaching evidence and source qualifications.",
       "source_objectives": {
         "learncpp": [],
@@ -1905,7 +1905,7 @@
         ]
       },
       "limitations": "This technical lesson review does not claim learner completion, all-source objective completeness, full instructor calibration or graphical Minecraft client acceptance.",
-      "generated_refreshed_at": "2026-10-07",
+      "generated_refreshed_at": "2026-10-15",
       "generated_refresh_method": "Refreshed only the BLOCKSMITH_SOURCE_SYNC section from frozen LearnCpp and RIP Tutorial objective ledgers; preserved the authored lesson body and original technical review method."
     },
     {
@@ -1914,7 +1914,7 @@
       "reviewed_at": "2026-10-07",
       "reviewer": "root",
       "lesson": "course_data/lessons/51.md",
-      "lesson_sha256": "55384d9931882d1e64d40cfe1e0230652a2a1f8844af3addbc426abd9cd93ad0",
+      "lesson_sha256": "40bccebb72b53c818eb7762b8869ada6fd1265ec894d9bad3da10a5686ea29c1",
       "method": "Authored and reviewed original server/lab explanation, exact interfaces and boundary cases, worked observation, source-topic investigations, actual registered checks and three challenge-specific hints; read mapped teaching evidence and source qualifications.",
       "source_objectives": {
         "learncpp": [],
@@ -1932,7 +1932,7 @@
         ]
       },
       "limitations": "This technical lesson review does not claim learner completion, all-source objective completeness, full instructor calibration or graphical Minecraft client acceptance.",
-      "generated_refreshed_at": "2026-10-07",
+      "generated_refreshed_at": "2026-10-15",
       "generated_refresh_method": "Refreshed only the BLOCKSMITH_SOURCE_SYNC section from frozen LearnCpp and RIP Tutorial objective ledgers; preserved the authored lesson body and original technical review method."
     },
     {
@@ -1941,7 +1941,7 @@
       "reviewed_at": "2026-10-07",
       "reviewer": "root",
       "lesson": "course_data/lessons/52.md",
-      "lesson_sha256": "1e142bf78674ed7608987f8565cc9727a55c549b78c8c014a6dbea32b5774046",
+      "lesson_sha256": "b25b4896a8936c9fef4529b93ceaca4b29e00e98d8fd3a94abb3f93a0db55032",
       "method": "Authored and reviewed original server/lab explanation, exact interfaces and boundary cases, worked observation, source-topic investigations, actual registered checks and three challenge-specific hints; read mapped teaching evidence and source qualifications.",
       "source_objectives": {
         "learncpp": [],
@@ -1953,7 +1953,7 @@
         ]
       },
       "limitations": "This technical lesson review does not claim learner completion, all-source objective completeness, full instructor calibration or graphical Minecraft client acceptance.",
-      "generated_refreshed_at": "2026-10-07",
+      "generated_refreshed_at": "2026-10-15",
       "generated_refresh_method": "Refreshed only the BLOCKSMITH_SOURCE_SYNC section from frozen LearnCpp and RIP Tutorial objective ledgers; preserved the authored lesson body and original technical review method."
     },
     {
@@ -1962,7 +1962,7 @@
       "reviewed_at": "2026-10-07",
       "reviewer": "root",
       "lesson": "course_data/lessons/53.md",
-      "lesson_sha256": "c5f1b012a03281e00725da81ec5eee788dea6bcc96af3302c417b9303b921641",
+      "lesson_sha256": "0fa0a562b146047979b0d5c8da1f3b9091fc3fa5c33804079eaa6971d2c3510c",
       "method": "Authored and reviewed original server/lab explanation, exact interfaces and boundary cases, worked observation, source-topic investigations, actual registered checks and three challenge-specific hints; read mapped teaching evidence and source qualifications.",
       "source_objectives": {
         "learncpp": [],
@@ -1974,7 +1974,7 @@
         ]
       },
       "limitations": "This technical lesson review does not claim learner completion, all-source objective completeness, full instructor calibration or graphical Minecraft client acceptance.",
-      "generated_refreshed_at": "2026-10-07",
+      "generated_refreshed_at": "2026-10-15",
       "generated_refresh_method": "Refreshed only the BLOCKSMITH_SOURCE_SYNC section from frozen LearnCpp and RIP Tutorial objective ledgers; preserved the authored lesson body and original technical review method."
     },
     {
@@ -1983,7 +1983,7 @@
       "reviewed_at": "2026-10-07",
       "reviewer": "root",
       "lesson": "course_data/lessons/54.md",
-      "lesson_sha256": "5fccfb38ca745784a612c9344946067592407adebdb082b711cb5de0f1c36a44",
+      "lesson_sha256": "d8836a5171362197472cad2d2b5f0abc712f52a5c32ff87245be071b198e499f",
       "method": "Authored and reviewed original server/lab explanation, exact interfaces and boundary cases, worked observation, source-topic investigations, actual registered checks and three challenge-specific hints; read mapped teaching evidence and source qualifications.",
       "source_objectives": {
         "learncpp": [],
@@ -2024,7 +2024,7 @@
         ]
       },
       "limitations": "This technical lesson review does not claim learner completion, all-source objective completeness, full instructor calibration or graphical Minecraft client acceptance.",
-      "generated_refreshed_at": "2026-10-07",
+      "generated_refreshed_at": "2026-10-15",
       "generated_refresh_method": "Refreshed only the BLOCKSMITH_SOURCE_SYNC section from frozen LearnCpp and RIP Tutorial objective ledgers; preserved the authored lesson body and original technical review method."
     }
   ]

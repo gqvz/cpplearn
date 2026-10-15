@@ -49,7 +49,7 @@ Scalar value{.block_state = 16};
 ```
 
 Complete these small investigations and attach the report with
-`./course record-review 62 --evidence REPORT.md`:
+the stage 62 review evidence form:
 
 1. **62.layout:** Declare integer, double, and array alternatives. Assert the
    union's size is at least each member's size and its alignment satisfies each

@@ -35,7 +35,7 @@ The earlier restricted execution denied sockets and LeakSanitizer runtime access
 
 TSan and OpenMP executed small probes. Their availability does not establish race freedom or server throughput. The C++23 standard-modules compile case is unsupported because this invocation could not find `gcm.cache/std.gcm`; the required fallback and capability analysis is recorded in `course_data/lessons/65a.md` and `/tmp/blocksmith-investigation-reference/analysis/standard-modules.md`. Full diagnostic output is stored in `course_data/toolchain.json`.
 
-Re-run `./course doctor --modernization --json` on the machine where you implement the course. GCC language support and libstdc++ library support must be investigated separately: [GCC standards status](https://gcc.gnu.org/projects/cxx-status.html), [libstdc++ status](https://gcc.gnu.org/onlinedocs/libstdc++/manual/status.html).
+Re-run the environment doctor with C++23 probes (`python3 -m blocksmith.worker doctor --modernization`) on the machine where you implement the course. GCC language support and libstdc++ library support must be investigated separately: [GCC standards status](https://gcc.gnu.org/projects/cxx-status.html), [libstdc++ status](https://gcc.gnu.org/onlinedocs/libstdc++/manual/status.html).
 
 ## Server workload validation
 

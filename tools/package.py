@@ -7,7 +7,7 @@ from pathlib import Path
 import tarfile
 
 ROOT = Path(__file__).resolve().parents[1]
-INCLUDE = ["course", "README.md", "CMakeLists.txt", "course_data", "learner", "tests", "tools", "docs", "web"]
+INCLUDE = ["blocksmith", "README.md", "pyproject.toml", "CMakeLists.txt", "course_data", "learner", "tests", "tools", "docs", "web"]
 
 
 def main():
@@ -30,6 +30,7 @@ def main():
     files.append(ROOT / "sources/dependencies.lock.json")
     files = sorted({path for path in files if "__pycache__" not in path.parts and
                     not path.name.endswith(".pyc") and "instructor" not in path.relative_to(ROOT).parts
+                    and "extra_inputs" not in path.relative_to(ROOT).parts
                     and path.relative_to(ROOT).as_posix() != "docs/INSTRUCTOR.md"})
     manifest = {str(path.relative_to(ROOT)): hashlib.sha256(path.read_bytes()).hexdigest() for path in files}
     args.output.parent.mkdir(parents=True, exist_ok=True)

@@ -23,7 +23,7 @@ passed 6, 9, and 16 checks respectively; they are deliberately generated
 variants rather than historical learner submissions. The independent blocking
 status implementation also passed its six-check prefix.
 
-All 249 companion fixtures pass. Compiler investigations report 90 passes,
+All 720 companion fixtures pass. Compiler investigations report 90 passes,
 one unsupported standard-module case, and zero failures; the unsupported case
 has reviewed analysis and is never recorded as an executable pass. Two actual
 vanilla clients joined, mutually rendered, moved, flew, chatted, and edited

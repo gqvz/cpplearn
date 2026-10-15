@@ -1,4 +1,4 @@
-"""Blocksmith course orchestration. No network access on the learning path."""
+"""Blocksmith course engine: catalog, checks, progress, audit. No network access on the learning path."""
 from __future__ import annotations
 
 import argparse
@@ -14,8 +14,9 @@ import subprocess
 import sys
 import tempfile
 
-from check_lab import run_cases
-from modernization import FEATURES
+from . import progress_store
+from .check_lab import run_cases
+from .modernization import FEATURES
 
 ROOT = Path(__file__).resolve().parents[1]
 SUFFIXES = {6: ("a", "b"), 7: ("a",), 14: ("a",), 15: ("a",),
@@ -51,11 +52,17 @@ def get_stage(value):
 
 def lesson_view(stage, include_sources=False):
     """Keep the coverage ledger available without putting it in the lesson flow."""
-    text = (ROOT / stage["lesson"]).read_text()
-    if include_sources:
-        return text
+    lesson_path = ROOT / stage["lesson"]
+    text = lesson_path.read_text()
     start = "<!-- BLOCKSMITH_SOURCE_SYNC_START -->"
     end = "<!-- BLOCKSMITH_SOURCE_SYNC_END -->"
+    sources_path = lesson_path.with_name(f"{lesson_path.stem}.sources.md")
+    if include_sources:
+        if sources_path.is_file() and start in text and end in text:
+            generated = sources_path.read_text()
+            return re.sub(re.escape(start) + r".*?" + re.escape(end),
+                          lambda _: generated, text, count=1, flags=re.S)
+        return text
     if start not in text or end not in text:
         return text
     readings, objectives = [], 0
@@ -76,9 +83,8 @@ def lesson_view(stage, include_sources=False):
                 page_text = ", ".join(map(str, pages))
                 readings.append(f"- RIP Tutorial chapter {entry['chapter']}: {entry['title']}"
                                 + (f" — PDF pages {page_text}" if pages else ""))
-    readings.extend(["", f"Required source exercises and review tasks ({objectives} objectives): "
-                     f"`./course show {stage['id']} --sources`. These are part of stage completion; "
-                     "the detailed view also includes frozen source locations and coverage metadata."])
+    readings.extend(["", f"Reading objectives for this stage ({objectives}): "
+                     f"the stage's source crosswalk (`course_data/lessons/{stage['id']}.sources.md`). Each has an optional practice prompt; the stage's own server task, lab, investigations and review are what complete it."])
     return re.sub(re.escape(start) + r".*?" + re.escape(end),
                   lambda _: "\n".join(readings), text, count=1, flags=re.S)
 
@@ -96,18 +102,31 @@ def compiler_identity():
     return executable + "\n" + result.stdout
 
 
-def lesson_dependencies(lesson):
-    """Include local companion requirements when computing validation status."""
+def lesson_dependencies(lesson, root=None, read_text=None):
+    """Lesson, its generated sources and every local markdown it links, as resolved paths.
+
+    ``read_text(path)`` may be supplied to read through a snapshot cache; it returns
+    None for a missing file.
+    """
+    root = (root or ROOT).resolve()
+    if read_text is None:
+        def read_text(path):
+            return path.read_text() if path.is_file() else None
     pending, visited = [lesson], set()
-    root = ROOT.resolve()
     while pending:
         path = pending.pop().resolve()
         if path in visited or not path.is_relative_to(root):
             continue
         visited.add(path)
-        if not path.is_file() or path.suffix != ".md":
+        if path.suffix != ".md":
             continue
-        for target in re.findall(r"\]\(([^)]+)\)", path.read_text()):
+        text = read_text(path)
+        if text is None:
+            continue
+        sources = path.with_name(f"{path.stem}.sources.md")
+        if sources != path and sources.is_file():
+            pending.append(sources)
+        for target in re.findall(r"\]\(([^)]+)\)", text):
             target = target.split("#", 1)[0].strip().strip("<>")
             if not target or "://" in target or target.startswith("mailto:"):
                 continue
@@ -117,60 +136,66 @@ def lesson_dependencies(lesson):
     return visited
 
 
-def fingerprint(stage, category="lab"):
-    """Content based: editing and then restoring a source restores validation."""
-    files = {ROOT / "CMakeLists.txt", ROOT / "tools/course_cli.py",
-             ROOT / "tools/modernization.py", ROOT / "sources/dependencies.lock.json",
-             ROOT / "learner/labs" / f"{stage}.cpp"}
-    files.update((ROOT / "learner/include").rglob("*"))
-    lesson = ROOT / get_stage(stage).get("lesson", f"course_data/lessons/{stage}.md")
-    files.update(lesson_dependencies(lesson))
+def fingerprint_inputs(root, stage_id, category, lesson_files):
+    """The files whose content decides whether a recorded result is still current."""
+    files = {root / "CMakeLists.txt", root / "blocksmith/core.py",
+             root / "blocksmith/modernization.py", root / "sources/dependencies.lock.json",
+             root / "learner/labs" / f"{stage_id}.cpp"}
+    files.update((root / "learner/include").rglob("*"))
+    files.update(lesson_files)
     if category == "lab":
-        files.update([ROOT / "tests/lab_driver.cpp", ROOT / "tools/check_lab.py"])
+        files.update((root / "tests/lab_driver.cpp", root / "blocksmith/check_lab.py"))
     elif category == "compile":
-        files.update((ROOT / "learner/investigations" / stage).rglob("*"))
+        files.update((root / "learner/investigations" / stage_id).rglob("*"))
     else:
-        files.update((ROOT / "learner/src").rglob("*"))
-        files.add(ROOT / "tests/wire.py")
-        files.add(ROOT / "tests/offline.py")
-        files.add(ROOT / "tests/wire_stages.json")
-        files.add(ROOT / "tests/offline_stages.json")
-        files.add(ROOT / "tests/protocol_unit.cpp")
-        files.update((ROOT / "sources/protocol").rglob("*"))
+        files.update((root / "learner/src").rglob("*"))
+        files.update({root / "tests/wire.py", root / "tests/offline.py",
+                      root / "tests/wire_stages.json", root / "tests/offline_stages.json",
+                      root / "tests/protocol_unit.cpp"})
+        files.update((root / "sources/protocol").rglob("*"))
     if category in ("review", "client"):
-        files.update((ROOT / "learner/src").rglob("*"))
+        files.update((root / "learner/src").rglob("*"))
+    return files
+
+
+def fingerprint_digest(root, compiler, stage, check_cases, compile_cases, files, read_bytes):
+    """Hash of everything above; ``read_bytes(path)`` returns None for non-files."""
     digest = hashlib.sha256()
-    digest.update(compiler_identity().encode())
-    digest.update(json.dumps(get_stage(stage), sort_keys=True).encode())
-    digest.update(json.dumps(read_json(ROOT / "course_data/checks.json", {}).get(stage, []),
-                             sort_keys=True).encode())
-    digest.update(json.dumps(read_json(ROOT / "course_data/compile_checks.json", {}).get(stage, []),
-                             sort_keys=True).encode())
+    digest.update(compiler.encode())
+    digest.update(json.dumps(stage, sort_keys=True).encode())
+    digest.update(json.dumps(check_cases, sort_keys=True).encode())
+    digest.update(json.dumps(compile_cases, sort_keys=True).encode())
     for path in sorted(files):
-        if path.is_file():
-            digest.update(str(path.relative_to(ROOT)).encode())
-            digest.update(path.read_bytes())
+        payload = read_bytes(path)
+        if payload is not None:
+            digest.update(str(path.relative_to(root)).encode())
+            digest.update(payload)
     return digest.hexdigest()
 
 
+def fingerprint(stage, category="lab"):
+    """Content based: editing and then restoring a source restores validation."""
+    info = get_stage(stage)
+    lesson = ROOT / info.get("lesson", f"course_data/lessons/{stage}.md")
+    files = fingerprint_inputs(ROOT, stage, category, lesson_dependencies(lesson))
+    return fingerprint_digest(
+        ROOT, compiler_identity(), info,
+        read_json(ROOT / "course_data/checks.json", {}).get(stage, []),
+        read_json(ROOT / "course_data/compile_checks.json", {}).get(stage, []),
+        files, lambda path: path.read_bytes() if path.is_file() else None)
+
+
 def history():
-    return read_json(ROOT / ".blocksmith/history.json", {"schema_version": 1, "runs": []})
+    return progress_store.load(ROOT / ".blocksmith/history.json")
 
 
 def record(stage, category, result, evidence=None):
-    state = history()
     item = {"stage": stage, "category": category, "time": timestamp(),
             "fingerprint": fingerprint(stage, category), "result": result}
     if evidence:
         item["evidence_path"] = str(evidence.resolve())
         item["evidence_sha256"] = hashlib.sha256(evidence.read_bytes()).hexdigest()
-    state["runs"].append(item)
-    path = ROOT / ".blocksmith/history.json"
-    path.parent.mkdir(exist_ok=True)
-    # Atomic replacement prevents partially written progress after interruption.
-    temporary = path.with_suffix(".tmp")
-    temporary.write_text(json.dumps(state, indent=2) + "\n")
-    temporary.replace(path)
+    progress_store.append(ROOT / ".blocksmith/history.json", item)
 
 
 def current(stage, category):
@@ -414,11 +439,12 @@ def coverage(source):
                  if exercise.get("check_id")}
     check_ids.update(case["name"] for cases in read_json(ROOT / "course_data/compile_checks.json", {}).values()
                      for case in cases)
-    reviews = {review["id"] for stage in catalog() for review in stage.get("reviews", [])}
+    # An objective is covered when it is author-reviewed, mapped to a teaching stage, and
+    # backed by something: a stage-owned exercise/check, or an authored practice prompt.
     checked = [objective for objective in reviewed if objective.get("description") and
-               objective.get("exercises") and set(objective["exercises"]).issubset(exercises) and
-               ((objective.get("checks") and set(objective["checks"]).issubset(check_ids)) or
-                (objective.get("review_evidence") and set(objective["review_evidence"]).issubset(reviews)))]
+               (set(objective.get("exercises", [])) & exercises or
+                set(objective.get("checks", [])) & check_ids or
+                objective.get("practice") or objective.get("reflection"))]
     chapters = {entry.get("chapter") for entry in entries if entry.get("chapter") is not None}
     frozen = bool(inventory.get("freeze", {}).get("complete", False))
     return {"source": source, "inventory": str(path.relative_to(ROOT)),
@@ -529,155 +555,24 @@ def doctor(include_modernization=False):
     return result
 
 
-def main(argv=None):
-    parser = argparse.ArgumentParser(description="Blocksmith: learn C++ by implementing a Minecraft server")
-    subs = parser.add_subparsers(dest="command", required=True)
-    ls = subs.add_parser("list")
-    ls.add_argument("--json", action="store_true")
-    web = subs.add_parser("web", help="open the local course workspace in a browser")
-    web.add_argument("--host", default="127.0.0.1",
-                     help="bind address (default 127.0.0.1; specify an interface IP for remote access)")
-    web.add_argument("--port", type=int, default=8040)
-    web.add_argument("--no-browser", action="store_true",
-                     help="serve without opening the system browser")
-    show = subs.add_parser("show")
-    show.add_argument("stage", type=stage_id)
-    show.add_argument("--sources", action="store_true",
-                      help="include the full source-objective crosswalk, exercises, and audit metadata")
-    hint = subs.add_parser("hint")
-    hint.add_argument("stage", type=stage_id)
-    hint.add_argument("--level", type=int, choices=(1, 2, 3), default=1)
-    test = subs.add_parser("test")
-    selection = test.add_mutually_exclusive_group(required=True)
-    selection.add_argument("stage", nargs="?", type=stage_id)
-    selection.add_argument("--through", type=stage_id)
-    test.add_argument("--build-dir", type=Path, default=ROOT / "build")
-    test.add_argument("--json", action="store_true")
-    progress = subs.add_parser("progress")
-    progress.add_argument("--json", action="store_true")
-    progress.add_argument("--history", action="store_true")
-    cov = subs.add_parser("coverage")
-    cov.add_argument("--source", choices=("learncpp", "riptutorial"), required=True)
-    cov.add_argument("--json", action="store_true")
-    cov.add_argument("--strict", action="store_true")
-    for command in ("doctor", "audit"):
-        sub = subs.add_parser(command)
-        sub.add_argument("--json", action="store_true")
-        if command == "doctor":
-            sub.add_argument("--modernization", action="store_true", help="probe all 20 C++23 overview features")
-    for command in ("record-review", "record-client"):
-        sub = subs.add_parser(command)
-        sub.add_argument("stage", type=stage_id)
-        sub.add_argument("--evidence", type=Path, required=True)
-    args = parser.parse_args(argv)
-    try:
-        if args.command == "web":
-            from web_server import main as web_main
-            options = ["--host", args.host, "--port", str(args.port)]
-            if args.no_browser:
-                options.append("--no-browser")
-            return web_main(options)
-        elif args.command == "list":
-            stages = catalog()
-            if args.json:
-                print(json.dumps(stages, indent=2))
-            else:
-                for stage in stages:
-                    print(f"{stage['id']:3}  {stage['title']}")
-                print(f"\n{len(stages)} stages. Suffix stages run immediately after their numbered stage.")
-        elif args.command == "show":
-            stage = get_stage(args.stage)
-            print(lesson_view(stage, include_sources=args.sources))
-            investigations = read_json(ROOT / "course_data/compile_checks.json", {}).get(args.stage, [])
-            if investigations:
-                print("\nRequired compile investigations (independent from the companion text lab):")
-                for case in investigations:
-                    print(f"- {case['name']}: learner/investigations/{args.stage}/{case['file']} — "
-                          f"expected {case['expect']} in {case.get('standard', 'c++20')}")
-                    print(f"  {case.get('task', '')}")
-            for kind, filename in (("Offline server", "offline_stages.json"), ("Live wire", "wire_stages.json")):
-                registry = read_json(ROOT / "tests" / filename, {})
-                if isinstance(registry, dict) and args.stage in registry.get("supported_stages", []):
-                    print(f"\n{kind} contract: {registry.get('contracts', {}).get(args.stage, 'see registry')}")
-                    print("Interfaces and evidence limits: docs/SERVER_CHECKS.md")
-            for prerequisite in stage.get("prerequisites", []):
-                if current(prerequisite, "lab") != "passed":
-                    print(f"Recommended prerequisite {prerequisite}: {current(prerequisite, 'lab')}")
-        elif args.command == "hint":
-            hints = get_stage(args.stage)["hints"]
-            value = (hints[("conceptual", "structural", "pseudocode")[args.level - 1]]
-                     if isinstance(hints, dict) else hints[args.level - 1])
-            print(value if isinstance(value, str) else value.get("text", json.dumps(value)))
-        elif args.command == "test":
-            selected = ORDER[:ORDER.index(args.through) + 1] if args.through else [args.stage]
-            results = []
-            for identifier in selected:
-                result = test_one(identifier, args.build_dir.resolve())
-                results.append(result)
-                if not args.json:
-                    print_test(result)
-            if args.json:
-                print(json.dumps(results, indent=2))
-            return 0 if all(result["lab"]["status"] == "passed" and
-                            result["compile"]["status"] in ("passed", "not-required") and
-                            result["unit"]["status"] in ("passed", "not-required") and
-                            (result["stage"] not in wire_stages() or result["wire"]["status"] == "passed")
-                            for result in results) else 1
-        elif args.command == "progress":
-            if args.history:
-                print(json.dumps(history(), indent=2))
-            else:
-                statuses = [{"stage": identifier, **{category: current(identifier, category)
-                             for category in ("lab", "compile", "unit", "wire", "review", "client")}} for identifier in ORDER]
-                if args.json:
-                    print(json.dumps(statuses, indent=2))
-                else:
-                    print("stage  lab          compile      unit         wire         review       real-client")
-                    for item in statuses:
-                        print(f"{item['stage']:5}  " + " ".join(f"{item[category]:12}" for category in ("lab", "compile", "unit", "wire", "review", "client")))
-                    print("\nSelf-reported evidence is recorded separately; it is not an automated pass.")
-        elif args.command == "coverage":
-            result = coverage(args.source)
-            if args.json:
-                print(json.dumps(result, indent=2))
-            else:
-                print(f"{args.source}: {result['entries']} source entries; {result['chapters']} chapters; "
-                      f"{result['objectives']} objectives; {result['mapped']} mapped; "
-                      f"{result['author_reviewed']} author-reviewed; {result['evidence_mapped']} with reviewed evidence mappings.")
-                print(f"Freeze complete: {result['freeze_complete']}. Coverage complete: {result['complete']}.")
-            return 1 if args.strict and not result["complete"] else 0
-        elif args.command == "doctor":
-            result = doctor(args.modernization)
-            if args.json:
-                print(json.dumps(result, indent=2))
-            else:
-                for name, capability in result["capabilities"].items():
-                    print(f"{name:20} {capability['status']}")
-                    if capability["status"] != "supported":
-                        diagnostic = capability.get("run") or capability.get("compile") or capability
-                        print("  " + (diagnostic.get("stderr") or diagnostic.get("reason", "unavailable"))[-600:].strip())
-            return 0 if result["capabilities"]["c++20"]["status"] == "supported" and result["capabilities"]["zlib"]["status"] == "supported" else 1
-        elif args.command == "audit":
-            result = audit()
-            if args.json:
-                print(json.dumps(result, indent=2))
-            else:
-                for issue in result["issues"]:
-                    print("PENDING " + issue)
-                print("Course authoring complete: " + str(result["complete"]))
-            return 0 if result["complete"] else 1
-        elif args.command in ("record-review", "record-client"):
-            evidence = args.evidence.resolve()
-            if not evidence.is_file() or len(evidence.read_text().strip()) < 40:
-                raise ValueError("Evidence must be an existing substantive text report (at least 40 characters).")
-            category = "review" if args.command == "record-review" else "client"
-            record(args.stage, category, {"status": "self-reported"}, evidence)
-            print(f"{args.stage}: {category} evidence recorded as self-reported, with a content hash.")
-    except (ValueError, KeyError, OSError, json.JSONDecodeError) as error:
-        print(f"course: {error}", file=sys.stderr)
-        return 2
-    return 0
+def hint(stage, level):
+    hints = get_stage(stage)["hints"]
+    value = (hints[("conceptual", "structural", "pseudocode")[level - 1]]
+             if isinstance(hints, dict) else hints[level - 1])
+    return value if isinstance(value, str) else value.get("text", json.dumps(value))
 
 
-if __name__ == "__main__":
-    raise SystemExit(main())
+def progress_table():
+    return [{"stage": identifier, **{category: current(identifier, category)
+             for category in ("lab", "compile", "unit", "wire", "review", "client")}}
+            for identifier in ORDER]
+
+
+def record_evidence(stage, category, evidence):
+    """Store self-reported review/client evidence with its content hash."""
+    evidence = Path(evidence).resolve()
+    if category not in ("review", "client"):
+        raise ValueError("category must be review or client")
+    if not evidence.is_file() or len(evidence.read_text().strip()) < 40:
+        raise ValueError("Evidence must be an existing substantive text report (at least 40 characters).")
+    record(stage, category, {"status": "self-reported"}, evidence)
