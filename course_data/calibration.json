@@ -1,0 +1,1958 @@
+{
+  "schema_version": 1,
+  "checks_sha256": "724bae58e7b500d1fcfeb793f34879b9a057698799ead65c511fb968f76bece0",
+  "companion_passed_stages": [
+    "01",
+    "02",
+    "03",
+    "04",
+    "05",
+    "06",
+    "06a",
+    "06b",
+    "07",
+    "07a",
+    "08",
+    "09",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "14a",
+    "15",
+    "15a",
+    "16",
+    "17",
+    "18",
+    "19",
+    "20",
+    "20a",
+    "21",
+    "22",
+    "23",
+    "24",
+    "25",
+    "26",
+    "27",
+    "28",
+    "29",
+    "30",
+    "31",
+    "32",
+    "32a",
+    "32b",
+    "33",
+    "34",
+    "35",
+    "36",
+    "36a",
+    "37",
+    "38",
+    "39",
+    "40",
+    "40a",
+    "41",
+    "42",
+    "43",
+    "43a",
+    "44",
+    "45",
+    "46",
+    "47",
+    "48",
+    "49",
+    "50",
+    "51",
+    "52",
+    "53",
+    "54",
+    "55",
+    "56",
+    "57",
+    "58",
+    "59",
+    "59a",
+    "60",
+    "61",
+    "62",
+    "63",
+    "64",
+    "65",
+    "65a",
+    "65b",
+    "66"
+  ],
+  "companion_failed_stages": [],
+  "fixture_count": 249,
+  "mutants_rejected": [
+    {
+      "name": "wrong half-open buffer bound",
+      "stage": "14",
+      "failing_case": "14.case1"
+    },
+    {
+      "name": "constant output",
+      "stage": "01",
+      "failing_case": "01.case1"
+    },
+    {
+      "name": "view always considered live",
+      "stage": "14a",
+      "failing_case": "14a.case1"
+    },
+    {
+      "name": "drop equivalent sort keys",
+      "stage": "32a",
+      "failing_case": "32a.case1"
+    }
+  ],
+  "compile_results": [
+    {
+      "stage": "06a",
+      "name": "06a.initialization",
+      "status": "passed",
+      "expect": "accept"
+    },
+    {
+      "stage": "07a",
+      "name": "07a.narrowing",
+      "status": "passed",
+      "expect": "reject"
+    },
+    {
+      "stage": "07a",
+      "name": "07a.checked_conversion",
+      "status": "passed",
+      "expect": "accept"
+    },
+    {
+      "stage": "14a",
+      "name": "14a.const_view",
+      "status": "passed",
+      "expect": "reject"
+    },
+    {
+      "stage": "14a",
+      "name": "14a.view_lifetime",
+      "status": "passed",
+      "expect": "accept"
+    },
+    {
+      "stage": "15a",
+      "name": "15a.relocation",
+      "status": "passed",
+      "expect": "accept"
+    },
+    {
+      "stage": "15a",
+      "name": "15a.rule_zero_traits",
+      "status": "passed",
+      "expect": "accept"
+    },
+    {
+      "stage": "20a",
+      "name": "20a.container_types",
+      "status": "passed",
+      "expect": "accept"
+    },
+    {
+      "stage": "20a",
+      "name": "20a.map_key_const",
+      "status": "passed",
+      "expect": "reject"
+    },
+    {
+      "stage": "32a",
+      "name": "32a.ranking",
+      "status": "passed",
+      "expect": "accept"
+    },
+    {
+      "stage": "32b",
+      "name": "32b.relationships",
+      "status": "passed",
+      "expect": "accept"
+    },
+    {
+      "stage": "36a",
+      "name": "36a.operators",
+      "status": "passed",
+      "expect": "accept"
+    },
+    {
+      "stage": "36a",
+      "name": "36a.explicit_conversion",
+      "status": "passed",
+      "expect": "reject"
+    },
+    {
+      "stage": "39",
+      "name": "39.constant_context",
+      "status": "passed",
+      "expect": "accept"
+    },
+    {
+      "stage": "39",
+      "name": "39.immediate_runtime",
+      "status": "passed",
+      "expect": "reject"
+    },
+    {
+      "stage": "39",
+      "name": "39.constant_initialization",
+      "status": "passed",
+      "expect": "reject"
+    },
+    {
+      "stage": "39",
+      "name": "39.structural_nttp",
+      "status": "passed",
+      "expect": "accept"
+    },
+    {
+      "stage": "39",
+      "name": "39.trailing_return_lookup",
+      "status": "passed",
+      "expect": "accept"
+    },
+    {
+      "stage": "39",
+      "name": "39.non_structural_nttp",
+      "status": "passed",
+      "expect": "reject"
+    },
+    {
+      "stage": "40a",
+      "name": "40a.deduction",
+      "status": "passed",
+      "expect": "accept"
+    },
+    {
+      "stage": "40a",
+      "name": "40a.deleted_overload",
+      "status": "passed",
+      "expect": "reject"
+    },
+    {
+      "stage": "40a",
+      "name": "40a.auto_brace_deduction",
+      "status": "passed",
+      "expect": "accept"
+    },
+    {
+      "stage": "40a",
+      "name": "40a.auto_brace_multiple",
+      "status": "passed",
+      "expect": "reject"
+    },
+    {
+      "stage": "41",
+      "name": "41.adl",
+      "status": "passed",
+      "expect": "accept"
+    },
+    {
+      "stage": "42",
+      "name": "42.constraints",
+      "status": "passed",
+      "expect": "reject"
+    },
+    {
+      "stage": "43",
+      "name": "43.empty_pack",
+      "status": "passed",
+      "expect": "accept"
+    },
+    {
+      "stage": "43",
+      "name": "43.index_sequence_expansion",
+      "status": "passed",
+      "expect": "accept"
+    },
+    {
+      "stage": "43a",
+      "name": "43a.variadic_calls",
+      "status": "passed",
+      "expect": "accept"
+    },
+    {
+      "stage": "44",
+      "name": "44.forwarding",
+      "status": "passed",
+      "expect": "accept"
+    },
+    {
+      "stage": "45",
+      "name": "45.crtp",
+      "status": "passed",
+      "expect": "accept"
+    },
+    {
+      "stage": "47",
+      "name": "47.joining",
+      "status": "passed",
+      "expect": "accept"
+    },
+    {
+      "stage": "48",
+      "name": "48.bounded_queue",
+      "status": "passed",
+      "expect": "accept"
+    },
+    {
+      "stage": "48",
+      "name": "48.shared_lock_contract",
+      "status": "passed",
+      "expect": "accept"
+    },
+    {
+      "stage": "49",
+      "name": "49.future_exception",
+      "status": "passed",
+      "expect": "accept"
+    },
+    {
+      "stage": "50",
+      "name": "50.atomic_counter",
+      "status": "passed",
+      "expect": "accept"
+    },
+    {
+      "stage": "51",
+      "name": "51.publication",
+      "status": "passed",
+      "expect": "accept"
+    },
+    {
+      "stage": "52",
+      "name": "52.semaphore",
+      "status": "passed",
+      "expect": "accept"
+    },
+    {
+      "stage": "57",
+      "name": "57.expression_lifetime",
+      "status": "passed",
+      "expect": "accept"
+    },
+    {
+      "stage": "62",
+      "name": "62.union_lifetime",
+      "status": "passed",
+      "expect": "accept"
+    },
+    {
+      "stage": "65",
+      "name": "65.literal",
+      "status": "passed",
+      "expect": "accept"
+    },
+    {
+      "stage": "59a",
+      "name": "59a.random_access",
+      "status": "passed",
+      "expect": "accept"
+    },
+    {
+      "stage": "59a",
+      "name": "59a.static_library",
+      "status": "passed",
+      "expect": "accept"
+    },
+    {
+      "stage": "59a",
+      "name": "59a.shared_library",
+      "status": "passed",
+      "expect": "accept"
+    },
+    {
+      "stage": "63",
+      "name": "63.cpp98_iterators",
+      "status": "passed",
+      "expect": "accept"
+    },
+    {
+      "stage": "63",
+      "name": "63.cpp11_move_ownership",
+      "status": "passed",
+      "expect": "accept"
+    },
+    {
+      "stage": "63",
+      "name": "63.cpp14_generic_lambda",
+      "status": "passed",
+      "expect": "accept"
+    },
+    {
+      "stage": "63",
+      "name": "63.cpp17_structured_bindings",
+      "status": "passed",
+      "expect": "accept"
+    },
+    {
+      "stage": "63",
+      "name": "63.dynamic_exception_spec",
+      "status": "passed",
+      "expect": "reject"
+    },
+    {
+      "stage": "64",
+      "name": "64.c_abi_static",
+      "status": "passed",
+      "expect": "accept"
+    },
+    {
+      "stage": "64",
+      "name": "64.c_abi_shared",
+      "status": "passed",
+      "expect": "accept"
+    },
+    {
+      "stage": "65a",
+      "name": "65a.constexpr-math",
+      "status": "passed",
+      "expect": "accept"
+    },
+    {
+      "stage": "65a",
+      "name": "65a.constexpr-unique-ptr",
+      "status": "passed",
+      "expect": "accept"
+    },
+    {
+      "stage": "65a",
+      "name": "65a.explicit-object",
+      "status": "passed",
+      "expect": "accept"
+    },
+    {
+      "stage": "65a",
+      "name": "65a.fixed-floats",
+      "status": "passed",
+      "expect": "accept"
+    },
+    {
+      "stage": "65a",
+      "name": "65a.print",
+      "status": "passed",
+      "expect": "accept"
+    },
+    {
+      "stage": "65a",
+      "name": "65a.size-suffix",
+      "status": "passed",
+      "expect": "accept"
+    },
+    {
+      "stage": "65a",
+      "name": "65a.multidimensional-subscript",
+      "status": "passed",
+      "expect": "accept"
+    },
+    {
+      "stage": "65a",
+      "name": "65a.mdspan",
+      "status": "passed",
+      "expect": "accept"
+    },
+    {
+      "stage": "65a",
+      "name": "65a.elifdef",
+      "status": "passed",
+      "expect": "accept"
+    },
+    {
+      "stage": "65a",
+      "name": "65a.warning",
+      "status": "passed",
+      "expect": "accept"
+    },
+    {
+      "stage": "65a",
+      "name": "65a.stacktrace",
+      "status": "passed",
+      "expect": "accept"
+    },
+    {
+      "stage": "65a",
+      "name": "65a.standard-modules",
+      "status": "unsupported",
+      "expect": null
+    },
+    {
+      "stage": "65a",
+      "name": "65a.static-call-subscript",
+      "status": "passed",
+      "expect": "accept"
+    },
+    {
+      "stage": "65a",
+      "name": "65a.constexpr-bitset",
+      "status": "passed",
+      "expect": "accept"
+    },
+    {
+      "stage": "65a",
+      "name": "65a.expected",
+      "status": "passed",
+      "expect": "accept"
+    },
+    {
+      "stage": "65a",
+      "name": "65a.ranges-search",
+      "status": "passed",
+      "expect": "accept"
+    },
+    {
+      "stage": "65a",
+      "name": "65a.string-contains",
+      "status": "passed",
+      "expect": "accept"
+    },
+    {
+      "stage": "65a",
+      "name": "65a.to-underlying",
+      "status": "passed",
+      "expect": "accept"
+    },
+    {
+      "stage": "65a",
+      "name": "65a.unreachable",
+      "status": "passed",
+      "expect": "accept"
+    },
+    {
+      "stage": "65a",
+      "name": "65a.unknown-reference-constexpr",
+      "status": "passed",
+      "expect": "accept"
+    },
+    {
+      "stage": "14",
+      "name": "14.reference_binding",
+      "status": "passed",
+      "expect": "accept"
+    },
+    {
+      "stage": "16",
+      "name": "16.resource_owner",
+      "status": "passed",
+      "expect": "accept"
+    },
+    {
+      "stage": "35",
+      "name": "35.covariant_clone",
+      "status": "passed",
+      "expect": "accept"
+    },
+    {
+      "stage": "35",
+      "name": "35.rtti_contract",
+      "status": "passed",
+      "expect": "accept"
+    },
+    {
+      "stage": "19",
+      "name": "19.result_interfaces",
+      "status": "passed",
+      "expect": "accept"
+    },
+    {
+      "stage": "38",
+      "name": "38.function_copy_contract",
+      "status": "passed",
+      "expect": "reject"
+    },
+    {
+      "stage": "38",
+      "name": "38.function_empty_call",
+      "status": "passed",
+      "expect": "accept"
+    },
+    {
+      "stage": "33",
+      "name": "33.variant_visit_exhaustive",
+      "status": "passed",
+      "expect": "accept"
+    },
+    {
+      "stage": "33",
+      "name": "33.block_dispatch_lifetime",
+      "status": "passed",
+      "expect": "accept"
+    },
+    {
+      "stage": "33",
+      "name": "33.override_mismatch",
+      "status": "passed",
+      "expect": "reject"
+    },
+    {
+      "stage": "17",
+      "name": "17.optional_value_or",
+      "status": "passed",
+      "expect": "accept"
+    },
+    {
+      "stage": "30",
+      "name": "30.regex_commands",
+      "status": "passed",
+      "expect": "accept"
+    },
+    {
+      "stage": "13",
+      "name": "13.const_configuration",
+      "status": "passed",
+      "expect": "accept"
+    },
+    {
+      "stage": "13",
+      "name": "13.const_mutation",
+      "status": "passed",
+      "expect": "reject"
+    },
+    {
+      "stage": "15",
+      "name": "15.buffer_copy_move",
+      "status": "passed",
+      "expect": "accept"
+    },
+    {
+      "stage": "34",
+      "name": "34.patterns_boundary",
+      "status": "passed",
+      "expect": "accept"
+    },
+    {
+      "stage": "34",
+      "name": "34.pimpl_translation_units",
+      "status": "passed",
+      "expect": "accept"
+    },
+    {
+      "stage": "37",
+      "name": "37.member_descriptors",
+      "status": "passed",
+      "expect": "accept"
+    },
+    {
+      "stage": "40",
+      "name": "40.generic_numeric_codec",
+      "status": "passed",
+      "expect": "accept"
+    },
+    {
+      "stage": "46",
+      "name": "46.substitution_diagnosis",
+      "status": "passed",
+      "expect": "accept"
+    },
+    {
+      "stage": "46",
+      "name": "46.hard_instantiation_error",
+      "status": "passed",
+      "expect": "reject"
+    }
+  ],
+  "codec_unit_results": [
+    {
+      "stage": "07",
+      "status": "passed"
+    },
+    {
+      "stage": "08",
+      "status": "passed"
+    },
+    {
+      "stage": "09",
+      "status": "passed"
+    }
+  ],
+  "cumulative_regression_verified": true,
+  "compile_case_count": 91,
+  "compile_passed_cases": 90,
+  "compile_unsupported_cases": 1,
+  "historical_library_checks": {
+    "status": "passed",
+    "required_cases": [
+      {
+        "name": "59a.static_library",
+        "status": "passed",
+        "link_mode": "static"
+      },
+      {
+        "name": "59a.shared_library",
+        "status": "passed",
+        "link_mode": "shared"
+      },
+      {
+        "name": "64.c_abi_static",
+        "status": "passed",
+        "link_mode": "static"
+      },
+      {
+        "name": "64.c_abi_shared",
+        "status": "passed",
+        "link_mode": "shared"
+      }
+    ],
+    "detail": "Validated by the regular mixed-translation-unit course runner with link-and-run."
+  },
+  "compile_checks_sha256": "5d24b8f03f599b7dff1e7e454839790d57f1f3f3a3136cd89bc58f400210ac0f",
+  "reference_runners": {
+    "course_root_argument": "--course-root or BLOCKSMITH_COURSE_ROOT",
+    "temporary_directory": "unique directory below caller cwd/tmp",
+    "lab_summary": "80/80 stages, 249 fixtures; report /tmp/blocksmith-lab-reference/lab_report.json",
+    "mutants_rejected": [
+      "wrong half-open buffer bound",
+      "constant output",
+      "view always considered live",
+      "drop equivalent sort keys"
+    ],
+    "compile_summary": "90 passed, 1 unsupported, 0 failed of 91 cases; 42 / 43 stages; report /tmp/blocksmith-investigation-reference/compile_report.json",
+    "unsupported_capability": "65a.standard-modules: compiler cannot find gcm.cache/std.gcm; required analysis remains assigned.",
+    "compile_report_sha256": "1ffcc83b50e8d8baa013fac4e986a01479c3168e2222db00115e5f845e87937a"
+  },
+  "compile_failed_cases": 0,
+  "current_server_cumulative_gates": {
+    "status": "passed",
+    "check_count": 21,
+    "server_source_sha256": "f2889bfaa0e52024445280eba14f218d7a7878f917c7ccb616374ebd65746fb0",
+    "server_binary_sha256": "5fb0da37cce03dadeac356b0d5388e322744efb0063b3e26b58b26e7e4e4d20c",
+    "implementation_tree_sha256": "cfacfccb684c858fa57515a96134758cb067cf7ad69add1565705bcbd965eef5",
+    "test_harness_sha256": {
+      "progressive.py": "44bc1dda1fb69a218d3eeba2f5e15f67547940414ad6b36ed7d5fb88c9062540",
+      "wire.py": "dc94ba8639046eafe9cccadf6b541f61f31250be4a5cf6b954faa1b9daf17e89",
+      "offline.py": "d241fec376c572a2a83bc96058b425da4dca270761b2233590d10c5a588e6007",
+      "wire_stages.json": "9b4534df2178262206624a1f8fb3cce1dfcdfb9dbcfe3e55890b3e757f25c7f3",
+      "offline_stages.json": "ef1cd39dc25d1eeee51a0ae4fb4b6ab4827931bd911ed0be8df2e274cfaaf759"
+    },
+    "receipt": "instructor-artifacts:root-validation/current/final-progressive.json",
+    "receipt_sha256": "83d354fa1b56fc0d1617ede2394312cc70a0a0138a7ec1e660e66c35bb6c5b06"
+  },
+  "course_cli_integration": {
+    "status": "all-available-checks-passed",
+    "stage_count": 80,
+    "fixtures": 249,
+    "compiler_cases": 91,
+    "passed_compiler_cases": 90,
+    "unsupported_compiler_cases": [
+      "65a.standard-modules"
+    ],
+    "failed": [],
+    "unit_and_offline_stage_count": 16,
+    "wire_stage_count": 15,
+    "report_sha256": "c311cf59766774e9ea2f5d4ac22a758c94b3da8f90f886b14bf2b9af396131d7",
+    "receipt": "instructor-artifacts:root-validation/current/course-cli-integration.json",
+    "scope": "Actual course test --through 66 in an isolated reference checkout using final server source and current compiler/test contracts. Exit 1 honestly preserves the unsupported modules result. Learner reviews and client records remain not-run."
+  },
+  "framework_comparison": {
+    "status": "passed",
+    "cases": 14,
+    "receipt": "instructor-artifacts:framework-comparison/BUILD_RECEIPT.json"
+  },
+  "debugging_investigation": {
+    "status": "observed",
+    "receipt": "instructor-artifacts:debugging-reference",
+    "tools": [
+      "GDB",
+      "gcov"
+    ],
+    "source_statement_execution_percent": 100.0,
+    "source_branch_execution_percent": 100.0,
+    "source_branch_taken_percent": 70.83,
+    "assertion_quality": "Exit-only oracle accepts the bug; range-error assertion rejects it."
+  },
+  "validated_stages": [
+    "01",
+    "02",
+    "03",
+    "04",
+    "05",
+    "06",
+    "06a",
+    "06b",
+    "07",
+    "07a",
+    "08",
+    "09",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "14a",
+    "15",
+    "15a",
+    "16",
+    "17",
+    "18",
+    "19",
+    "20",
+    "20a",
+    "21",
+    "22",
+    "23",
+    "24",
+    "25",
+    "26",
+    "27",
+    "28",
+    "29",
+    "30",
+    "31",
+    "32",
+    "32a",
+    "32b",
+    "33",
+    "34",
+    "35",
+    "36",
+    "36a",
+    "37",
+    "38",
+    "39",
+    "40",
+    "40a",
+    "41",
+    "42",
+    "43",
+    "43a",
+    "44",
+    "45",
+    "46",
+    "47",
+    "48",
+    "49",
+    "50",
+    "51",
+    "52",
+    "53",
+    "54",
+    "55",
+    "56",
+    "57",
+    "58",
+    "59",
+    "59a",
+    "60",
+    "61",
+    "62",
+    "63",
+    "64",
+    "65",
+    "65a",
+    "65b",
+    "66"
+  ],
+  "passed_stages": [
+    "01",
+    "02",
+    "03",
+    "04",
+    "05",
+    "06",
+    "06a",
+    "06b",
+    "07",
+    "07a",
+    "08",
+    "09",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "14a",
+    "15",
+    "15a",
+    "16",
+    "17",
+    "18",
+    "19",
+    "20",
+    "20a",
+    "21",
+    "22",
+    "23",
+    "24",
+    "25",
+    "26",
+    "27",
+    "28",
+    "29",
+    "30",
+    "31",
+    "32",
+    "32a",
+    "32b",
+    "33",
+    "34",
+    "35",
+    "36",
+    "36a",
+    "37",
+    "38",
+    "39",
+    "40",
+    "40a",
+    "41",
+    "42",
+    "43",
+    "43a",
+    "44",
+    "45",
+    "46",
+    "47",
+    "48",
+    "49",
+    "50",
+    "51",
+    "52",
+    "53",
+    "54",
+    "55",
+    "56",
+    "57",
+    "58",
+    "59",
+    "59a",
+    "60",
+    "61",
+    "62",
+    "63",
+    "64",
+    "65",
+    "65b",
+    "66"
+  ],
+  "stage_validations": [
+    {
+      "stage": "01",
+      "status": "passed",
+      "automated_categories": {
+        "lab": "passed",
+        "compile": "not-required",
+        "unit": "passed",
+        "wire": "missing"
+      },
+      "receipt": "instructor-artifacts:root-validation/current/course-cli-integration.json",
+      "receipt_sha256": "c311cf59766774e9ea2f5d4ac22a758c94b3da8f90f886b14bf2b9af396131d7"
+    },
+    {
+      "stage": "02",
+      "status": "passed",
+      "automated_categories": {
+        "lab": "passed",
+        "compile": "not-required",
+        "unit": "not-required",
+        "wire": "missing"
+      },
+      "receipt": "instructor-artifacts:root-validation/current/course-cli-integration.json",
+      "receipt_sha256": "c311cf59766774e9ea2f5d4ac22a758c94b3da8f90f886b14bf2b9af396131d7"
+    },
+    {
+      "stage": "03",
+      "status": "passed",
+      "automated_categories": {
+        "lab": "passed",
+        "compile": "not-required",
+        "unit": "not-required",
+        "wire": "missing"
+      },
+      "receipt": "instructor-artifacts:root-validation/current/course-cli-integration.json",
+      "receipt_sha256": "c311cf59766774e9ea2f5d4ac22a758c94b3da8f90f886b14bf2b9af396131d7"
+    },
+    {
+      "stage": "04",
+      "status": "passed",
+      "automated_categories": {
+        "lab": "passed",
+        "compile": "not-required",
+        "unit": "passed",
+        "wire": "missing"
+      },
+      "receipt": "instructor-artifacts:root-validation/current/course-cli-integration.json",
+      "receipt_sha256": "c311cf59766774e9ea2f5d4ac22a758c94b3da8f90f886b14bf2b9af396131d7"
+    },
+    {
+      "stage": "05",
+      "status": "passed",
+      "automated_categories": {
+        "lab": "passed",
+        "compile": "not-required",
+        "unit": "not-required",
+        "wire": "missing"
+      },
+      "receipt": "instructor-artifacts:root-validation/current/course-cli-integration.json",
+      "receipt_sha256": "c311cf59766774e9ea2f5d4ac22a758c94b3da8f90f886b14bf2b9af396131d7"
+    },
+    {
+      "stage": "06",
+      "status": "passed",
+      "automated_categories": {
+        "lab": "passed",
+        "compile": "not-required",
+        "unit": "not-required",
+        "wire": "missing"
+      },
+      "receipt": "instructor-artifacts:root-validation/current/course-cli-integration.json",
+      "receipt_sha256": "c311cf59766774e9ea2f5d4ac22a758c94b3da8f90f886b14bf2b9af396131d7"
+    },
+    {
+      "stage": "06a",
+      "status": "passed",
+      "automated_categories": {
+        "lab": "passed",
+        "compile": "passed",
+        "unit": "not-required",
+        "wire": "missing"
+      },
+      "receipt": "instructor-artifacts:root-validation/current/course-cli-integration.json",
+      "receipt_sha256": "c311cf59766774e9ea2f5d4ac22a758c94b3da8f90f886b14bf2b9af396131d7"
+    },
+    {
+      "stage": "06b",
+      "status": "passed",
+      "automated_categories": {
+        "lab": "passed",
+        "compile": "not-required",
+        "unit": "not-required",
+        "wire": "missing"
+      },
+      "receipt": "instructor-artifacts:root-validation/current/course-cli-integration.json",
+      "receipt_sha256": "c311cf59766774e9ea2f5d4ac22a758c94b3da8f90f886b14bf2b9af396131d7"
+    },
+    {
+      "stage": "07",
+      "status": "passed",
+      "automated_categories": {
+        "lab": "passed",
+        "compile": "not-required",
+        "unit": "passed",
+        "wire": "passed"
+      },
+      "receipt": "instructor-artifacts:root-validation/current/course-cli-integration.json",
+      "receipt_sha256": "c311cf59766774e9ea2f5d4ac22a758c94b3da8f90f886b14bf2b9af396131d7"
+    },
+    {
+      "stage": "07a",
+      "status": "passed",
+      "automated_categories": {
+        "lab": "passed",
+        "compile": "passed",
+        "unit": "not-required",
+        "wire": "missing"
+      },
+      "receipt": "instructor-artifacts:root-validation/current/course-cli-integration.json",
+      "receipt_sha256": "c311cf59766774e9ea2f5d4ac22a758c94b3da8f90f886b14bf2b9af396131d7"
+    },
+    {
+      "stage": "08",
+      "status": "passed",
+      "automated_categories": {
+        "lab": "passed",
+        "compile": "not-required",
+        "unit": "passed",
+        "wire": "passed"
+      },
+      "receipt": "instructor-artifacts:root-validation/current/course-cli-integration.json",
+      "receipt_sha256": "c311cf59766774e9ea2f5d4ac22a758c94b3da8f90f886b14bf2b9af396131d7"
+    },
+    {
+      "stage": "09",
+      "status": "passed",
+      "automated_categories": {
+        "lab": "passed",
+        "compile": "not-required",
+        "unit": "passed",
+        "wire": "passed"
+      },
+      "receipt": "instructor-artifacts:root-validation/current/course-cli-integration.json",
+      "receipt_sha256": "c311cf59766774e9ea2f5d4ac22a758c94b3da8f90f886b14bf2b9af396131d7"
+    },
+    {
+      "stage": "10",
+      "status": "passed",
+      "automated_categories": {
+        "lab": "passed",
+        "compile": "not-required",
+        "unit": "not-required",
+        "wire": "passed"
+      },
+      "receipt": "instructor-artifacts:root-validation/current/course-cli-integration.json",
+      "receipt_sha256": "c311cf59766774e9ea2f5d4ac22a758c94b3da8f90f886b14bf2b9af396131d7"
+    },
+    {
+      "stage": "11",
+      "status": "passed",
+      "automated_categories": {
+        "lab": "passed",
+        "compile": "not-required",
+        "unit": "not-required",
+        "wire": "passed"
+      },
+      "receipt": "instructor-artifacts:root-validation/current/course-cli-integration.json",
+      "receipt_sha256": "c311cf59766774e9ea2f5d4ac22a758c94b3da8f90f886b14bf2b9af396131d7"
+    },
+    {
+      "stage": "12",
+      "status": "passed",
+      "automated_categories": {
+        "lab": "passed",
+        "compile": "not-required",
+        "unit": "not-required",
+        "wire": "passed"
+      },
+      "receipt": "instructor-artifacts:root-validation/current/course-cli-integration.json",
+      "receipt_sha256": "c311cf59766774e9ea2f5d4ac22a758c94b3da8f90f886b14bf2b9af396131d7"
+    },
+    {
+      "stage": "13",
+      "status": "passed",
+      "automated_categories": {
+        "lab": "passed",
+        "compile": "passed",
+        "unit": "not-required",
+        "wire": "missing"
+      },
+      "receipt": "instructor-artifacts:root-validation/current/course-cli-integration.json",
+      "receipt_sha256": "c311cf59766774e9ea2f5d4ac22a758c94b3da8f90f886b14bf2b9af396131d7"
+    },
+    {
+      "stage": "14",
+      "status": "passed",
+      "automated_categories": {
+        "lab": "passed",
+        "compile": "passed",
+        "unit": "not-required",
+        "wire": "missing"
+      },
+      "receipt": "instructor-artifacts:root-validation/current/course-cli-integration.json",
+      "receipt_sha256": "c311cf59766774e9ea2f5d4ac22a758c94b3da8f90f886b14bf2b9af396131d7"
+    },
+    {
+      "stage": "14a",
+      "status": "passed",
+      "automated_categories": {
+        "lab": "passed",
+        "compile": "passed",
+        "unit": "not-required",
+        "wire": "missing"
+      },
+      "receipt": "instructor-artifacts:root-validation/current/course-cli-integration.json",
+      "receipt_sha256": "c311cf59766774e9ea2f5d4ac22a758c94b3da8f90f886b14bf2b9af396131d7"
+    },
+    {
+      "stage": "15",
+      "status": "passed",
+      "automated_categories": {
+        "lab": "passed",
+        "compile": "passed",
+        "unit": "not-required",
+        "wire": "missing"
+      },
+      "receipt": "instructor-artifacts:root-validation/current/course-cli-integration.json",
+      "receipt_sha256": "c311cf59766774e9ea2f5d4ac22a758c94b3da8f90f886b14bf2b9af396131d7"
+    },
+    {
+      "stage": "15a",
+      "status": "passed",
+      "automated_categories": {
+        "lab": "passed",
+        "compile": "passed",
+        "unit": "not-required",
+        "wire": "missing"
+      },
+      "receipt": "instructor-artifacts:root-validation/current/course-cli-integration.json",
+      "receipt_sha256": "c311cf59766774e9ea2f5d4ac22a758c94b3da8f90f886b14bf2b9af396131d7"
+    },
+    {
+      "stage": "16",
+      "status": "passed",
+      "automated_categories": {
+        "lab": "passed",
+        "compile": "passed",
+        "unit": "not-required",
+        "wire": "missing"
+      },
+      "receipt": "instructor-artifacts:root-validation/current/course-cli-integration.json",
+      "receipt_sha256": "c311cf59766774e9ea2f5d4ac22a758c94b3da8f90f886b14bf2b9af396131d7"
+    },
+    {
+      "stage": "17",
+      "status": "passed",
+      "automated_categories": {
+        "lab": "passed",
+        "compile": "passed",
+        "unit": "not-required",
+        "wire": "missing"
+      },
+      "receipt": "instructor-artifacts:root-validation/current/course-cli-integration.json",
+      "receipt_sha256": "c311cf59766774e9ea2f5d4ac22a758c94b3da8f90f886b14bf2b9af396131d7"
+    },
+    {
+      "stage": "18",
+      "status": "passed",
+      "automated_categories": {
+        "lab": "passed",
+        "compile": "not-required",
+        "unit": "not-required",
+        "wire": "missing"
+      },
+      "receipt": "instructor-artifacts:root-validation/current/course-cli-integration.json",
+      "receipt_sha256": "c311cf59766774e9ea2f5d4ac22a758c94b3da8f90f886b14bf2b9af396131d7"
+    },
+    {
+      "stage": "19",
+      "status": "passed",
+      "automated_categories": {
+        "lab": "passed",
+        "compile": "passed",
+        "unit": "not-required",
+        "wire": "missing"
+      },
+      "receipt": "instructor-artifacts:root-validation/current/course-cli-integration.json",
+      "receipt_sha256": "c311cf59766774e9ea2f5d4ac22a758c94b3da8f90f886b14bf2b9af396131d7"
+    },
+    {
+      "stage": "20",
+      "status": "passed",
+      "automated_categories": {
+        "lab": "passed",
+        "compile": "not-required",
+        "unit": "not-required",
+        "wire": "missing"
+      },
+      "receipt": "instructor-artifacts:root-validation/current/course-cli-integration.json",
+      "receipt_sha256": "c311cf59766774e9ea2f5d4ac22a758c94b3da8f90f886b14bf2b9af396131d7"
+    },
+    {
+      "stage": "20a",
+      "status": "passed",
+      "automated_categories": {
+        "lab": "passed",
+        "compile": "passed",
+        "unit": "not-required",
+        "wire": "missing"
+      },
+      "receipt": "instructor-artifacts:root-validation/current/course-cli-integration.json",
+      "receipt_sha256": "c311cf59766774e9ea2f5d4ac22a758c94b3da8f90f886b14bf2b9af396131d7"
+    },
+    {
+      "stage": "21",
+      "status": "passed",
+      "automated_categories": {
+        "lab": "passed",
+        "compile": "not-required",
+        "unit": "not-required",
+        "wire": "missing"
+      },
+      "receipt": "instructor-artifacts:root-validation/current/course-cli-integration.json",
+      "receipt_sha256": "c311cf59766774e9ea2f5d4ac22a758c94b3da8f90f886b14bf2b9af396131d7"
+    },
+    {
+      "stage": "22",
+      "status": "passed",
+      "automated_categories": {
+        "lab": "passed",
+        "compile": "not-required",
+        "unit": "not-required",
+        "wire": "missing"
+      },
+      "receipt": "instructor-artifacts:root-validation/current/course-cli-integration.json",
+      "receipt_sha256": "c311cf59766774e9ea2f5d4ac22a758c94b3da8f90f886b14bf2b9af396131d7"
+    },
+    {
+      "stage": "23",
+      "status": "passed",
+      "automated_categories": {
+        "lab": "passed",
+        "compile": "not-required",
+        "unit": "passed",
+        "wire": "missing"
+      },
+      "receipt": "instructor-artifacts:root-validation/current/course-cli-integration.json",
+      "receipt_sha256": "c311cf59766774e9ea2f5d4ac22a758c94b3da8f90f886b14bf2b9af396131d7"
+    },
+    {
+      "stage": "24",
+      "status": "passed",
+      "automated_categories": {
+        "lab": "passed",
+        "compile": "not-required",
+        "unit": "passed",
+        "wire": "missing"
+      },
+      "receipt": "instructor-artifacts:root-validation/current/course-cli-integration.json",
+      "receipt_sha256": "c311cf59766774e9ea2f5d4ac22a758c94b3da8f90f886b14bf2b9af396131d7"
+    },
+    {
+      "stage": "25",
+      "status": "passed",
+      "automated_categories": {
+        "lab": "passed",
+        "compile": "not-required",
+        "unit": "not-required",
+        "wire": "passed"
+      },
+      "receipt": "instructor-artifacts:root-validation/current/course-cli-integration.json",
+      "receipt_sha256": "c311cf59766774e9ea2f5d4ac22a758c94b3da8f90f886b14bf2b9af396131d7"
+    },
+    {
+      "stage": "26",
+      "status": "passed",
+      "automated_categories": {
+        "lab": "passed",
+        "compile": "not-required",
+        "unit": "passed",
+        "wire": "passed"
+      },
+      "receipt": "instructor-artifacts:root-validation/current/course-cli-integration.json",
+      "receipt_sha256": "c311cf59766774e9ea2f5d4ac22a758c94b3da8f90f886b14bf2b9af396131d7"
+    },
+    {
+      "stage": "27",
+      "status": "passed",
+      "automated_categories": {
+        "lab": "passed",
+        "compile": "not-required",
+        "unit": "passed",
+        "wire": "passed"
+      },
+      "receipt": "instructor-artifacts:root-validation/current/course-cli-integration.json",
+      "receipt_sha256": "c311cf59766774e9ea2f5d4ac22a758c94b3da8f90f886b14bf2b9af396131d7"
+    },
+    {
+      "stage": "28",
+      "status": "passed",
+      "automated_categories": {
+        "lab": "passed",
+        "compile": "not-required",
+        "unit": "passed",
+        "wire": "passed"
+      },
+      "receipt": "instructor-artifacts:root-validation/current/course-cli-integration.json",
+      "receipt_sha256": "c311cf59766774e9ea2f5d4ac22a758c94b3da8f90f886b14bf2b9af396131d7"
+    },
+    {
+      "stage": "29",
+      "status": "passed",
+      "automated_categories": {
+        "lab": "passed",
+        "compile": "not-required",
+        "unit": "passed",
+        "wire": "passed"
+      },
+      "receipt": "instructor-artifacts:root-validation/current/course-cli-integration.json",
+      "receipt_sha256": "c311cf59766774e9ea2f5d4ac22a758c94b3da8f90f886b14bf2b9af396131d7"
+    },
+    {
+      "stage": "30",
+      "status": "passed",
+      "automated_categories": {
+        "lab": "passed",
+        "compile": "passed",
+        "unit": "not-required",
+        "wire": "passed"
+      },
+      "receipt": "instructor-artifacts:root-validation/current/course-cli-integration.json",
+      "receipt_sha256": "c311cf59766774e9ea2f5d4ac22a758c94b3da8f90f886b14bf2b9af396131d7"
+    },
+    {
+      "stage": "31",
+      "status": "passed",
+      "automated_categories": {
+        "lab": "passed",
+        "compile": "not-required",
+        "unit": "passed",
+        "wire": "passed"
+      },
+      "receipt": "instructor-artifacts:root-validation/current/course-cli-integration.json",
+      "receipt_sha256": "c311cf59766774e9ea2f5d4ac22a758c94b3da8f90f886b14bf2b9af396131d7"
+    },
+    {
+      "stage": "32",
+      "status": "passed",
+      "automated_categories": {
+        "lab": "passed",
+        "compile": "not-required",
+        "unit": "passed",
+        "wire": "missing"
+      },
+      "receipt": "instructor-artifacts:root-validation/current/course-cli-integration.json",
+      "receipt_sha256": "c311cf59766774e9ea2f5d4ac22a758c94b3da8f90f886b14bf2b9af396131d7"
+    },
+    {
+      "stage": "32a",
+      "status": "passed",
+      "automated_categories": {
+        "lab": "passed",
+        "compile": "passed",
+        "unit": "not-required",
+        "wire": "missing"
+      },
+      "receipt": "instructor-artifacts:root-validation/current/course-cli-integration.json",
+      "receipt_sha256": "c311cf59766774e9ea2f5d4ac22a758c94b3da8f90f886b14bf2b9af396131d7"
+    },
+    {
+      "stage": "32b",
+      "status": "passed",
+      "automated_categories": {
+        "lab": "passed",
+        "compile": "passed",
+        "unit": "not-required",
+        "wire": "missing"
+      },
+      "receipt": "instructor-artifacts:root-validation/current/course-cli-integration.json",
+      "receipt_sha256": "c311cf59766774e9ea2f5d4ac22a758c94b3da8f90f886b14bf2b9af396131d7"
+    },
+    {
+      "stage": "33",
+      "status": "passed",
+      "automated_categories": {
+        "lab": "passed",
+        "compile": "passed",
+        "unit": "not-required",
+        "wire": "missing"
+      },
+      "receipt": "instructor-artifacts:root-validation/current/course-cli-integration.json",
+      "receipt_sha256": "c311cf59766774e9ea2f5d4ac22a758c94b3da8f90f886b14bf2b9af396131d7"
+    },
+    {
+      "stage": "34",
+      "status": "passed",
+      "automated_categories": {
+        "lab": "passed",
+        "compile": "passed",
+        "unit": "not-required",
+        "wire": "missing"
+      },
+      "receipt": "instructor-artifacts:root-validation/current/course-cli-integration.json",
+      "receipt_sha256": "c311cf59766774e9ea2f5d4ac22a758c94b3da8f90f886b14bf2b9af396131d7"
+    },
+    {
+      "stage": "35",
+      "status": "passed",
+      "automated_categories": {
+        "lab": "passed",
+        "compile": "passed",
+        "unit": "not-required",
+        "wire": "missing"
+      },
+      "receipt": "instructor-artifacts:root-validation/current/course-cli-integration.json",
+      "receipt_sha256": "c311cf59766774e9ea2f5d4ac22a758c94b3da8f90f886b14bf2b9af396131d7"
+    },
+    {
+      "stage": "36",
+      "status": "passed",
+      "automated_categories": {
+        "lab": "passed",
+        "compile": "not-required",
+        "unit": "not-required",
+        "wire": "missing"
+      },
+      "receipt": "instructor-artifacts:root-validation/current/course-cli-integration.json",
+      "receipt_sha256": "c311cf59766774e9ea2f5d4ac22a758c94b3da8f90f886b14bf2b9af396131d7"
+    },
+    {
+      "stage": "36a",
+      "status": "passed",
+      "automated_categories": {
+        "lab": "passed",
+        "compile": "passed",
+        "unit": "not-required",
+        "wire": "missing"
+      },
+      "receipt": "instructor-artifacts:root-validation/current/course-cli-integration.json",
+      "receipt_sha256": "c311cf59766774e9ea2f5d4ac22a758c94b3da8f90f886b14bf2b9af396131d7"
+    },
+    {
+      "stage": "37",
+      "status": "passed",
+      "automated_categories": {
+        "lab": "passed",
+        "compile": "passed",
+        "unit": "not-required",
+        "wire": "missing"
+      },
+      "receipt": "instructor-artifacts:root-validation/current/course-cli-integration.json",
+      "receipt_sha256": "c311cf59766774e9ea2f5d4ac22a758c94b3da8f90f886b14bf2b9af396131d7"
+    },
+    {
+      "stage": "38",
+      "status": "passed",
+      "automated_categories": {
+        "lab": "passed",
+        "compile": "passed",
+        "unit": "not-required",
+        "wire": "missing"
+      },
+      "receipt": "instructor-artifacts:root-validation/current/course-cli-integration.json",
+      "receipt_sha256": "c311cf59766774e9ea2f5d4ac22a758c94b3da8f90f886b14bf2b9af396131d7"
+    },
+    {
+      "stage": "39",
+      "status": "passed",
+      "automated_categories": {
+        "lab": "passed",
+        "compile": "passed",
+        "unit": "not-required",
+        "wire": "missing"
+      },
+      "receipt": "instructor-artifacts:root-validation/current/course-cli-integration.json",
+      "receipt_sha256": "c311cf59766774e9ea2f5d4ac22a758c94b3da8f90f886b14bf2b9af396131d7"
+    },
+    {
+      "stage": "40",
+      "status": "passed",
+      "automated_categories": {
+        "lab": "passed",
+        "compile": "passed",
+        "unit": "not-required",
+        "wire": "missing"
+      },
+      "receipt": "instructor-artifacts:root-validation/current/course-cli-integration.json",
+      "receipt_sha256": "c311cf59766774e9ea2f5d4ac22a758c94b3da8f90f886b14bf2b9af396131d7"
+    },
+    {
+      "stage": "40a",
+      "status": "passed",
+      "automated_categories": {
+        "lab": "passed",
+        "compile": "passed",
+        "unit": "not-required",
+        "wire": "missing"
+      },
+      "receipt": "instructor-artifacts:root-validation/current/course-cli-integration.json",
+      "receipt_sha256": "c311cf59766774e9ea2f5d4ac22a758c94b3da8f90f886b14bf2b9af396131d7"
+    },
+    {
+      "stage": "41",
+      "status": "passed",
+      "automated_categories": {
+        "lab": "passed",
+        "compile": "passed",
+        "unit": "not-required",
+        "wire": "missing"
+      },
+      "receipt": "instructor-artifacts:root-validation/current/course-cli-integration.json",
+      "receipt_sha256": "c311cf59766774e9ea2f5d4ac22a758c94b3da8f90f886b14bf2b9af396131d7"
+    },
+    {
+      "stage": "42",
+      "status": "passed",
+      "automated_categories": {
+        "lab": "passed",
+        "compile": "passed",
+        "unit": "not-required",
+        "wire": "missing"
+      },
+      "receipt": "instructor-artifacts:root-validation/current/course-cli-integration.json",
+      "receipt_sha256": "c311cf59766774e9ea2f5d4ac22a758c94b3da8f90f886b14bf2b9af396131d7"
+    },
+    {
+      "stage": "43",
+      "status": "passed",
+      "automated_categories": {
+        "lab": "passed",
+        "compile": "passed",
+        "unit": "not-required",
+        "wire": "missing"
+      },
+      "receipt": "instructor-artifacts:root-validation/current/course-cli-integration.json",
+      "receipt_sha256": "c311cf59766774e9ea2f5d4ac22a758c94b3da8f90f886b14bf2b9af396131d7"
+    },
+    {
+      "stage": "43a",
+      "status": "passed",
+      "automated_categories": {
+        "lab": "passed",
+        "compile": "passed",
+        "unit": "not-required",
+        "wire": "missing"
+      },
+      "receipt": "instructor-artifacts:root-validation/current/course-cli-integration.json",
+      "receipt_sha256": "c311cf59766774e9ea2f5d4ac22a758c94b3da8f90f886b14bf2b9af396131d7"
+    },
+    {
+      "stage": "44",
+      "status": "passed",
+      "automated_categories": {
+        "lab": "passed",
+        "compile": "passed",
+        "unit": "not-required",
+        "wire": "missing"
+      },
+      "receipt": "instructor-artifacts:root-validation/current/course-cli-integration.json",
+      "receipt_sha256": "c311cf59766774e9ea2f5d4ac22a758c94b3da8f90f886b14bf2b9af396131d7"
+    },
+    {
+      "stage": "45",
+      "status": "passed",
+      "automated_categories": {
+        "lab": "passed",
+        "compile": "passed",
+        "unit": "not-required",
+        "wire": "missing"
+      },
+      "receipt": "instructor-artifacts:root-validation/current/course-cli-integration.json",
+      "receipt_sha256": "c311cf59766774e9ea2f5d4ac22a758c94b3da8f90f886b14bf2b9af396131d7"
+    },
+    {
+      "stage": "46",
+      "status": "passed",
+      "automated_categories": {
+        "lab": "passed",
+        "compile": "passed",
+        "unit": "not-required",
+        "wire": "missing"
+      },
+      "receipt": "instructor-artifacts:root-validation/current/course-cli-integration.json",
+      "receipt_sha256": "c311cf59766774e9ea2f5d4ac22a758c94b3da8f90f886b14bf2b9af396131d7"
+    },
+    {
+      "stage": "47",
+      "status": "passed",
+      "automated_categories": {
+        "lab": "passed",
+        "compile": "passed",
+        "unit": "not-required",
+        "wire": "missing"
+      },
+      "receipt": "instructor-artifacts:root-validation/current/course-cli-integration.json",
+      "receipt_sha256": "c311cf59766774e9ea2f5d4ac22a758c94b3da8f90f886b14bf2b9af396131d7"
+    },
+    {
+      "stage": "48",
+      "status": "passed",
+      "automated_categories": {
+        "lab": "passed",
+        "compile": "passed",
+        "unit": "not-required",
+        "wire": "missing"
+      },
+      "receipt": "instructor-artifacts:root-validation/current/course-cli-integration.json",
+      "receipt_sha256": "c311cf59766774e9ea2f5d4ac22a758c94b3da8f90f886b14bf2b9af396131d7"
+    },
+    {
+      "stage": "49",
+      "status": "passed",
+      "automated_categories": {
+        "lab": "passed",
+        "compile": "passed",
+        "unit": "passed",
+        "wire": "missing"
+      },
+      "receipt": "instructor-artifacts:root-validation/current/course-cli-integration.json",
+      "receipt_sha256": "c311cf59766774e9ea2f5d4ac22a758c94b3da8f90f886b14bf2b9af396131d7"
+    },
+    {
+      "stage": "50",
+      "status": "passed",
+      "automated_categories": {
+        "lab": "passed",
+        "compile": "passed",
+        "unit": "not-required",
+        "wire": "missing"
+      },
+      "receipt": "instructor-artifacts:root-validation/current/course-cli-integration.json",
+      "receipt_sha256": "c311cf59766774e9ea2f5d4ac22a758c94b3da8f90f886b14bf2b9af396131d7"
+    },
+    {
+      "stage": "51",
+      "status": "passed",
+      "automated_categories": {
+        "lab": "passed",
+        "compile": "passed",
+        "unit": "not-required",
+        "wire": "missing"
+      },
+      "receipt": "instructor-artifacts:root-validation/current/course-cli-integration.json",
+      "receipt_sha256": "c311cf59766774e9ea2f5d4ac22a758c94b3da8f90f886b14bf2b9af396131d7"
+    },
+    {
+      "stage": "52",
+      "status": "passed",
+      "automated_categories": {
+        "lab": "passed",
+        "compile": "passed",
+        "unit": "not-required",
+        "wire": "missing"
+      },
+      "receipt": "instructor-artifacts:root-validation/current/course-cli-integration.json",
+      "receipt_sha256": "c311cf59766774e9ea2f5d4ac22a758c94b3da8f90f886b14bf2b9af396131d7"
+    },
+    {
+      "stage": "53",
+      "status": "passed",
+      "automated_categories": {
+        "lab": "passed",
+        "compile": "not-required",
+        "unit": "not-required",
+        "wire": "missing"
+      },
+      "receipt": "instructor-artifacts:root-validation/current/course-cli-integration.json",
+      "receipt_sha256": "c311cf59766774e9ea2f5d4ac22a758c94b3da8f90f886b14bf2b9af396131d7"
+    },
+    {
+      "stage": "54",
+      "status": "passed",
+      "automated_categories": {
+        "lab": "passed",
+        "compile": "not-required",
+        "unit": "passed",
+        "wire": "missing"
+      },
+      "receipt": "instructor-artifacts:root-validation/current/course-cli-integration.json",
+      "receipt_sha256": "c311cf59766774e9ea2f5d4ac22a758c94b3da8f90f886b14bf2b9af396131d7"
+    },
+    {
+      "stage": "55",
+      "status": "passed",
+      "automated_categories": {
+        "lab": "passed",
+        "compile": "not-required",
+        "unit": "not-required",
+        "wire": "missing"
+      },
+      "receipt": "instructor-artifacts:root-validation/current/course-cli-integration.json",
+      "receipt_sha256": "c311cf59766774e9ea2f5d4ac22a758c94b3da8f90f886b14bf2b9af396131d7"
+    },
+    {
+      "stage": "56",
+      "status": "passed",
+      "automated_categories": {
+        "lab": "passed",
+        "compile": "not-required",
+        "unit": "not-required",
+        "wire": "missing"
+      },
+      "receipt": "instructor-artifacts:root-validation/current/course-cli-integration.json",
+      "receipt_sha256": "c311cf59766774e9ea2f5d4ac22a758c94b3da8f90f886b14bf2b9af396131d7"
+    },
+    {
+      "stage": "57",
+      "status": "passed",
+      "automated_categories": {
+        "lab": "passed",
+        "compile": "passed",
+        "unit": "not-required",
+        "wire": "missing"
+      },
+      "receipt": "instructor-artifacts:root-validation/current/course-cli-integration.json",
+      "receipt_sha256": "c311cf59766774e9ea2f5d4ac22a758c94b3da8f90f886b14bf2b9af396131d7"
+    },
+    {
+      "stage": "58",
+      "status": "passed",
+      "automated_categories": {
+        "lab": "passed",
+        "compile": "not-required",
+        "unit": "not-required",
+        "wire": "missing"
+      },
+      "receipt": "instructor-artifacts:root-validation/current/course-cli-integration.json",
+      "receipt_sha256": "c311cf59766774e9ea2f5d4ac22a758c94b3da8f90f886b14bf2b9af396131d7"
+    },
+    {
+      "stage": "59",
+      "status": "passed",
+      "automated_categories": {
+        "lab": "passed",
+        "compile": "not-required",
+        "unit": "passed",
+        "wire": "passed"
+      },
+      "receipt": "instructor-artifacts:root-validation/current/course-cli-integration.json",
+      "receipt_sha256": "c311cf59766774e9ea2f5d4ac22a758c94b3da8f90f886b14bf2b9af396131d7"
+    },
+    {
+      "stage": "59a",
+      "status": "passed",
+      "automated_categories": {
+        "lab": "passed",
+        "compile": "passed",
+        "unit": "not-required",
+        "wire": "missing"
+      },
+      "receipt": "instructor-artifacts:root-validation/current/course-cli-integration.json",
+      "receipt_sha256": "c311cf59766774e9ea2f5d4ac22a758c94b3da8f90f886b14bf2b9af396131d7"
+    },
+    {
+      "stage": "60",
+      "status": "passed",
+      "automated_categories": {
+        "lab": "passed",
+        "compile": "not-required",
+        "unit": "not-required",
+        "wire": "passed"
+      },
+      "receipt": "instructor-artifacts:root-validation/current/course-cli-integration.json",
+      "receipt_sha256": "c311cf59766774e9ea2f5d4ac22a758c94b3da8f90f886b14bf2b9af396131d7"
+    },
+    {
+      "stage": "61",
+      "status": "passed",
+      "automated_categories": {
+        "lab": "passed",
+        "compile": "not-required",
+        "unit": "not-required",
+        "wire": "missing"
+      },
+      "receipt": "instructor-artifacts:root-validation/current/course-cli-integration.json",
+      "receipt_sha256": "c311cf59766774e9ea2f5d4ac22a758c94b3da8f90f886b14bf2b9af396131d7"
+    },
+    {
+      "stage": "62",
+      "status": "passed",
+      "automated_categories": {
+        "lab": "passed",
+        "compile": "passed",
+        "unit": "not-required",
+        "wire": "missing"
+      },
+      "receipt": "instructor-artifacts:root-validation/current/course-cli-integration.json",
+      "receipt_sha256": "c311cf59766774e9ea2f5d4ac22a758c94b3da8f90f886b14bf2b9af396131d7"
+    },
+    {
+      "stage": "63",
+      "status": "passed",
+      "automated_categories": {
+        "lab": "passed",
+        "compile": "passed",
+        "unit": "not-required",
+        "wire": "missing"
+      },
+      "receipt": "instructor-artifacts:root-validation/current/course-cli-integration.json",
+      "receipt_sha256": "c311cf59766774e9ea2f5d4ac22a758c94b3da8f90f886b14bf2b9af396131d7"
+    },
+    {
+      "stage": "64",
+      "status": "passed",
+      "automated_categories": {
+        "lab": "passed",
+        "compile": "passed",
+        "unit": "not-required",
+        "wire": "missing"
+      },
+      "receipt": "instructor-artifacts:root-validation/current/course-cli-integration.json",
+      "receipt_sha256": "c311cf59766774e9ea2f5d4ac22a758c94b3da8f90f886b14bf2b9af396131d7"
+    },
+    {
+      "stage": "65",
+      "status": "passed",
+      "automated_categories": {
+        "lab": "passed",
+        "compile": "passed",
+        "unit": "not-required",
+        "wire": "missing"
+      },
+      "receipt": "instructor-artifacts:root-validation/current/course-cli-integration.json",
+      "receipt_sha256": "c311cf59766774e9ea2f5d4ac22a758c94b3da8f90f886b14bf2b9af396131d7"
+    },
+    {
+      "stage": "65a",
+      "status": "qualified",
+      "automated_categories": {
+        "lab": "passed",
+        "compile": "unsupported",
+        "unit": "not-required",
+        "wire": "missing"
+      },
+      "receipt": "instructor-artifacts:root-validation/current/course-cli-integration.json",
+      "receipt_sha256": "c311cf59766774e9ea2f5d4ac22a758c94b3da8f90f886b14bf2b9af396131d7",
+      "unsupported_cases": [
+        "65a.standard-modules"
+      ],
+      "analysis_reviewed": true,
+      "analysis_receipt": "teaching-artifacts:investigation-reference/analysis/standard-modules.md",
+      "analysis_sha256": "d96b0043aadf7e165a28028ea98893c57eb59662a43d63d3d5323b4d5006d259",
+      "qualification": "All available checks pass. The standard module BMI is unavailable; its analysis is reviewed, executable status remains unsupported."
+    },
+    {
+      "stage": "65b",
+      "status": "passed",
+      "automated_categories": {
+        "lab": "passed",
+        "compile": "not-required",
+        "unit": "not-required",
+        "wire": "missing"
+      },
+      "receipt": "instructor-artifacts:root-validation/current/course-cli-integration.json",
+      "receipt_sha256": "c311cf59766774e9ea2f5d4ac22a758c94b3da8f90f886b14bf2b9af396131d7"
+    },
+    {
+      "stage": "66",
+      "status": "passed",
+      "automated_categories": {
+        "lab": "passed",
+        "compile": "not-required",
+        "unit": "not-required",
+        "wire": "missing"
+      },
+      "receipt": "instructor-artifacts:root-validation/current/course-cli-integration.json",
+      "receipt_sha256": "c311cf59766774e9ea2f5d4ac22a758c94b3da8f90f886b14bf2b9af396131d7"
+    }
+  ],
+  "cumulative_regression_receipts": [
+    {
+      "receipt": "instructor-artifacts:root-validation/current/status-only-regression.json",
+      "sha256": "fa6937dba4e05925474b3b9e3d9497cb21d87b450d6dda5cc09ee517f65c1288",
+      "checks": 6,
+      "implementation_tree_sha256": "33aa22da802212ac5bd9bd2dfd88360cb5029eade912888b1eed573f3713ddd9",
+      "binary_sha256": "a2710f965a0b1eb28c4d4d9e9cdd550ce1ba637f5601de5cd3034430fcd30424"
+    },
+    {
+      "receipt": "instructor-artifacts:root-validation/current/login-only-regression.json",
+      "sha256": "99dfd92f893020e5785667bae2c9d9b86ed7bc69ca2e5b0e5b82d651b646f10d",
+      "checks": 9,
+      "implementation_tree_sha256": "2ee5964e8d79c54329b3e77026be2c3f750a9860304586933d9c50c2868880ea",
+      "binary_sha256": "e219be3ff802e40b04e6695485fd2f27041dd9cb441ba3d2e463d1247587aa9a"
+    },
+    {
+      "receipt": "instructor-artifacts:root-validation/current/multiplayer-preworkers-regression.json",
+      "sha256": "900b11f89c5f1078c7d91127528e5fb8103223e95e235e1629c85cd4d6c83296",
+      "checks": 16,
+      "implementation_tree_sha256": "d63d537abd2b5bcc18e664a4bf3790c5c8d9146e7c033618bc6a368eb0c06f49",
+      "binary_sha256": "4e7d7beda45cb9d38b98054e3abb1efedd274ec74a5d27c2781215edf136ffd8"
+    },
+    {
+      "receipt": "instructor-artifacts:root-validation/current/blocking-status.json",
+      "sha256": "f7d936680e347a8ed4112a6e576c6199b82447551ed15e19a758bc932f12644b",
+      "checks": 6,
+      "implementation_tree_sha256": "84e4d6db6ba0823f10cdd197ff3f9728e71ad1efe4604b235dd35b72b2e05b05",
+      "binary_sha256": "c255393777e2e68d885bae29385a8fbe0177b97b9f3048884d91009c5989e972"
+    }
+  ],
+  "cumulative_regression_provenance": "Three generated capability variants plus a separate initial blocking-status implementation; not historical learner submissions.",
+  "real_client_acceptance": {
+    "status": "observed",
+    "client_count": 2,
+    "client_version": "Minecraft Java 1.12.2 vanilla",
+    "server_source_sha256": "f2889bfaa0e52024445280eba14f218d7a7878f917c7ccb616374ebd65746fb0",
+    "server_binary_sha256": "5fb0da37cce03dadeac356b0d5388e322744efb0063b3e26b58b26e7e4e4d20c",
+    "receipt": "client-artifacts:final-source/acceptance.json",
+    "receipt_sha256": "5f575a18b80e76472f4682d3325db5648ff8eef6736e90087bb22c2b9e498dc9",
+    "scope": "Two mutually rendered clients, movement/flight/chunk crossing, mutual chat and GUI glass edits; saved world loaded. Earlier restart chronology retained separately; no visual y200 claim."
+  },
+  "sanitizer_workloads": {
+    "status": "passed",
+    "asan_ubsan_cases": 19,
+    "tsan_cases": 8,
+    "receipt": "instructor-artifacts:root-validation/current/sanitizer-summary.json",
+    "receipt_sha256": "fb864b47e1b404ea66fee81f4ac3953db3d259b06519ecbd34b9e6c8155c3690",
+    "additional_current_harness_receipts": [
+      "final-asan49.json",
+      "final-tsan49.json"
+    ]
+  },
+  "source_ledger_sha256": {
+    "coverage-learncpp.json": "e5e949aa8600ba46ef644d03d0ca70cdfe7ca0b51ade05231abf62d9eed34b4d",
+    "coverage-riptutorial.json": "24c1b4c73e081ed9a56d96095232d64046bb27da01cdeed1259038853fff40b8",
+    "coverage-concepts.json": "a33b2fbb4293c8d43eb479207bbc26ea3f038be8a29c4e2bf3d4aac4370debd8",
+    "concept_reconciliation.json": "814ee4ea5c0fa6812967d6a46dd4366dc861265fbe5ed2a8a88fcf6b28bdb5c1"
+  },
+  "evidence_limit": "Instructor course calibration only. Available automated checks are passed; one unsupported feature has reviewed analysis. Learner explanations, investigations, and real-client milestones are not automatically completed."
+}

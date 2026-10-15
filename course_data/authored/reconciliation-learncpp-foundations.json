@@ -1,0 +1,1430 @@
+{
+  "schema_version": 1,
+  "source": "learncpp",
+  "scope": "unassigned objectives from frozen LearnCpp chapters 0–11 and optional chapter O",
+  "source_snapshot_sha256": "3d0308c3ef19e32e099381047713dc8269744186d2446ee9434a135466d72fe2",
+  "master_crosswalk_snapshot_sha256": "eba8e2acfec6b3dd0ddab1fc544f62816b6d47fdd35db5d40e555447348e7c14",
+  "decision_policy": "Objective-by-objective semantic crosswalk. Shared rows identify exact RIP section-objective counterparts and explain the common rule. Unique rows preserve distinct LearnCpp course, toolchain, or technical objectives where no direct RIP objective exists.",
+  "pending_count": 0,
+  "authored_count": 142,
+  "rows": [
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/introduction-to-these-tutorials/#objective-001",
+      "decision": "unique",
+      "concept_id": "unique.learncpp-foundations.introduction-to-these-tutorials.objective-001",
+      "label": "Introduction to these tutorials",
+      "rationale": "This source-specific objective is: Explain the course's learning loop: read, type a minimal example, deliberately vary it, debug, and record what a failure teaches. The frozen RIP Tutorial section objectives do not teach this same pedagogical or technical outcome; any nearby material addresses a different rule. Keep it as its own LearnCpp objective rather than merging by broad chapter theme."
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/introduction-to-these-tutorials/#objective-002",
+      "decision": "unique",
+      "concept_id": "unique.learncpp-foundations.introduction-to-these-tutorials.objective-002",
+      "label": "Introduction to these tutorials",
+      "rationale": "This source-specific objective is: Use examples and exercises as practice without treating another author's example or answer as the project solution. The frozen RIP Tutorial section objectives do not teach this same pedagogical or technical outcome; any nearby material addresses a different rule. Keep it as its own LearnCpp objective rather than merging by broad chapter theme."
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/introduction-to-these-tutorials/#objective-003",
+      "decision": "unique",
+      "concept_id": "unique.learncpp-foundations.introduction-to-these-tutorials.objective-003",
+      "label": "Introduction to these tutorials",
+      "rationale": "This source-specific objective is: Evaluate technical answers, including AI explanations, against source evidence and compiler behavior. The frozen RIP Tutorial section objectives do not teach this same pedagogical or technical outcome; any nearby material addresses a different rule. Keep it as its own LearnCpp objective rather than merging by broad chapter theme."
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/introduction-to-programming-languages/#objective-001",
+      "decision": "shared",
+      "concept_id": "shared.build-graph-and-compilation-phases",
+      "label": "Build graph, compilation phases, and reproducible artifacts",
+      "rationale": "This exact LearnCpp objective maps to the existing shared concept `shared.build-graph-and-compilation-phases`. The listed RIP section objectives are already reconciled to that same concept; the connection is objective-specific, not a chapter-level grouping.",
+      "counterpart_riptutorial_objectives": [
+        "chapter-001/section-019",
+        "chapter-025/section-001",
+        "chapter-025/section-010"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/introduction-to-programming-languages/#objective-002",
+      "decision": "unique",
+      "concept_id": "unique.learncpp-foundations.introduction-to-programming-languages.objective-002",
+      "label": "Introduction to programs and programming languages",
+      "rationale": "This source-specific objective is: Distinguish machine language, assembly, and high-level C++ by abstraction and portability. The frozen RIP Tutorial section objectives do not teach this same pedagogical or technical outcome; any nearby material addresses a different rule. Keep it as its own LearnCpp objective rather than merging by broad chapter theme."
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/introduction-to-programming-languages/#objective-003",
+      "decision": "unique",
+      "concept_id": "unique.learncpp-foundations.introduction-to-programming-languages.objective-003",
+      "label": "Introduction to programs and programming languages",
+      "rationale": "This source-specific objective is: Identify hardware, operating-system/platform services, and portability dependencies. The frozen RIP Tutorial section objectives do not teach this same pedagogical or technical outcome; any nearby material addresses a different rule. Keep it as its own LearnCpp objective rather than merging by broad chapter theme."
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/introduction-to-programming-languages/#objective-004",
+      "decision": "unique",
+      "concept_id": "unique.learncpp-foundations.introduction-to-programming-languages.objective-004",
+      "label": "Introduction to programs and programming languages",
+      "rationale": "This source-specific objective is: Compare compiled and interpreted execution and explain the portability tradeoff introduced by toolchains and dependencies. The frozen RIP Tutorial section objectives do not teach this same pedagogical or technical outcome; any nearby material addresses a different rule. Keep it as its own LearnCpp objective rather than merging by broad chapter theme."
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/introduction-to-cplusplus/#objective-001",
+      "decision": "unique",
+      "concept_id": "unique.learncpp-foundations.introduction-to-cplusplus.objective-001",
+      "label": "Introduction to C/C++",
+      "rationale": "This LearnCpp objective is: Place C and C++ in their historical relationship without assuming C++ is a strict superset of C. The candidate RIP objectives are assigned to distinct existing concepts or a source-unique RIP topic, so they are not a single direct counterpart. Keep this objective source-local; related concepts are listed separately where the exercise integrates them."
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/introduction-to-cplusplus/#objective-002",
+      "decision": "shared",
+      "concept_id": "shared.standard-version-and-support-evidence",
+      "label": "Published standard versions, drafts, and implementation support",
+      "rationale": "This exact LearnCpp objective maps to the existing shared concept `shared.standard-version-and-support-evidence`. The listed RIP section objectives are already reconciled to that same concept; the connection is objective-specific, not a chapter-level grouping.",
+      "counterpart_riptutorial_objectives": [
+        "chapter-001/section-002",
+        "chapter-124/section-001"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/introduction-to-cplusplus/#objective-003",
+      "decision": "unique",
+      "concept_id": "unique.learncpp-foundations.introduction-to-cplusplus.objective-003",
+      "label": "Introduction to C/C++",
+      "rationale": "This source-specific objective is: Connect C++'s control/performance strengths with the risks of undefined behavior and resource mistakes. The frozen RIP Tutorial section objectives do not teach this same pedagogical or technical outcome; any nearby material addresses a different rule. Keep it as its own LearnCpp objective rather than merging by broad chapter theme."
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/introduction-to-cplusplus/#objective-004",
+      "decision": "unique",
+      "concept_id": "unique.learncpp-foundations.introduction-to-cplusplus.objective-004",
+      "label": "Introduction to C/C++",
+      "rationale": "This source-specific objective is: Choose C++ for the server workload based on resource, performance, ecosystem, and interoperability needs rather than popularity claims. The frozen RIP Tutorial section objectives do not teach this same pedagogical or technical outcome; any nearby material addresses a different rule. Keep it as its own LearnCpp objective rather than merging by broad chapter theme."
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/introduction-to-cpp-development/#objective-001",
+      "decision": "unique",
+      "concept_id": "unique.learncpp-foundations.introduction-to-cpp-development.objective-001",
+      "label": "Introduction to C++ development",
+      "rationale": "This source-specific objective is: Separate problem definition from solution design and implementation; name assumptions, limits, and recovery behavior before coding. The frozen RIP Tutorial section objectives do not teach this same pedagogical or technical outcome; any nearby material addresses a different rule. Keep it as its own LearnCpp objective rather than merging by broad chapter theme."
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/introduction-to-cpp-development/#objective-002",
+      "decision": "unique",
+      "concept_id": "unique.learncpp-foundations.introduction-to-cpp-development.objective-002",
+      "label": "Introduction to C++ development",
+      "rationale": "This source-specific objective is: Use a programming-oriented editor and source files as durable, reviewable program text. The frozen RIP Tutorial section objectives do not teach this same pedagogical or technical outcome; any nearby material addresses a different rule. Keep it as its own LearnCpp objective rather than merging by broad chapter theme."
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/introduction-to-cpp-development/#objective-003",
+      "decision": "unique",
+      "concept_id": "unique.learncpp-foundations.introduction-to-cpp-development.objective-003",
+      "label": "Introduction to C++ development",
+      "rationale": "This source-specific objective is: Adopt a clear primary source filename convention while recognizing that C++ does not mandate extensions or filenames. The frozen RIP Tutorial section objectives do not teach this same pedagogical or technical outcome; any nearby material addresses a different rule. Keep it as its own LearnCpp objective rather than merging by broad chapter theme."
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/introduction-to-the-compiler-linker-and-libraries/#objective-002",
+      "decision": "shared",
+      "concept_id": "shared.static-shared-library-linkage",
+      "label": "Static archives, shared libraries, and link/runtime dependencies",
+      "rationale": "This exact LearnCpp objective maps to the existing shared concept `shared.static-shared-library-linkage`. The listed RIP section objectives are already reconciled to that same concept; the connection is objective-specific, not a chapter-level grouping.",
+      "counterpart_riptutorial_objectives": [
+        "chapter-025/section-005"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/introduction-to-the-compiler-linker-and-libraries/#objective-004",
+      "decision": "unique",
+      "concept_id": "unique.learncpp-foundations.introduction-to-the-compiler-linker-and-libraries.objective-004",
+      "label": "Introduction to the compiler, linker, and libraries",
+      "rationale": "This source-specific objective is: Describe an IDE as an integration of editor, compiler, linker, debugger, and project/build configuration. The frozen RIP Tutorial section objectives do not teach this same pedagogical or technical outcome; any nearby material addresses a different rule. Keep it as its own LearnCpp objective rather than merging by broad chapter theme."
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/compiling-your-first-program/#objective-002",
+      "decision": "shared",
+      "concept_id": "shared.hosted-main-and-program-statements",
+      "label": "Hosted main entry point and statement sequence",
+      "rationale": "This exact LearnCpp objective maps to the existing shared concept `shared.hosted-main-and-program-statements`. The listed RIP section objectives are already reconciled to that same concept; the connection is objective-specific, not a chapter-level grouping.",
+      "counterpart_riptutorial_objectives": [
+        "chapter-001/section-004"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/compiling-your-first-program/#objective-004",
+      "decision": "unique",
+      "concept_id": "unique.learncpp-foundations.compiling-your-first-program.objective-004",
+      "label": "Compiling your first program",
+      "rationale": "This source-specific objective is: Use a platform-appropriate console workflow without embedding OS-specific pause hacks in the program. The frozen RIP Tutorial section objectives do not teach this same pedagogical or technical outcome; any nearby material addresses a different rule. Keep it as its own LearnCpp objective rather than merging by broad chapter theme."
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/configuring-your-compiler-build-configurations/#objective-001",
+      "decision": "unique",
+      "concept_id": "unique.learncpp-foundations.configuring-your-compiler-build-configurations.objective-001",
+      "label": "Configuring your compiler: Build configurations",
+      "rationale": "Debug/Release flags, assertion configuration, and per-target consistency are build-policy choices. RIP build-system material describes build graphs and incremental artifacts, not the semantics of these two configurations; retain this distinct configuration objective."
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/configuring-your-compiler-build-configurations/#objective-002",
+      "decision": "unique",
+      "concept_id": "unique.learncpp-foundations.configuring-your-compiler-build-configurations.objective-002",
+      "label": "Configuring your compiler: Build configurations",
+      "rationale": "Debug/Release flags, assertion configuration, and per-target consistency are build-policy choices. RIP build-system material describes build graphs and incremental artifacts, not the semantics of these two configurations; retain this distinct configuration objective."
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/configuring-your-compiler-build-configurations/#objective-003",
+      "decision": "unique",
+      "concept_id": "unique.learncpp-foundations.configuring-your-compiler-build-configurations.objective-003",
+      "label": "Configuring your compiler: Build configurations",
+      "rationale": "Debug/Release flags, assertion configuration, and per-target consistency are build-policy choices. RIP build-system material describes build graphs and incremental artifacts, not the semantics of these two configurations; retain this distinct configuration objective."
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/configuring-your-compiler-compiler-extensions/#objective-001",
+      "decision": "shared",
+      "concept_id": "shared.standard-version-and-support-evidence",
+      "label": "Published standard versions, drafts, and implementation support",
+      "rationale": "This exact LearnCpp objective maps to the existing shared concept `shared.standard-version-and-support-evidence`. The listed RIP section objectives are already reconciled to that same concept; the connection is objective-specific, not a chapter-level grouping.",
+      "counterpart_riptutorial_objectives": [
+        "chapter-001/section-002"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/configuring-your-compiler-compiler-extensions/#objective-002",
+      "decision": "unique",
+      "concept_id": "unique.learncpp-foundations.configuring-your-compiler-compiler-extensions.objective-002",
+      "label": "Configuring your compiler: Compiler extensions",
+      "rationale": "This source-specific objective is: Use strict language mode and a final newline as project hygiene while recognizing flags are toolchain-specific. The frozen RIP Tutorial section objectives do not teach this same pedagogical or technical outcome; any nearby material addresses a different rule. Keep it as its own LearnCpp objective rather than merging by broad chapter theme."
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/configuring-your-compiler-compiler-extensions/#objective-003",
+      "decision": "unique",
+      "concept_id": "unique.learncpp-foundations.configuring-your-compiler-compiler-extensions.objective-003",
+      "label": "Configuring your compiler: Compiler extensions",
+      "rationale": "This source-specific objective is: Separate standard selection from extension toggles and third-party platform dependencies. The frozen RIP Tutorial section objectives do not teach this same pedagogical or technical outcome; any nearby material addresses a different rule. Keep it as its own LearnCpp objective rather than merging by broad chapter theme."
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/configuring-your-compiler-warning-and-error-levels/#objective-001",
+      "decision": "shared",
+      "concept_id": "shared.debugging-workflow",
+      "label": "Debugging workflow, breakpoints, state inspection, and diagnosis",
+      "rationale": "This exact LearnCpp objective maps to the existing shared concept `shared.debugging-workflow`. The listed RIP section objectives are already reconciled to that same concept; the connection is objective-specific, not a chapter-level grouping.",
+      "counterpart_riptutorial_objectives": [
+        "chapter-017/section-001",
+        "chapter-017/section-003",
+        "chapter-017/section-011",
+        "chapter-017/section-012"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/configuring-your-compiler-warning-and-error-levels/#objective-002",
+      "decision": "shared",
+      "concept_id": "shared.debugging-workflow",
+      "label": "Debugging workflow, breakpoints, state inspection, and diagnosis",
+      "rationale": "This exact LearnCpp objective maps to the existing shared concept `shared.debugging-workflow`. The listed RIP section objectives are already reconciled to that same concept; the connection is objective-specific, not a chapter-level grouping.",
+      "counterpart_riptutorial_objectives": [
+        "chapter-017/section-001",
+        "chapter-017/section-003",
+        "chapter-017/section-011",
+        "chapter-017/section-012"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/configuring-your-compiler-warning-and-error-levels/#objective-003",
+      "decision": "shared",
+      "concept_id": "shared.debugging-workflow",
+      "label": "Debugging workflow, breakpoints, state inspection, and diagnosis",
+      "rationale": "This exact LearnCpp objective maps to the existing shared concept `shared.debugging-workflow`. The listed RIP section objectives are already reconciled to that same concept; the connection is objective-specific, not a chapter-level grouping.",
+      "counterpart_riptutorial_objectives": [
+        "chapter-017/section-001",
+        "chapter-017/section-003",
+        "chapter-017/section-011",
+        "chapter-017/section-012"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/introduction-to-objects-and-variables/#objective-001",
+      "decision": "unique",
+      "concept_id": "unique.learncpp-foundations.introduction-to-objects-and-variables.objective-001",
+      "label": "Introduction to objects and variables",
+      "rationale": "This LearnCpp objective is: Distinguish data, value, object, variable, identifier, and type in a concrete memory example. The candidate RIP objectives are assigned to distinct existing concepts or a source-unique RIP topic, so they are not a single direct counterpart. Keep this objective source-local; related concepts are listed separately where the exercise integrates them.",
+      "related_concept_ids": [
+        "shared.block-scope-and-shadowing",
+        "shared.compiler-linker-diagnostic-phases"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/introduction-to-objects-and-variables/#objective-002",
+      "decision": "unique",
+      "concept_id": "unique.learncpp-foundations.introduction-to-objects-and-variables.objective-002",
+      "label": "Introduction to objects and variables",
+      "rationale": "This LearnCpp objective is: Separate a variable definition from runtime storage creation and explain why declaration order/scope determines where a name is usable. The candidate RIP objectives are assigned to distinct existing concepts or a source-unique RIP topic, so they are not a single direct counterpart. Keep this objective source-local; related concepts are listed separately where the exercise integrates them.",
+      "related_concept_ids": [
+        "shared.block-scope-and-shadowing",
+        "shared.compiler-linker-diagnostic-phases"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/introduction-to-objects-and-variables/#objective-003",
+      "decision": "unique",
+      "concept_id": "unique.learncpp-foundations.introduction-to-objects-and-variables.objective-003",
+      "label": "Introduction to objects and variables",
+      "rationale": "This source-specific objective is: Avoid comma-separated variable declarations when they obscure type or initialization differences. The frozen RIP Tutorial section objectives do not teach this same pedagogical or technical outcome; any nearby material addresses a different rule. Keep it as its own LearnCpp objective rather than merging by broad chapter theme."
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/variable-assignment-and-initialization/#objective-001",
+      "decision": "shared",
+      "concept_id": "shared.copy-versus-assignment",
+      "label": "Copy construction, copy assignment, and object state",
+      "rationale": "This exact LearnCpp objective maps to the existing shared concept `shared.copy-versus-assignment`. The listed RIP section objectives are already reconciled to that same concept; the connection is objective-specific, not a chapter-level grouping.",
+      "counterpart_riptutorial_objectives": [
+        "chapter-032/section-007"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/variable-assignment-and-initialization/#objective-002",
+      "decision": "unique",
+      "concept_id": "unique.learncpp-foundations.variable-assignment-and-initialization.objective-002",
+      "label": "Variable assignment and initialization",
+      "rationale": "This source-specific objective is: Compare default, value, direct, copy, list, aggregate, and member initialization for the types used in configuration. The frozen RIP Tutorial section objectives do not teach this same pedagogical or technical outcome; any nearby material addresses a different rule. Keep it as its own LearnCpp objective rather than merging by broad chapter theme."
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/variable-assignment-and-initialization/#objective-003",
+      "decision": "shared",
+      "concept_id": "shared.integer-conversion-range",
+      "label": "Integer promotions, signedness, and checked range conversion",
+      "rationale": "This exact LearnCpp objective maps to the existing shared concept `shared.integer-conversion-range`. The listed RIP section objectives are already reconciled to that same concept; the connection is objective-specific, not a chapter-level grouping.",
+      "counterpart_riptutorial_objectives": [
+        "chapter-052/section-014"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/variable-assignment-and-initialization/#objective-004",
+      "decision": "unique",
+      "concept_id": "unique.learncpp-foundations.variable-assignment-and-initialization.objective-004",
+      "label": "Variable assignment and initialization",
+      "rationale": "This source-specific objective is: Initialize variables on creation and use [[maybe_unused]] only for intentionally optional declarations. The frozen RIP Tutorial section objectives do not teach this same pedagogical or technical outcome; any nearby material addresses a different rule. Keep it as its own LearnCpp objective rather than merging by broad chapter theme."
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/variable-assignment-and-initialization/#objective-005",
+      "decision": "unique",
+      "concept_id": "unique.learncpp-foundations.variable-assignment-and-initialization.objective-005",
+      "label": "Variable assignment and initialization",
+      "rationale": "This source-specific objective is: Apply the lesson quiz objectives to a checked startup configuration record and identify default versus explicit values. The frozen RIP Tutorial section objectives do not teach this same pedagogical or technical outcome; any nearby material addresses a different rule. Keep it as its own LearnCpp objective rather than merging by broad chapter theme.",
+      "related_concept_ids": [
+        "shared.copy-versus-assignment",
+        "shared.integer-conversion-range"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/whitespace-and-basic-formatting/#objective-001",
+      "decision": "unique",
+      "concept_id": "unique.learncpp-foundations.whitespace-and-basic-formatting.objective-001",
+      "label": "Whitespace and basic formatting",
+      "rationale": "The objective distinguishes token-separating whitespace from characters inside literals/comments. RIP formatting guidance concerns visual consistency, not lexical tokenization, so there is no direct counterpart."
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/whitespace-and-basic-formatting/#objective-002",
+      "decision": "shared",
+      "concept_id": "shared.debugging-workflow",
+      "label": "Debugging workflow, breakpoints, state inspection, and diagnosis",
+      "rationale": "This exact LearnCpp objective maps to the existing shared concept `shared.debugging-workflow`. The listed RIP section objectives are already reconciled to that same concept; the connection is objective-specific, not a chapter-level grouping.",
+      "counterpart_riptutorial_objectives": [
+        "chapter-017/section-008"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/whitespace-and-basic-formatting/#objective-003",
+      "decision": "shared",
+      "concept_id": "shared.debugging-workflow",
+      "label": "Debugging workflow, breakpoints, state inspection, and diagnosis",
+      "rationale": "This exact LearnCpp objective maps to the existing shared concept `shared.debugging-workflow`. The listed RIP section objectives are already reconciled to that same concept; the connection is objective-specific, not a chapter-level grouping.",
+      "counterpart_riptutorial_objectives": [
+        "chapter-017/section-008"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/introduction-to-expressions/#objective-001",
+      "decision": "unique",
+      "concept_id": "unique.learncpp-foundations.introduction-to-expressions.objective-001",
+      "label": "Introduction to expressions",
+      "rationale": "This source-specific objective is: Define an expression as a construct evaluated for a value, object/function, or no value, and distinguish it from a statement. The frozen RIP Tutorial section objectives do not teach this same pedagogical or technical outcome; any nearby material addresses a different rule. Keep it as its own LearnCpp objective rather than merging by broad chapter theme."
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/introduction-to-expressions/#objective-002",
+      "decision": "unique",
+      "concept_id": "unique.learncpp-foundations.introduction-to-expressions.objective-002",
+      "label": "Introduction to expressions",
+      "rationale": "This objective defines the general composition of expressions from literals, names, operators, and calls. RIP section 1 Analysis discusses selected syntax and expression-looking examples, but does not define the general expression model; retain the broader LearnCpp objective as source-local."
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/introduction-to-expressions/#objective-003",
+      "decision": "unique",
+      "concept_id": "unique.learncpp-foundations.introduction-to-expressions.objective-003",
+      "label": "Introduction to expressions",
+      "rationale": "This source-specific objective is: Separate computation from side effects and preserve source values for later work. The frozen RIP Tutorial section objectives do not teach this same pedagogical or technical outcome; any nearby material addresses a different rule. Keep it as its own LearnCpp objective rather than merging by broad chapter theme."
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/introduction-to-expressions/#objective-004",
+      "decision": "shared",
+      "concept_id": "shared.debugging-workflow",
+      "label": "Debugging workflow, breakpoints, state inspection, and diagnosis",
+      "rationale": "This exact LearnCpp objective maps to the existing shared concept `shared.debugging-workflow`. The listed RIP section objectives are already reconciled to that same concept; the connection is objective-specific, not a chapter-level grouping.",
+      "counterpart_riptutorial_objectives": [
+        "chapter-017/section-001",
+        "chapter-017/section-003",
+        "chapter-017/section-011",
+        "chapter-017/section-012"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/introduction-to-expressions/#objective-005",
+      "decision": "unique",
+      "concept_id": "unique.learncpp-foundations.introduction-to-expressions.objective-005",
+      "label": "Introduction to expressions",
+      "rationale": "This source-specific objective is: Apply the lesson's incremental-development and cleanup objectives to a small input-processing program. The frozen RIP Tutorial section objectives do not teach this same pedagogical or technical outcome; any nearby material addresses a different rule. Keep it as its own LearnCpp objective rather than merging by broad chapter theme."
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/developing-your-first-program/#objective-001",
+      "decision": "unique",
+      "concept_id": "unique.learncpp-foundations.developing-your-first-program.objective-001",
+      "label": "Developing your first program",
+      "rationale": "This source-specific objective is: Plan a small program by identifying its input, transformation, output, and constraints before writing statements. The frozen RIP Tutorial section objectives do not teach this same pedagogical or technical outcome; any nearby material addresses a different rule. Keep it as its own LearnCpp objective rather than merging by broad chapter theme."
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/developing-your-first-program/#objective-002",
+      "decision": "unique",
+      "concept_id": "unique.learncpp-foundations.developing-your-first-program.objective-002",
+      "label": "Developing your first program",
+      "rationale": "This source-specific objective is: Develop incrementally by compiling and testing after each small, meaningful addition. The frozen RIP Tutorial section objectives do not teach this same pedagogical or technical outcome; any nearby material addresses a different rule. Keep it as its own LearnCpp objective rather than merging by broad chapter theme."
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/developing-your-first-program/#objective-003",
+      "decision": "unique",
+      "concept_id": "unique.learncpp-foundations.developing-your-first-program.objective-003",
+      "label": "Developing your first program",
+      "rationale": "This source-specific objective is: Use value-preserving expressions instead of overwriting user input when deriving multiple outputs. The frozen RIP Tutorial section objectives do not teach this same pedagogical or technical outcome; any nearby material addresses a different rule. Keep it as its own LearnCpp objective rather than merging by broad chapter theme."
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/developing-your-first-program/#objective-004",
+      "decision": "unique",
+      "concept_id": "unique.learncpp-foundations.developing-your-first-program.objective-004",
+      "label": "Developing your first program",
+      "rationale": "This source-specific objective is: Refine a working first draft by handling errors, removing temporary diagnostics, and keeping a clear structure. The frozen RIP Tutorial section objectives do not teach this same pedagogical or technical outcome; any nearby material addresses a different rule. Keep it as its own LearnCpp objective rather than merging by broad chapter theme."
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/developing-your-first-program/#objective-005",
+      "decision": "unique",
+      "concept_id": "unique.learncpp-foundations.developing-your-first-program.objective-005",
+      "label": "Developing your first program",
+      "rationale": "This source-specific objective is: Complete the chapter quiz objectives by writing an independent two-input arithmetic program and explaining initialization, assignment, and UB boundaries. The frozen RIP Tutorial section objectives do not teach this same pedagogical or technical outcome; any nearby material addresses a different rule. Keep it as its own LearnCpp objective rather than merging by broad chapter theme."
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/chapter-1-summary-and-quiz/#objective-001",
+      "decision": "shared",
+      "concept_id": "shared.hosted-main-and-program-statements",
+      "label": "Hosted main entry point and statement sequence",
+      "rationale": "This exact LearnCpp objective maps to the existing shared concept `shared.hosted-main-and-program-statements`. The listed RIP section objectives are already reconciled to that same concept; the connection is objective-specific, not a chapter-level grouping.",
+      "counterpart_riptutorial_objectives": [
+        "chapter-001/section-004"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/chapter-1-summary-and-quiz/#objective-002",
+      "decision": "unique",
+      "concept_id": "unique.learncpp-foundations.chapter-1-summary-and-quiz.objective-002",
+      "label": "Chapter 1 summary and quiz",
+      "rationale": "This LearnCpp objective is: Explain the difference between initialization and assignment and identify why reading an uninitialized scalar is unsafe. The candidate RIP objectives are assigned to distinct existing concepts or a source-unique RIP topic, so they are not a single direct counterpart. Keep this objective source-local; related concepts are listed separately where the exercise integrates them.",
+      "related_concept_ids": [
+        "shared.compiler-linker-diagnostic-phases",
+        "shared.container-c-array",
+        "shared.copy-versus-assignment",
+        "shared.undefined-behavior-and-valid-execution"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/chapter-1-summary-and-quiz/#objective-003",
+      "decision": "unique",
+      "concept_id": "unique.learncpp-foundations.chapter-1-summary-and-quiz.objective-003",
+      "label": "Chapter 1 summary and quiz",
+      "rationale": "This LearnCpp objective is: Apply literals, operators, precedence, and side-effect reasoning to derive output without mutating source inputs. The candidate RIP objectives are assigned to distinct existing concepts or a source-unique RIP topic, so they are not a single direct counterpart. Keep this objective source-local; related concepts are listed separately where the exercise integrates them.",
+      "related_concept_ids": [
+        "shared.bitwise-operations-and-masks",
+        "shared.literal-forms-and-user-defined-literals",
+        "shared.operator-precedence-and-associativity"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/chapter-1-summary-and-quiz/#objective-004",
+      "decision": "unique",
+      "concept_id": "unique.learncpp-foundations.chapter-1-summary-and-quiz.objective-004",
+      "label": "Chapter 1 summary and quiz",
+      "rationale": "This source-specific objective is: Demonstrate the full incremental workflow emphasized by the chapter quiz and project prompt. The frozen RIP Tutorial section objectives do not teach this same pedagogical or technical outcome; any nearby material addresses a different rule. Keep it as its own LearnCpp objective rather than merging by broad chapter theme.",
+      "related_concept_ids": [
+        "shared.debugging-workflow",
+        "shared.test-assertions-frameworks"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/why-functions-are-useful-and-how-to-use-them-effectively/#objective-001",
+      "decision": "unique",
+      "concept_id": "unique.learncpp-foundations.why-functions-are-useful-and-how-to-use-them-effectively.objective-001",
+      "label": "Why functions are useful, and how to use them effectively",
+      "rationale": "This objective is about when decomposition and reuse improve design, not function declaration/call syntax. The RIP function sections teach signatures and calls; they do not establish these program-design criteria."
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/why-functions-are-useful-and-how-to-use-them-effectively/#objective-002",
+      "decision": "unique",
+      "concept_id": "unique.learncpp-foundations.why-functions-are-useful-and-how-to-use-them-effectively.objective-002",
+      "label": "Why functions are useful, and how to use them effectively",
+      "rationale": "This objective is about when decomposition and reuse improve design, not function declaration/call syntax. The RIP function sections teach signatures and calls; they do not establish these program-design criteria."
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/why-functions-are-useful-and-how-to-use-them-effectively/#objective-003",
+      "decision": "unique",
+      "concept_id": "unique.learncpp-foundations.why-functions-are-useful-and-how-to-use-them-effectively.objective-003",
+      "label": "Why functions are useful, and how to use them effectively",
+      "rationale": "This objective is about when decomposition and reuse improve design, not function declaration/call syntax. The RIP function sections teach signatures and calls; they do not establish these program-design criteria."
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/why-functions-are-useful-and-how-to-use-them-effectively/#objective-004",
+      "decision": "unique",
+      "concept_id": "unique.learncpp-foundations.why-functions-are-useful-and-how-to-use-them-effectively.objective-004",
+      "label": "Why functions are useful, and how to use them effectively",
+      "rationale": "This objective is about when decomposition and reuse improve design, not function declaration/call syntax. The RIP function sections teach signatures and calls; they do not establish these program-design criteria."
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/how-to-design-your-first-programs/#objective-001",
+      "decision": "unique",
+      "concept_id": "unique.learncpp-foundations.how-to-design-your-first-programs.objective-001",
+      "label": "How to design your first programs",
+      "rationale": "This source-specific objective is: Design a program by specifying observable inputs, outputs, and constraints before choosing implementation details. The frozen RIP Tutorial section objectives do not teach this same pedagogical or technical outcome; any nearby material addresses a different rule. Keep it as its own LearnCpp objective rather than merging by broad chapter theme."
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/how-to-design-your-first-programs/#objective-002",
+      "decision": "unique",
+      "concept_id": "unique.learncpp-foundations.how-to-design-your-first-programs.objective-002",
+      "label": "How to design your first programs",
+      "rationale": "This source-specific objective is: Decompose behavior into cohesive functions with explicit responsibilities and data flow, then outline the call structure before implementation. The frozen RIP Tutorial section objectives do not teach this same pedagogical or technical outcome; any nearby material addresses a different rule. Keep it as its own LearnCpp objective rather than merging by broad chapter theme."
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/how-to-design-your-first-programs/#objective-003",
+      "decision": "unique",
+      "concept_id": "unique.learncpp-foundations.how-to-design-your-first-programs.objective-003",
+      "label": "How to design your first programs",
+      "rationale": "This source-specific objective is: Implement one small piece at a time and test it before integrating the next piece; preserve a runnable program throughout development. The frozen RIP Tutorial section objectives do not teach this same pedagogical or technical outcome; any nearby material addresses a different rule. Keep it as its own LearnCpp objective rather than merging by broad chapter theme."
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/how-to-design-your-first-programs/#objective-004",
+      "decision": "unique",
+      "concept_id": "unique.learncpp-foundations.how-to-design-your-first-programs.objective-004",
+      "label": "How to design your first programs",
+      "rationale": "This source-specific objective is: Treat correctness, maintainability, and performance as separate review questions; optimize only after behavior is measured and understood. The frozen RIP Tutorial section objectives do not teach this same pedagogical or technical outcome; any nearby material addresses a different rule. Keep it as its own LearnCpp objective rather than merging by broad chapter theme."
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/how-to-design-your-first-programs/#objective-005",
+      "decision": "unique",
+      "concept_id": "unique.learncpp-foundations.how-to-design-your-first-programs.objective-005",
+      "label": "How to design your first programs",
+      "rationale": "This source-specific objective is: Use tests and integration checks at each level: function behavior, module boundaries, then the whole observable program. The frozen RIP Tutorial section objectives do not teach this same pedagogical or technical outcome; any nearby material addresses a different rule. Keep it as its own LearnCpp objective rather than merging by broad chapter theme."
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/chapter-2-summary-and-quiz/#objective-001",
+      "decision": "shared",
+      "concept_id": "shared.function-declaration-call-and-return",
+      "label": "Function declarations, definitions, calls, and return contracts",
+      "rationale": "This exact LearnCpp objective maps to the existing shared concept `shared.function-declaration-call-and-return`. The listed RIP section objectives are already reconciled to that same concept; the connection is objective-specific, not a chapter-level grouping.",
+      "counterpart_riptutorial_objectives": [
+        "chapter-001/section-013",
+        "chapter-001/section-014"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/chapter-2-summary-and-quiz/#objective-002",
+      "decision": "shared",
+      "concept_id": "shared.function-declaration-call-and-return",
+      "label": "Function declarations, definitions, calls, and return contracts",
+      "rationale": "This exact LearnCpp objective maps to the existing shared concept `shared.function-declaration-call-and-return`. The listed RIP section objectives are already reconciled to that same concept; the connection is objective-specific, not a chapter-level grouping.",
+      "counterpart_riptutorial_objectives": [
+        "chapter-001/section-011",
+        "chapter-001/section-012",
+        "chapter-001/section-013",
+        "chapter-001/section-014"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/chapter-2-summary-and-quiz/#objective-003",
+      "decision": "shared",
+      "concept_id": "shared.function-declaration-call-and-return",
+      "label": "Function declarations, definitions, calls, and return contracts",
+      "rationale": "This exact LearnCpp objective maps to the existing shared concept `shared.function-declaration-call-and-return`. The listed RIP section objectives are already reconciled to that same concept; the connection is objective-specific, not a chapter-level grouping.",
+      "counterpart_riptutorial_objectives": [
+        "chapter-001/section-011",
+        "chapter-001/section-012",
+        "chapter-001/section-013",
+        "chapter-001/section-014"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/chapter-3-summary-and-quiz/#objective-001",
+      "decision": "shared",
+      "concept_id": "shared.function-declaration-call-and-return",
+      "label": "Function declarations, definitions, calls, and return contracts",
+      "rationale": "This exact LearnCpp objective maps to the existing shared concept `shared.function-declaration-call-and-return`. The listed RIP section objectives are already reconciled to that same concept; the connection is objective-specific, not a chapter-level grouping.",
+      "counterpart_riptutorial_objectives": [
+        "chapter-001/section-013",
+        "chapter-001/section-014"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/chapter-3-summary-and-quiz/#objective-002",
+      "decision": "unique",
+      "concept_id": "unique.learncpp-foundations.chapter-3-summary-and-quiz.objective-002",
+      "label": "Chapter 3 summary and quiz",
+      "rationale": "This LearnCpp objective is: Inspect concrete types and representations when input appears numeric but was read into a character type. The candidate RIP objectives are assigned to distinct existing concepts or a source-unique RIP topic, so they are not a single direct counterpart. Keep this objective source-local; related concepts are listed separately where the exercise integrates them.",
+      "related_concept_ids": [
+        "shared.debugging-workflow",
+        "shared.function-declaration-call-and-return"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/chapter-3-summary-and-quiz/#objective-003",
+      "decision": "shared",
+      "concept_id": "shared.debugging-workflow",
+      "label": "Debugging workflow, breakpoints, state inspection, and diagnosis",
+      "rationale": "This exact LearnCpp objective maps to the existing shared concept `shared.debugging-workflow`. The listed RIP section objectives are already reconciled to that same concept; the connection is objective-specific, not a chapter-level grouping.",
+      "counterpart_riptutorial_objectives": [
+        "chapter-017/section-001",
+        "chapter-017/section-003",
+        "chapter-017/section-011",
+        "chapter-017/section-012"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/object-sizes-and-the-sizeof-operator/#objective-001",
+      "decision": "shared",
+      "concept_id": "shared.foundation-sizeof-and-object-size",
+      "label": "Object size and sizeof",
+      "rationale": "This LearnCpp objective states: sizeof yields the size in bytes of an object or type as size_t; the result depends on the selected type and implementation. The cited RIP objectives cover the same rule or operation, so it is a shared concept; its server context is an application, not a second concept.",
+      "counterpart_riptutorial_objectives": [
+        "chapter-058/section-009"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/object-sizes-and-the-sizeof-operator/#objective-002",
+      "decision": "shared",
+      "concept_id": "shared.container-c-array",
+      "label": "Built-in array extent, decay, indexing, and multidimensional layout",
+      "rationale": "This exact LearnCpp objective maps to the existing shared concept `shared.container-c-array`. The listed RIP section objectives are already reconciled to that same concept; the connection is objective-specific, not a chapter-level grouping.",
+      "counterpart_riptutorial_objectives": [
+        "chapter-005/section-001",
+        "chapter-005/section-002",
+        "chapter-005/section-008"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/object-sizes-and-the-sizeof-operator/#objective-003",
+      "decision": "shared",
+      "concept_id": "shared.integer-conversion-range",
+      "label": "Integer promotions, signedness, and checked range conversion",
+      "rationale": "This exact LearnCpp objective maps to the existing shared concept `shared.integer-conversion-range`. The listed RIP section objectives are already reconciled to that same concept; the connection is objective-specific, not a chapter-level grouping.",
+      "counterpart_riptutorial_objectives": [
+        "chapter-052/section-002",
+        "chapter-052/section-003",
+        "chapter-052/section-005",
+        "chapter-052/section-012",
+        "chapter-052/section-014"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/boolean-values/#objective-001",
+      "decision": "shared",
+      "concept_id": "shared.fundamental-type-domains",
+      "label": "Fundamental type categories and representable domains",
+      "rationale": "This exact LearnCpp objective maps to the existing shared concept `shared.fundamental-type-domains`. The listed RIP section objectives are already reconciled to that same concept; the connection is objective-specific, not a chapter-level grouping.",
+      "counterpart_riptutorial_objectives": [
+        "chapter-010/section-003"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/boolean-values/#objective-002",
+      "decision": "shared",
+      "concept_id": "shared.bitwise-operations-and-masks",
+      "label": "Bitwise operations, masks, and fixed-width flags",
+      "rationale": "This exact LearnCpp objective maps to the existing shared concept `shared.bitwise-operations-and-masks`. The listed RIP section objectives are already reconciled to that same concept; the connection is objective-specific, not a chapter-level grouping.",
+      "counterpart_riptutorial_objectives": [
+        "chapter-012/section-001",
+        "chapter-012/section-002",
+        "chapter-012/section-003",
+        "chapter-013/section-001",
+        "chapter-013/section-002"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/boolean-values/#objective-003",
+      "decision": "shared",
+      "concept_id": "shared.bitwise-operations-and-masks",
+      "label": "Bitwise operations, masks, and fixed-width flags",
+      "rationale": "This exact LearnCpp objective maps to the existing shared concept `shared.bitwise-operations-and-masks`. The listed RIP section objectives are already reconciled to that same concept; the connection is objective-specific, not a chapter-level grouping.",
+      "counterpart_riptutorial_objectives": [
+        "chapter-012/section-001",
+        "chapter-012/section-002",
+        "chapter-012/section-003",
+        "chapter-013/section-001",
+        "chapter-013/section-002"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/introduction-to-if-statements/#objective-001",
+      "decision": "shared",
+      "concept_id": "shared.conditional-branching",
+      "label": "if conditions and mutually exclusive branches",
+      "rationale": "This exact LearnCpp objective maps to the existing shared concept `shared.conditional-branching`. The listed RIP section objectives are already reconciled to that same concept; the connection is objective-specific, not a chapter-level grouping.",
+      "counterpart_riptutorial_objectives": [
+        "chapter-045/section-007",
+        "chapter-045/section-008",
+        "chapter-045/section-013"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/introduction-to-if-statements/#objective-002",
+      "decision": "shared",
+      "concept_id": "shared.conditional-branching",
+      "label": "if conditions and mutually exclusive branches",
+      "rationale": "This exact LearnCpp objective maps to the existing shared concept `shared.conditional-branching`. The listed RIP section objectives are already reconciled to that same concept; the connection is objective-specific, not a chapter-level grouping.",
+      "counterpart_riptutorial_objectives": [
+        "chapter-045/section-007",
+        "chapter-045/section-008",
+        "chapter-045/section-013"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/introduction-to-if-statements/#objective-003",
+      "decision": "shared",
+      "concept_id": "shared.conditional-branching",
+      "label": "if conditions and mutually exclusive branches",
+      "rationale": "This exact LearnCpp objective maps to the existing shared concept `shared.conditional-branching`. The listed RIP section objectives are already reconciled to that same concept; the connection is objective-specific, not a chapter-level grouping.",
+      "counterpart_riptutorial_objectives": [
+        "chapter-045/section-007",
+        "chapter-045/section-008",
+        "chapter-045/section-013"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/chapter-4-summary-and-quiz/#objective-001",
+      "decision": "shared",
+      "concept_id": "shared.integer-conversion-range",
+      "label": "Integer promotions, signedness, and checked range conversion",
+      "rationale": "This exact LearnCpp objective maps to the existing shared concept `shared.integer-conversion-range`. The listed RIP section objectives are already reconciled to that same concept; the connection is objective-specific, not a chapter-level grouping.",
+      "counterpart_riptutorial_objectives": [
+        "chapter-052/section-002",
+        "chapter-052/section-003",
+        "chapter-052/section-005",
+        "chapter-052/section-012",
+        "chapter-052/section-014"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/chapter-4-summary-and-quiz/#objective-002",
+      "decision": "shared",
+      "concept_id": "shared.integer-conversion-range",
+      "label": "Integer promotions, signedness, and checked range conversion",
+      "rationale": "This exact LearnCpp objective maps to the existing shared concept `shared.integer-conversion-range`. The listed RIP section objectives are already reconciled to that same concept; the connection is objective-specific, not a chapter-level grouping.",
+      "counterpart_riptutorial_objectives": [
+        "chapter-052/section-002",
+        "chapter-052/section-003",
+        "chapter-052/section-005",
+        "chapter-052/section-012",
+        "chapter-052/section-014"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/chapter-4-summary-and-quiz/#objective-003",
+      "decision": "shared",
+      "concept_id": "shared.bitwise-operations-and-masks",
+      "label": "Bitwise operations, masks, and fixed-width flags",
+      "rationale": "This exact LearnCpp objective maps to the existing shared concept `shared.bitwise-operations-and-masks`. The listed RIP section objectives are already reconciled to that same concept; the connection is objective-specific, not a chapter-level grouping.",
+      "counterpart_riptutorial_objectives": [
+        "chapter-012/section-001",
+        "chapter-012/section-002",
+        "chapter-012/section-003",
+        "chapter-013/section-001",
+        "chapter-013/section-002"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/chapter-4-summary-and-quiz/#objective-004",
+      "decision": "shared",
+      "concept_id": "shared.floating-representation-precision",
+      "label": "Floating-point representation, precision, and comparison",
+      "rationale": "This exact LearnCpp objective maps to the existing shared concept `shared.floating-representation-precision`. The listed RIP section objectives are already reconciled to that same concept; the connection is objective-specific, not a chapter-level grouping.",
+      "counterpart_riptutorial_objectives": [
+        "chapter-044/section-001",
+        "chapter-044/section-002"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/constant-variables-named-constants/#objective-001",
+      "decision": "shared",
+      "concept_id": "shared.const-correctness-interfaces",
+      "label": "Const-qualified objects, member functions, and API contracts",
+      "rationale": "This exact LearnCpp objective maps to the existing shared concept `shared.const-correctness-interfaces`. The listed RIP section objectives are already reconciled to that same concept; the connection is objective-specific, not a chapter-level grouping.",
+      "counterpart_riptutorial_objectives": [
+        "chapter-028/section-004",
+        "chapter-027/section-007"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/constant-variables-named-constants/#objective-002",
+      "decision": "shared",
+      "concept_id": "shared.const-correctness-interfaces",
+      "label": "Const-qualified objects, member functions, and API contracts",
+      "rationale": "This exact LearnCpp objective maps to the existing shared concept `shared.const-correctness-interfaces`. The listed RIP section objectives are already reconciled to that same concept; the connection is objective-specific, not a chapter-level grouping.",
+      "counterpart_riptutorial_objectives": [
+        "chapter-028/section-004",
+        "chapter-027/section-007"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/constant-variables-named-constants/#objective-003",
+      "decision": "shared",
+      "concept_id": "shared.const-correctness-interfaces",
+      "label": "Const-qualified objects, member functions, and API contracts",
+      "rationale": "This exact LearnCpp objective maps to the existing shared concept `shared.const-correctness-interfaces`. The listed RIP section objectives are already reconciled to that same concept; the connection is objective-specific, not a chapter-level grouping.",
+      "counterpart_riptutorial_objectives": [
+        "chapter-028/section-004",
+        "chapter-027/section-007"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/numeral-systems-decimal-binary-hexadecimal-and-octal/#objective-001",
+      "decision": "shared",
+      "concept_id": "shared.bitwise-operations-and-masks",
+      "label": "Bitwise operations, masks, and fixed-width flags",
+      "rationale": "This exact LearnCpp objective maps to the existing shared concept `shared.bitwise-operations-and-masks`. The listed RIP section objectives are already reconciled to that same concept; the connection is objective-specific, not a chapter-level grouping.",
+      "counterpart_riptutorial_objectives": [
+        "chapter-012/section-001",
+        "chapter-012/section-002",
+        "chapter-012/section-003",
+        "chapter-013/section-001",
+        "chapter-013/section-002"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/numeral-systems-decimal-binary-hexadecimal-and-octal/#objective-002",
+      "decision": "shared",
+      "concept_id": "shared.bitwise-operations-and-masks",
+      "label": "Bitwise operations, masks, and fixed-width flags",
+      "rationale": "This exact LearnCpp objective maps to the existing shared concept `shared.bitwise-operations-and-masks`. The listed RIP section objectives are already reconciled to that same concept; the connection is objective-specific, not a chapter-level grouping.",
+      "counterpart_riptutorial_objectives": [
+        "chapter-012/section-001",
+        "chapter-012/section-002",
+        "chapter-012/section-003",
+        "chapter-013/section-001",
+        "chapter-013/section-002"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/numeral-systems-decimal-binary-hexadecimal-and-octal/#objective-003",
+      "decision": "shared",
+      "concept_id": "shared.bitwise-operations-and-masks",
+      "label": "Bitwise operations, masks, and fixed-width flags",
+      "rationale": "This exact LearnCpp objective maps to the existing shared concept `shared.bitwise-operations-and-masks`. The listed RIP section objectives are already reconciled to that same concept; the connection is objective-specific, not a chapter-level grouping.",
+      "counterpart_riptutorial_objectives": [
+        "chapter-012/section-001",
+        "chapter-012/section-002",
+        "chapter-012/section-003",
+        "chapter-013/section-001",
+        "chapter-013/section-002"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/the-as-if-rule-and-compile-time-optimization/#objective-002",
+      "decision": "unique",
+      "concept_id": "unique.learncpp-foundations.the-as-if-rule-and-compile-time-optimization.objective-002",
+      "label": "The as-if rule and compile-time optimization",
+      "rationale": "This LearnCpp objective is: Compile-time evaluation and optimization are related but distinct: the compiler may fold a constant expression, while a constexpr function can also execute at runtime. The candidate RIP objectives are assigned to distinct existing concepts or a source-unique RIP topic, so they are not a single direct counterpart. Keep this objective source-local; related concepts are listed separately where the exercise integrates them.",
+      "related_concept_ids": [
+        "shared.compile-time-constant-evaluation",
+        "shared.optimization-as-if-semantics"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/chapter-5-summary-and-quiz/#objective-001",
+      "decision": "shared",
+      "concept_id": "shared.compile-time-constant-evaluation",
+      "label": "Constant expressions, constexpr, and compile-time evaluation",
+      "rationale": "This exact LearnCpp objective maps to the existing shared concept `shared.compile-time-constant-evaluation`. The listed RIP section objectives are already reconciled to that same concept; the connection is objective-specific, not a chapter-level grouping.",
+      "counterpart_riptutorial_objectives": [
+        "chapter-030/section-001",
+        "chapter-030/section-004",
+        "chapter-030/section-005"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/chapter-5-summary-and-quiz/#objective-002",
+      "decision": "shared",
+      "concept_id": "shared.string-owning-sequence",
+      "label": "std::string ownership, bounded operations, and invalidation",
+      "rationale": "This exact LearnCpp objective maps to the existing shared concept `shared.string-owning-sequence`. The listed RIP section objectives are already reconciled to that same concept; the connection is objective-specific, not a chapter-level grouping.",
+      "counterpart_riptutorial_objectives": [
+        "chapter-118/section-001"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/chapter-5-summary-and-quiz/#objective-003",
+      "decision": "shared",
+      "concept_id": "shared.bitwise-operations-and-masks",
+      "label": "Bitwise operations, masks, and fixed-width flags",
+      "rationale": "This exact LearnCpp objective maps to the existing shared concept `shared.bitwise-operations-and-masks`. The listed RIP section objectives are already reconciled to that same concept; the connection is objective-specific, not a chapter-level grouping.",
+      "counterpart_riptutorial_objectives": [
+        "chapter-012/section-001",
+        "chapter-012/section-002",
+        "chapter-012/section-003",
+        "chapter-013/section-001",
+        "chapter-013/section-002"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/chapter-5-summary-and-quiz/#objective-004",
+      "decision": "shared",
+      "concept_id": "shared.optimization-as-if-semantics",
+      "label": "As-if rule and behavior-preserving optimization",
+      "rationale": "This exact LearnCpp objective maps to the existing shared concept `shared.optimization-as-if-semantics`. The listed RIP section objectives are already reconciled to that same concept; the connection is objective-specific, not a chapter-level grouping.",
+      "counterpart_riptutorial_objectives": [
+        "chapter-075/section-002",
+        "chapter-075/section-003"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/increment-decrement-operators-and-side-effects/#objective-001",
+      "decision": "unique",
+      "concept_id": "unique.learncpp-foundations.increment-decrement-operators-and-side-effects.objective-001",
+      "label": "Increment/decrement operators, and side effects",
+      "rationale": "This source-specific objective is: Prefix and postfix increment both update an object, but postfix yields the prior value and may create an unnecessary temporary for class types. The frozen RIP Tutorial section objectives do not teach this same pedagogical or technical outcome; any nearby material addresses a different rule. Keep it as its own LearnCpp objective rather than merging by broad chapter theme."
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/increment-decrement-operators-and-side-effects/#objective-002",
+      "decision": "unique",
+      "concept_id": "unique.learncpp-foundations.increment-decrement-operators-and-side-effects.objective-002",
+      "label": "Increment/decrement operators, and side effects",
+      "rationale": "This LearnCpp objective is: Avoid multiple side effects to the same object in one expression; evaluation order can make the result unsequenced or surprising. The candidate RIP objectives are assigned to distinct existing concepts or a source-unique RIP topic, so they are not a single direct counterpart. Keep this objective source-local; related concepts are listed separately where the exercise integrates them.",
+      "related_concept_ids": [
+        "shared.operator-precedence-and-associativity"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/increment-decrement-operators-and-side-effects/#objective-003",
+      "decision": "unique",
+      "concept_id": "unique.learncpp-foundations.increment-decrement-operators-and-side-effects.objective-003",
+      "label": "Increment/decrement operators, and side effects",
+      "rationale": "This source-specific objective is: Post-increment is not a generic substitute for a named state transition; make network and simulation updates visible and ordered. The frozen RIP Tutorial section objectives do not teach this same pedagogical or technical outcome; any nearby material addresses a different rule. Keep it as its own LearnCpp objective rather than merging by broad chapter theme."
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/the-comma-operator/#objective-001",
+      "decision": "unique",
+      "concept_id": "unique.learncpp-foundations.the-comma-operator.objective-001",
+      "label": "The comma operator",
+      "rationale": "The built-in comma operator and its distinction from grammar separators are not taught by a direct RIP section objective."
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/the-comma-operator/#objective-002",
+      "decision": "unique",
+      "concept_id": "unique.learncpp-foundations.the-comma-operator.objective-002",
+      "label": "The comma operator",
+      "rationale": "The built-in comma operator and its distinction from grammar separators are not taught by a direct RIP section objective."
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/the-comma-operator/#objective-003",
+      "decision": "unique",
+      "concept_id": "unique.learncpp-foundations.the-comma-operator.objective-003",
+      "label": "The comma operator",
+      "rationale": "The built-in comma operator and its distinction from grammar separators are not taught by a direct RIP section objective."
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/the-conditional-operator/#objective-001",
+      "decision": "unique",
+      "concept_id": "unique.learncpp-foundations.the-conditional-operator.objective-001",
+      "label": "The conditional operator",
+      "rationale": "The conditional operator is a value-producing expression with distinct type/value-category rules; RIP conditional-statement material does not teach this operator."
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/the-conditional-operator/#objective-002",
+      "decision": "unique",
+      "concept_id": "unique.learncpp-foundations.the-conditional-operator.objective-002",
+      "label": "The conditional operator",
+      "rationale": "The conditional operator is a value-producing expression with distinct type/value-category rules; RIP conditional-statement material does not teach this operator."
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/the-conditional-operator/#objective-003",
+      "decision": "unique",
+      "concept_id": "unique.learncpp-foundations.the-conditional-operator.objective-003",
+      "label": "The conditional operator",
+      "rationale": "The conditional operator is a value-producing expression with distinct type/value-category rules; RIP conditional-statement material does not teach this operator."
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/relational-operators-and-floating-point-comparisons/#objective-001",
+      "decision": "shared",
+      "concept_id": "shared.integer-conversion-range",
+      "label": "Integer promotions, signedness, and checked range conversion",
+      "rationale": "This exact LearnCpp objective maps to the existing shared concept `shared.integer-conversion-range`. The listed RIP section objectives are already reconciled to that same concept; the connection is objective-specific, not a chapter-level grouping.",
+      "counterpart_riptutorial_objectives": [
+        "chapter-052/section-002",
+        "chapter-052/section-003",
+        "chapter-052/section-005",
+        "chapter-052/section-012",
+        "chapter-052/section-014"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/relational-operators-and-floating-point-comparisons/#objective-002",
+      "decision": "shared",
+      "concept_id": "shared.floating-representation-precision",
+      "label": "Floating-point representation, precision, and comparison",
+      "rationale": "This exact LearnCpp objective maps to the existing shared concept `shared.floating-representation-precision`. The listed RIP section objectives are already reconciled to that same concept; the connection is objective-specific, not a chapter-level grouping.",
+      "counterpart_riptutorial_objectives": [
+        "chapter-044/section-001",
+        "chapter-044/section-002"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/relational-operators-and-floating-point-comparisons/#objective-003",
+      "decision": "shared",
+      "concept_id": "shared.integer-conversion-range",
+      "label": "Integer promotions, signedness, and checked range conversion",
+      "rationale": "This exact LearnCpp objective maps to the existing shared concept `shared.integer-conversion-range`. The listed RIP section objectives are already reconciled to that same concept; the connection is objective-specific, not a chapter-level grouping.",
+      "counterpart_riptutorial_objectives": [
+        "chapter-052/section-002",
+        "chapter-052/section-003",
+        "chapter-052/section-005",
+        "chapter-052/section-012",
+        "chapter-052/section-014"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/logical-operators/#objective-001",
+      "decision": "unique",
+      "concept_id": "unique.learncpp-foundations.logical-operators.objective-001",
+      "label": "Logical operators",
+      "rationale": "Logical short-circuiting and De Morgan grouping are not equivalent to the RIP bitwise mask objectives; keep boolean operator semantics source-local."
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/logical-operators/#objective-002",
+      "decision": "shared",
+      "concept_id": "shared.bitwise-operations-and-masks",
+      "label": "Bitwise operations, masks, and fixed-width flags",
+      "rationale": "This exact LearnCpp objective maps to the existing shared concept `shared.bitwise-operations-and-masks`. The listed RIP section objectives are already reconciled to that same concept; the connection is objective-specific, not a chapter-level grouping.",
+      "counterpart_riptutorial_objectives": [
+        "chapter-012/section-001",
+        "chapter-012/section-002",
+        "chapter-012/section-003",
+        "chapter-013/section-001",
+        "chapter-013/section-002"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/logical-operators/#objective-003",
+      "decision": "unique",
+      "concept_id": "unique.learncpp-foundations.logical-operators.objective-003",
+      "label": "Logical operators",
+      "rationale": "Logical short-circuiting and De Morgan grouping are not equivalent to the RIP bitwise mask objectives; keep boolean operator semantics source-local."
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/chapter-6-summary-and-quiz/#objective-001",
+      "decision": "unique",
+      "concept_id": "unique.learncpp-foundations.chapter-6-summary-and-quiz.objective-001",
+      "label": "Chapter 6 summary and quiz",
+      "rationale": "This LearnCpp objective is: Operator grouping, evaluation sequencing, and side effects are separate concerns; parentheses alone do not guarantee order. The candidate RIP objectives are assigned to distinct existing concepts or a source-unique RIP topic, so they are not a single direct counterpart. Keep this objective source-local; related concepts are listed separately where the exercise integrates them.",
+      "related_concept_ids": [
+        "shared.operator-precedence-and-associativity"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/chapter-6-summary-and-quiz/#objective-002",
+      "decision": "shared",
+      "concept_id": "shared.integer-conversion-range",
+      "label": "Integer promotions, signedness, and checked range conversion",
+      "rationale": "This exact LearnCpp objective maps to the existing shared concept `shared.integer-conversion-range`. The listed RIP section objectives are already reconciled to that same concept; the connection is objective-specific, not a chapter-level grouping.",
+      "counterpart_riptutorial_objectives": [
+        "chapter-052/section-002",
+        "chapter-052/section-003",
+        "chapter-052/section-005",
+        "chapter-052/section-012",
+        "chapter-052/section-014"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/chapter-6-summary-and-quiz/#objective-003",
+      "decision": "unique",
+      "concept_id": "unique.learncpp-foundations.chapter-6-summary-and-quiz.objective-003",
+      "label": "Chapter 6 summary and quiz",
+      "rationale": "This source-specific objective is: Prefer readable control flow and named predicates when a compact operator expression hides server state transitions. The frozen RIP Tutorial section objectives do not teach this same pedagogical or technical outcome; any nearby material addresses a different rule. Keep it as its own LearnCpp objective rather than merging by broad chapter theme.",
+      "related_concept_ids": [
+        "shared.integer-conversion-range"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/chapter-7-summary-and-quiz/#objective-001",
+      "decision": "unique",
+      "concept_id": "unique.learncpp-foundations.chapter-7-summary-and-quiz.objective-001",
+      "label": "Chapter 7 summary and quiz",
+      "rationale": "This LearnCpp objective is: Classify names and objects using separate scope, linkage, and duration properties, then select boundaries that make ownership visible. The candidate RIP objectives are assigned to distinct existing concepts or a source-unique RIP topic, so they are not a single direct counterpart. Keep this objective source-local; related concepts are listed separately where the exercise integrates them.",
+      "related_concept_ids": [
+        "shared.block-scope-and-shadowing",
+        "shared.inline-definition-odr",
+        "shared.internal-external-linkage",
+        "shared.static-storage-duration",
+        "shared.translation-unit-headers-and-odr"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/chapter-7-summary-and-quiz/#objective-002",
+      "decision": "unique",
+      "concept_id": "unique.learncpp-foundations.chapter-7-summary-and-quiz.objective-002",
+      "label": "Chapter 7 summary and quiz",
+      "rationale": "This LearnCpp objective is: Use namespaces and linkage to create a stable API/private implementation boundary, and avoid broad using-directives in headers. The candidate RIP objectives are assigned to distinct existing concepts or a source-unique RIP topic, so they are not a single direct counterpart. Keep this objective source-local; related concepts are listed separately where the exercise integrates them.",
+      "related_concept_ids": [
+        "shared.inline-definition-odr",
+        "shared.internal-external-linkage",
+        "shared.namespace-organization-and-qualification",
+        "shared.translation-unit-headers-and-odr"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/chapter-7-summary-and-quiz/#objective-003",
+      "decision": "shared",
+      "concept_id": "shared.global-state-and-namespace-scope",
+      "label": "Namespace-scope variables and shared mutable state",
+      "rationale": "This exact LearnCpp objective maps to the existing shared concept `shared.global-state-and-namespace-scope`. The listed RIP section objectives are already reconciled to that same concept; the connection is objective-specific, not a chapter-level grouping.",
+      "counterpart_riptutorial_objectives": [
+        "chapter-097/section-003"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/control-flow-introduction/#objective-001",
+      "decision": "unique",
+      "concept_id": "unique.learncpp-foundations.control-flow-introduction.objective-001",
+      "label": "Control flow introduction",
+      "rationale": "This objective integrates branching, repetition, and resumption points as a whole control-flow model. The RIP flow-control and loop objectives teach components; neither is a single equivalent synthesis objective.",
+      "related_concept_ids": [
+        "shared.conditional-branching",
+        "shared.loop-control-flow"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/control-flow-introduction/#objective-002",
+      "decision": "unique",
+      "concept_id": "unique.learncpp-foundations.control-flow-introduction.objective-002",
+      "label": "Control flow introduction",
+      "rationale": "This objective integrates branching, repetition, and resumption points as a whole control-flow model. The RIP flow-control and loop objectives teach components; neither is a single equivalent synthesis objective.",
+      "related_concept_ids": [
+        "shared.conditional-branching",
+        "shared.loop-control-flow"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/goto-statements/#objective-001",
+      "decision": "unique",
+      "concept_id": "unique.learncpp-foundations.goto-statements.objective-001",
+      "label": "Goto statements",
+      "rationale": "This LearnCpp objective is: goto transfers control to a label in the same function and can bypass structured reasoning; ordinary loops, breaks, returns, and helpers are usually clearer. The candidate RIP objectives are assigned to distinct existing concepts or a source-unique RIP topic, so they are not a single direct counterpart. Keep this objective source-local; related concepts are listed separately where the exercise integrates them."
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/goto-statements/#objective-002",
+      "decision": "shared",
+      "concept_id": "shared.raii-resource-ownership",
+      "label": "RAII, scoped cleanup, and explicit resource ownership",
+      "rationale": "This exact LearnCpp objective maps to the existing shared concept `shared.raii-resource-ownership`. The listed RIP section objectives are already reconciled to that same concept; the connection is objective-specific, not a chapter-level grouping.",
+      "counterpart_riptutorial_objectives": [
+        "chapter-086/section-004"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/goto-statements/#objective-003",
+      "decision": "unique",
+      "concept_id": "unique.learncpp-foundations.goto-statements.objective-003",
+      "label": "Goto statements",
+      "rationale": "This LearnCpp objective is: Do not jump across object initialization or use labels to hide multiple independent phases in a parser. The candidate RIP objectives are assigned to distinct existing concepts or a source-unique RIP topic, so they are not a single direct counterpart. Keep this objective source-local; related concepts are listed separately where the exercise integrates them."
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/halts-exiting-your-program-early/#objective-001",
+      "decision": "shared",
+      "concept_id": "shared.foundation-process-termination",
+      "label": "Normal return and process termination",
+      "rationale": "The objective's specific rule is: Normal process termination, return from main, and abrupt termination have different cleanup and status semantics; do not halt the server to signal a recoverable client error. The cited RIP objective(s) teach this same technical rule or operation; the LearnCpp framing supplies an equivalent instance, not a separate concept.",
+      "counterpart_riptutorial_objectives": [
+        "chapter-045/section-010",
+        "chapter-045/section-014"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/halts-exiting-your-program-early/#objective-002",
+      "decision": "unique",
+      "concept_id": "unique.learncpp-foundations.halts-exiting-your-program-early.objective-002",
+      "label": "Halts (exiting your program early)",
+      "rationale": "Coordinated multi-thread server shutdown requires stop, wake/drain, and join policy; the RIP halt material distinguishes process exit but does not cover this server lifecycle protocol."
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/halts-exiting-your-program-early/#objective-003",
+      "decision": "shared",
+      "concept_id": "shared.foundation-process-termination",
+      "label": "Normal return and process termination",
+      "rationale": "The objective's specific rule is: Return status should distinguish successful completion from startup/runtime failure while ensuring owned resources unwind predictably. The cited RIP objective(s) teach this same technical rule or operation; the LearnCpp framing supplies an equivalent instance, not a separate concept.",
+      "counterpart_riptutorial_objectives": [
+        "chapter-045/section-010",
+        "chapter-045/section-014"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/chapter-8-summary-and-quiz/#objective-001",
+      "decision": "unique",
+      "concept_id": "unique.learncpp-foundations.chapter-8-summary-and-quiz.objective-001",
+      "label": "Chapter 8 summary and quiz",
+      "rationale": "This chapter-summary objective integrates control-flow choices, termination, resource ownership, and deterministic generation; the source sections cover these component concepts separately, so retain the synthesis task and record related concepts.",
+      "related_concept_ids": [
+        "shared.conditional-branching",
+        "shared.loop-control-flow",
+        "shared.switch-control-flow"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/chapter-8-summary-and-quiz/#objective-002",
+      "decision": "unique",
+      "concept_id": "unique.learncpp-foundations.chapter-8-summary-and-quiz.objective-002",
+      "label": "Chapter 8 summary and quiz",
+      "rationale": "This chapter-summary objective integrates control-flow choices, termination, resource ownership, and deterministic generation; the source sections cover these component concepts separately, so retain the synthesis task and record related concepts.",
+      "related_concept_ids": [
+        "shared.loop-control-flow",
+        "shared.raii-resource-ownership"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/chapter-8-summary-and-quiz/#objective-003",
+      "decision": "unique",
+      "concept_id": "unique.learncpp-foundations.chapter-8-summary-and-quiz.objective-003",
+      "label": "Chapter 8 summary and quiz",
+      "rationale": "This chapter-summary objective integrates control-flow choices, termination, resource ownership, and deterministic generation; the source sections cover these component concepts separately, so retain the synthesis task and record related concepts.",
+      "related_concept_ids": [
+        "shared.raii-resource-ownership",
+        "shared.random-generation"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/common-semantic-errors-in-c/#objective-001",
+      "decision": "unique",
+      "concept_id": "unique.learncpp-foundations.common-semantic-errors-in-c.objective-001",
+      "label": "Common semantic errors in C++",
+      "rationale": "This source-specific objective is: Semantic defects include invalid lifetime use, incorrect assumptions, arithmetic errors, and valid code that does the wrong thing; compile success proves only a subset of properties. The frozen RIP Tutorial section objectives do not teach this same pedagogical or technical outcome; any nearby material addresses a different rule. Keep it as its own LearnCpp objective rather than merging by broad chapter theme."
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/common-semantic-errors-in-c/#objective-002",
+      "decision": "shared",
+      "concept_id": "shared.debugging-workflow",
+      "label": "Debugging workflow, breakpoints, state inspection, and diagnosis",
+      "rationale": "This exact LearnCpp objective maps to the existing shared concept `shared.debugging-workflow`. The listed RIP section objectives are already reconciled to that same concept; the connection is objective-specific, not a chapter-level grouping.",
+      "counterpart_riptutorial_objectives": [
+        "chapter-017/section-001",
+        "chapter-017/section-003",
+        "chapter-017/section-011",
+        "chapter-017/section-012"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/common-semantic-errors-in-c/#objective-003",
+      "decision": "unique",
+      "concept_id": "unique.learncpp-foundations.common-semantic-errors-in-c.objective-003",
+      "label": "Common semantic errors in C++",
+      "rationale": "This source-specific objective is: Make invariants explicit at boundaries to prevent a low-level semantic error from propagating through many modules. The frozen RIP Tutorial section objectives do not teach this same pedagogical or technical outcome; any nearby material addresses a different rule. Keep it as its own LearnCpp objective rather than merging by broad chapter theme.",
+      "related_concept_ids": [
+        "shared.class-types-invariants-access",
+        "shared.compiler-linker-diagnostic-phases"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/detecting-and-handling-errors/#objective-001",
+      "decision": "unique",
+      "concept_id": "unique.learncpp-foundations.detecting-and-handling-errors.objective-001",
+      "label": "Detecting and handling errors",
+      "rationale": "The objective concerns runtime error transport, rollback boundaries, and status/exception/expected policy. RIP exception examples cover throw/catch mechanics, not this cross-layer error policy, so it remains a distinct concept.",
+      "related_concept_ids": [
+        "shared.compiler-linker-diagnostic-phases",
+        "shared.exception-propagation"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/detecting-and-handling-errors/#objective-002",
+      "decision": "unique",
+      "concept_id": "unique.learncpp-foundations.detecting-and-handling-errors.objective-002",
+      "label": "Detecting and handling errors",
+      "rationale": "The objective concerns runtime error transport, rollback boundaries, and status/exception/expected policy. RIP exception examples cover throw/catch mechanics, not this cross-layer error policy, so it remains a distinct concept.",
+      "related_concept_ids": [
+        "shared.exception-propagation",
+        "shared.optional-value-state"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/detecting-and-handling-errors/#objective-003",
+      "decision": "unique",
+      "concept_id": "unique.learncpp-foundations.detecting-and-handling-errors.objective-003",
+      "label": "Detecting and handling errors",
+      "rationale": "The objective concerns runtime error transport, rollback boundaries, and status/exception/expected policy. RIP exception examples cover throw/catch mechanics, not this cross-layer error policy, so it remains a distinct concept.",
+      "related_concept_ids": [
+        "shared.exception-propagation"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/stdcin-and-handling-invalid-input/#objective-001",
+      "decision": "shared",
+      "concept_id": "shared.streams-formatting-validation",
+      "label": "Formatted streams, stream state, and input validation",
+      "rationale": "This exact LearnCpp objective maps to the existing shared concept `shared.streams-formatting-validation`. The listed RIP section objectives are already reconciled to that same concept; the connection is objective-specific, not a chapter-level grouping.",
+      "counterpart_riptutorial_objectives": [
+        "chapter-009/section-001",
+        "chapter-009/section-002",
+        "chapter-009/section-003",
+        "chapter-019/section-002",
+        "chapter-019/section-016"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/stdcin-and-handling-invalid-input/#objective-002",
+      "decision": "shared",
+      "concept_id": "shared.streams-formatting-validation",
+      "label": "Formatted streams, stream state, and input validation",
+      "rationale": "This exact LearnCpp objective maps to the existing shared concept `shared.streams-formatting-validation`. The listed RIP section objectives are already reconciled to that same concept; the connection is objective-specific, not a chapter-level grouping.",
+      "counterpart_riptutorial_objectives": [
+        "chapter-009/section-001",
+        "chapter-009/section-002",
+        "chapter-009/section-003",
+        "chapter-019/section-002",
+        "chapter-019/section-016"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/stdcin-and-handling-invalid-input/#objective-003",
+      "decision": "shared",
+      "concept_id": "shared.streams-formatting-validation",
+      "label": "Formatted streams, stream state, and input validation",
+      "rationale": "This exact LearnCpp objective maps to the existing shared concept `shared.streams-formatting-validation`. The listed RIP section objectives are already reconciled to that same concept; the connection is objective-specific, not a chapter-level grouping.",
+      "counterpart_riptutorial_objectives": [
+        "chapter-009/section-001",
+        "chapter-009/section-002",
+        "chapter-009/section-003",
+        "chapter-019/section-002",
+        "chapter-019/section-016"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/chapter-9-summary-and-quiz/#objective-001",
+      "decision": "shared",
+      "concept_id": "shared.test-assertions-frameworks",
+      "label": "Test cases, assertions, coverage, and test framework structure",
+      "rationale": "This exact LearnCpp objective maps to the existing shared concept `shared.test-assertions-frameworks`. The listed RIP section objectives are already reconciled to that same concept; the connection is objective-specific, not a chapter-level grouping.",
+      "counterpart_riptutorial_objectives": [
+        "chapter-138/section-001",
+        "chapter-138/section-002",
+        "chapter-138/section-003"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/chapter-9-summary-and-quiz/#objective-002",
+      "decision": "unique",
+      "concept_id": "unique.learncpp-foundations.chapter-9-summary-and-quiz.objective-002",
+      "label": "Chapter 9 summary and quiz",
+      "rationale": "This source-specific objective is: Separate internal assertions from runtime rejection of untrusted data, and select error propagation that keeps the server alive when appropriate. The frozen RIP Tutorial section objectives do not teach this same pedagogical or technical outcome; any nearby material addresses a different rule. Keep it as its own LearnCpp objective rather than merging by broad chapter theme.",
+      "related_concept_ids": [
+        "shared.exception-propagation",
+        "shared.test-assertions-frameworks"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/chapter-9-summary-and-quiz/#objective-003",
+      "decision": "unique",
+      "concept_id": "unique.learncpp-foundations.chapter-9-summary-and-quiz.objective-003",
+      "label": "Chapter 9 summary and quiz",
+      "rationale": "This source-specific objective is: Use a layered verification strategy and report unsupported tools separately from failing behavior. The frozen RIP Tutorial section objectives do not teach this same pedagogical or technical outcome; any nearby material addresses a different rule. Keep it as its own LearnCpp objective rather than merging by broad chapter theme.",
+      "related_concept_ids": [
+        "shared.debugging-workflow",
+        "shared.test-assertions-frameworks"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/chapter-10-summary-and-quiz/#objective-001",
+      "decision": "shared",
+      "concept_id": "shared.integer-conversion-range",
+      "label": "Integer promotions, signedness, and checked range conversion",
+      "rationale": "This exact LearnCpp objective maps to the existing shared concept `shared.integer-conversion-range`. The listed RIP section objectives are already reconciled to that same concept; the connection is objective-specific, not a chapter-level grouping.",
+      "counterpart_riptutorial_objectives": [
+        "chapter-052/section-002",
+        "chapter-052/section-003",
+        "chapter-052/section-005",
+        "chapter-052/section-012",
+        "chapter-052/section-014"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/chapter-10-summary-and-quiz/#objective-002",
+      "decision": "shared",
+      "concept_id": "shared.integer-conversion-range",
+      "label": "Integer promotions, signedness, and checked range conversion",
+      "rationale": "This exact LearnCpp objective maps to the existing shared concept `shared.integer-conversion-range`. The listed RIP section objectives are already reconciled to that same concept; the connection is objective-specific, not a chapter-level grouping.",
+      "counterpart_riptutorial_objectives": [
+        "chapter-052/section-002",
+        "chapter-052/section-003",
+        "chapter-052/section-005",
+        "chapter-052/section-012",
+        "chapter-052/section-014"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/chapter-10-summary-and-quiz/#objective-003",
+      "decision": "shared",
+      "concept_id": "shared.cpp-type-aliases",
+      "label": "Typedefs, using aliases, and alias templates",
+      "rationale": "This exact LearnCpp objective maps to the existing shared concept `shared.cpp-type-aliases`. The listed RIP section objectives are already reconciled to that same concept; the connection is objective-specific, not a chapter-level grouping.",
+      "counterpart_riptutorial_objectives": [
+        "chapter-135/section-001",
+        "chapter-135/section-002",
+        "chapter-135/section-003"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/chapter-10-summary-and-quiz/#objective-004",
+      "decision": "shared",
+      "concept_id": "shared.standard-version-and-support-evidence",
+      "label": "Published standard versions, drafts, and implementation support",
+      "rationale": "This exact LearnCpp objective maps to the existing shared concept `shared.standard-version-and-support-evidence`. The listed RIP section objectives are already reconciled to that same concept; the connection is objective-specific, not a chapter-level grouping.",
+      "counterpart_riptutorial_objectives": [
+        "chapter-001/section-002",
+        "chapter-124/section-001"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/chapter-11-summary-and-quiz/#objective-001",
+      "decision": "unique",
+      "concept_id": "unique.learncpp-foundations.chapter-11-summary-and-quiz.objective-001",
+      "label": "Chapter 11 summary and quiz",
+      "rationale": "This LearnCpp objective is: Choose between overloads and templates based on whether the operation has a finite set of distinct type behaviors or a genuinely generic implementation. The candidate RIP objectives are assigned to distinct existing concepts or a source-unique RIP topic, so they are not a single direct counterpart. Keep this objective source-local; related concepts are listed separately where the exercise integrates them.",
+      "related_concept_ids": [
+        "shared.function-overload-resolution",
+        "shared.templates-parameterization"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/chapter-11-summary-and-quiz/#objective-002",
+      "decision": "shared",
+      "concept_id": "shared.function-overload-resolution",
+      "label": "Function overload sets, candidate selection, and conversion ranking",
+      "rationale": "This exact LearnCpp objective maps to the existing shared concept `shared.function-overload-resolution`. The listed RIP section objectives are already reconciled to that same concept; the connection is objective-specific, not a chapter-level grouping.",
+      "counterpart_riptutorial_objectives": [
+        "chapter-048/section-001",
+        "chapter-048/section-004",
+        "chapter-048/section-005",
+        "chapter-077/section-001"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/chapter-11-summary-and-quiz/#objective-003",
+      "decision": "shared",
+      "concept_id": "shared.templates-parameterization",
+      "label": "Function/class template parameters, definitions, and instantiation",
+      "rationale": "This exact LearnCpp objective maps to the existing shared concept `shared.templates-parameterization`. The listed RIP section objectives are already reconciled to that same concept; the connection is objective-specific, not a chapter-level grouping.",
+      "counterpart_riptutorial_objectives": [
+        "chapter-123/section-001",
+        "chapter-123/section-002",
+        "chapter-123/section-004"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1742 @@
+{
+  "schema_version": 1,
+  "source": "learncpp",
+  "scope": "remaining unassigned non-B LearnCpp objectives after frozen-source reconciliation",
+  "source_snapshot_sha256": "c951b872808eec893062fb29541b2df86b6cfa8928074ee1c9e8e3acc6a5d52a",
+  "master_crosswalk_snapshot_sha256": "54b31a4cd23acbc758269e5707da4c9b03b86bde6e1ac8ba6e8833bdce2d84f4",
+  "decision_policy": "Objective-by-objective semantic decisions. Shared rows cite exact RIP section objectives assigned to the same concept; integrated quiz/project/source-specific objectives remain unique and list related concepts where useful.",
+  "pending_count": 0,
+  "authored_count": 137,
+  "rows": [
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/chapter-f-summary-and-quiz/#objective-001",
+      "decision": "shared",
+      "concept_id": "shared.compile-time-constant-evaluation",
+      "label": "Constant expressions, constexpr, and compile-time evaluation",
+      "rationale": "The LearnCpp body objective is the same specific language/library rule as the established shared concept `shared.compile-time-constant-evaluation`: Distinguish constexpr permission from consteval requirement and show one required compile-time call plus a runtime-eligible constexpr call. The cited RIP objectives are already assigned to this exact concept, so this is a direct semantic match rather than a chapter-theme grouping.",
+      "counterpart_riptutorial_objectives": [
+        "chapter-065/section-009",
+        "chapter-030/section-005",
+        "chapter-030/section-001"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/chapter-f-summary-and-quiz/#objective-002",
+      "decision": "shared",
+      "concept_id": "shared.compile-time-constant-evaluation",
+      "label": "Constant expressions, constexpr, and compile-time evaluation",
+      "rationale": "The LearnCpp body objective is the same specific language/library rule as the established shared concept `shared.compile-time-constant-evaluation`: Repair a server calculation by making only its constant inputs/operations compile-time where required; preserve runtime input and avoid marking it constexpr by assumption. The cited RIP objectives are already assigned to this exact concept, so this is a direct semantic match rather than a chapter-theme grouping.",
+      "counterpart_riptutorial_objectives": [
+        "chapter-065/section-009",
+        "chapter-030/section-003",
+        "chapter-030/section-005"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/cpp-faq/#objective-001",
+      "decision": "shared",
+      "concept_id": "shared.namespace-organization-and-qualification",
+      "label": "Namespace organization, qualification, and using declarations",
+      "rationale": "The LearnCpp body objective is the same specific language/library rule as the established shared concept `shared.namespace-organization-and-qualification`: Avoid a namespace-wide using directive in a public API: qualify standard names or use a narrow declaration, then compile a deliberate name-collision case. The cited RIP objectives are already assigned to this exact concept, so this is a direct semantic match rather than a chapter-theme grouping.",
+      "counterpart_riptutorial_objectives": [
+        "chapter-070/section-008",
+        "chapter-070/section-002",
+        "chapter-070/section-003"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/cpp-faq/#objective-002",
+      "decision": "shared",
+      "concept_id": "shared.translation-unit-headers-and-odr",
+      "label": "Declarations, definitions, translation units, and ODR constraints",
+      "rationale": "The LearnCpp body objective is the same specific language/library rule as the established shared concept `shared.translation-unit-headers-and-odr`: Do not rely on transitive includes; include the header that declares each used standard type and compile a header consumer in isolation. The cited RIP objectives are already assigned to this exact concept, so this is a direct semantic match rather than a chapter-theme grouping.",
+      "counterpart_riptutorial_objectives": [
+        "chapter-051/section-001"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/cpp-faq/#objective-003",
+      "decision": "shared",
+      "concept_id": "shared.undefined-behavior-and-valid-execution",
+      "label": "Undefined behavior, uninitialized values, and diagnostic categories",
+      "rationale": "The LearnCpp body objective is the same specific language/library rule as the established shared concept `shared.undefined-behavior-and-valid-execution`: A program that appears to work after undefined behavior has no stable correctness evidence; classify the cause and repair it before trusting outputs. The cited RIP objectives are already assigned to this exact concept, so this is a direct semantic match rather than a chapter-theme grouping.",
+      "counterpart_riptutorial_objectives": [
+        "chapter-136/section-002",
+        "chapter-136/section-001",
+        "chapter-066/section-001"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/cpp-faq/#objective-004",
+      "decision": "shared",
+      "concept_id": "shared.undefined-behavior-and-valid-execution",
+      "label": "Undefined behavior, uninitialized values, and diagnostic categories",
+      "rationale": "The LearnCpp body objective is the same specific language/library rule as the established shared concept `shared.undefined-behavior-and-valid-execution`: Do not infer a required output from an undefined operation; replace the claim with a standards-grounded classification and a defined test. The cited RIP objectives are already assigned to this exact concept, so this is a direct semantic match rather than a chapter-theme grouping.",
+      "counterpart_riptutorial_objectives": [
+        "chapter-066/section-001"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/cpp-faq/#objective-005",
+      "decision": "shared",
+      "concept_id": "shared.debugging-workflow",
+      "label": "Debugging workflow, breakpoints, state inspection, and diagnosis",
+      "rationale": "The LearnCpp body objective is the same specific language/library rule as the established shared concept `shared.debugging-workflow`: Reduce a surprising compile failure to a minimal translation unit, locate the first diagnostic, and distinguish a language error from a stale build or missing declaration. The cited RIP objectives are already assigned to this exact concept, so this is a direct semantic match rather than a chapter-theme grouping.",
+      "counterpart_riptutorial_objectives": [
+        "chapter-017/section-001"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/cpp-faq/#objective-006",
+      "decision": "shared",
+      "concept_id": "shared.translation-unit-headers-and-odr",
+      "label": "Declarations, definitions, translation units, and ODR constraints",
+      "rationale": "The LearnCpp body objective is the same specific language/library rule as the established shared concept `shared.translation-unit-headers-and-odr`: Make a module implementation include its own public header first so missing dependencies and declaration mismatches fail in the implementation translation unit. The cited RIP objectives are already assigned to this exact concept, so this is a direct semantic match rather than a chapter-theme grouping.",
+      "counterpart_riptutorial_objectives": [
+        "chapter-051/section-003",
+        "chapter-051/section-005",
+        "chapter-051/section-004"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/cpp-faq/#objective-007",
+      "decision": "shared",
+      "concept_id": "shared.translation-unit-headers-and-odr",
+      "label": "Declarations, definitions, translation units, and ODR constraints",
+      "rationale": "The LearnCpp body objective is the same specific language/library rule as the established shared concept `shared.translation-unit-headers-and-odr`: Keep declarations in headers and definitions in one source file; demonstrate why including a .cpp file can create duplicate definitions and unusual build coupling. The cited RIP objectives are already assigned to this exact concept, so this is a direct semantic match rather than a chapter-theme grouping.",
+      "counterpart_riptutorial_objectives": [
+        "chapter-072/section-002",
+        "chapter-051/section-001",
+        "chapter-072/section-001"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/cpp-faq/#objective-008",
+      "decision": "shared",
+      "concept_id": "shared.hosted-main-and-program-statements",
+      "label": "Hosted main entry point and statement sequence",
+      "rationale": "The LearnCpp body objective is the same specific language/library rule as the established shared concept `shared.hosted-main-and-program-statements`: Explain the special implicit success return at the end of main and contrast it with another non-void function, which still needs a valid return path. The cited RIP objectives are already assigned to this exact concept, so this is a direct semantic match rather than a chapter-theme grouping.",
+      "counterpart_riptutorial_objectives": [
+        "chapter-001/section-004"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/cpp-faq/#objective-009",
+      "decision": "shared",
+      "concept_id": "shared.templates-deduction",
+      "label": "Template argument deduction, auto, decltype, and CTAD",
+      "rationale": "The LearnCpp body objective is the same specific language/library rule as the established shared concept `shared.templates-deduction`: When a class template argument is missing, compare an explicit template argument with class template argument deduction and a deduction guide; verify the deduced type. The cited RIP objectives are already assigned to this exact concept, so this is a direct semantic match rather than a chapter-theme grouping.",
+      "counterpart_riptutorial_objectives": [
+        "chapter-129/section-005",
+        "chapter-008/section-006",
+        "chapter-130/section-004"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/cpp-faq/#objective-010",
+      "decision": "shared",
+      "concept_id": "shared.const-correctness-interfaces",
+      "label": "Const-qualified objects, member functions, and API contracts",
+      "rationale": "The LearnCpp body objective is the same specific language/library rule as the established shared concept `shared.const-correctness-interfaces`: Top-level const on a by-value parameter constrains only the local copy and is not part of the caller-facing function type; avoid redundant const by-value returns. The cited RIP objectives are already assigned to this exact concept, so this is a direct semantic match rather than a chapter-theme grouping.",
+      "counterpart_riptutorial_objectives": [
+        "chapter-027/section-009",
+        "chapter-027/section-001",
+        "chapter-146/section-002"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/cpp-faq/#objective-011",
+      "decision": "shared",
+      "concept_id": "shared.compile-time-constant-evaluation",
+      "label": "Constant expressions, constexpr, and compile-time evaluation",
+      "rationale": "The LearnCpp body objective is the same specific language/library rule as the established shared concept `shared.compile-time-constant-evaluation`: Use constexpr when a value must participate in compile-time checking; distinguish that requirement from ordinary runtime validation. The cited RIP objectives are already assigned to this exact concept, so this is a direct semantic match rather than a chapter-theme grouping.",
+      "counterpart_riptutorial_objectives": [
+        "chapter-065/section-011",
+        "chapter-065/section-009",
+        "chapter-030/section-005"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/cpp-faq/#objective-012",
+      "decision": "shared",
+      "concept_id": "shared.compile-time-constant-evaluation",
+      "label": "Constant expressions, constexpr, and compile-time evaluation",
+      "rationale": "The LearnCpp body objective is the same specific language/library rule as the established shared concept `shared.compile-time-constant-evaluation`: An eligible constexpr function may execute at runtime when no constant expression is required; compare it with consteval and required constant-expression contexts. The cited RIP objectives are already assigned to this exact concept, so this is a direct semantic match rather than a chapter-theme grouping.",
+      "counterpart_riptutorial_objectives": [
+        "chapter-030/section-004",
+        "chapter-065/section-009",
+        "chapter-030/section-001"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/destructors/#objective-001",
+      "decision": "shared",
+      "concept_id": "shared.raii-resource-ownership",
+      "label": "RAII, scoped cleanup, and explicit resource ownership",
+      "rationale": "The LearnCpp body objective is the same specific language/library rule as the established shared concept `shared.raii-resource-ownership`: Trace when destructors run for scope-bound and dynamically owned objects, including nested lifetime order and RAII cleanup. The cited RIP objectives are already assigned to this exact concept, so this is a direct semantic match rather than a chapter-theme grouping.",
+      "counterpart_riptutorial_objectives": [
+        "chapter-086/section-004",
+        "chapter-086/section-001",
+        "chapter-136/section-028"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/destructors/#objective-002",
+      "decision": "shared",
+      "concept_id": "shared.copy-move-special-members",
+      "label": "Copy/move construction, assignment, and special-member policy",
+      "rationale": "The LearnCpp body objective is the same specific language/library rule as the established shared concept `shared.copy-move-special-members`: Explain why an owning raw-pointer class needs deliberate copy/move semantics, and how a destructor alone can cause shallow-copy double deletion. The cited RIP objectives are already assigned to this exact concept, so this is a direct semantic match rather than a chapter-theme grouping.",
+      "counterpart_riptutorial_objectives": [
+        "chapter-125/section-004",
+        "chapter-125/section-002",
+        "chapter-125/section-005"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c11/#objective-001",
+      "decision": "shared",
+      "concept_id": "shared.templates-deduction",
+      "label": "Template argument deduction, auto, decltype, and CTAD",
+      "rationale": "The LearnCpp body objective is the same specific language/library rule as the established shared concept `shared.templates-deduction`: Use auto for local types when it preserves the intended value/reference/const category; test a copy and borrowed form on a server range. The cited RIP objectives are already assigned to this exact concept, so this is a direct semantic match rather than a chapter-theme grouping.",
+      "counterpart_riptutorial_objectives": [
+        "chapter-008/section-003",
+        "chapter-146/section-003",
+        "chapter-130/section-004"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c11/#objective-002",
+      "decision": "shared",
+      "concept_id": "shared.fundamental-type-domains",
+      "label": "Fundamental type categories and representable domains",
+      "rationale": "The LearnCpp body objective is the same specific language/library rule as the established shared concept `shared.fundamental-type-domains`: Treat char16_t and char32_t as distinct code-unit types, not automatically as UTF-8 wire bytes; inspect literal types and define conversion at a boundary. The cited RIP objectives are already assigned to this exact concept, so this is a direct semantic match rather than a chapter-theme grouping.",
+      "counterpart_riptutorial_objectives": [
+        "chapter-010/section-004",
+        "chapter-010/section-008"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c11/#objective-003",
+      "decision": "shared",
+      "concept_id": "shared.compile-time-constant-evaluation",
+      "label": "Constant expressions, constexpr, and compile-time evaluation",
+      "rationale": "The LearnCpp body objective is the same specific language/library rule as the established shared concept `shared.compile-time-constant-evaluation`: Use constexpr/static_assert to make a protocol invariant compile-time checkable while retaining runtime checks for configuration input. The cited RIP objectives are already assigned to this exact concept, so this is a direct semantic match rather than a chapter-theme grouping.",
+      "counterpart_riptutorial_objectives": [
+        "chapter-030/section-005",
+        "chapter-065/section-009",
+        "chapter-065/section-011"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c11/#objective-004",
+      "decision": "shared",
+      "concept_id": "shared.templates-deduction",
+      "label": "Template argument deduction, auto, decltype, and CTAD",
+      "rationale": "The LearnCpp body objective is the same specific language/library rule as the established shared concept `shared.templates-deduction`: Use decltype when an exact expression-derived type is needed; compare decltype(name) with decltype((name)) and auto deduction. The cited RIP objectives are already assigned to this exact concept, so this is a direct semantic match rather than a chapter-theme grouping.",
+      "counterpart_riptutorial_objectives": [
+        "chapter-036/section-001",
+        "chapter-036/section-004",
+        "chapter-130/section-005"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c11/#objective-005",
+      "decision": "shared",
+      "concept_id": "shared.copy-move-special-members",
+      "label": "Copy/move construction, assignment, and special-member policy",
+      "rationale": "The LearnCpp body objective is the same specific language/library rule as the established shared concept `shared.copy-move-special-members`: Use defaulted special members when their memberwise behavior is correct and deleted functions to prohibit invalid copies; test the resulting type traits/call diagnostics. The cited RIP objectives are already assigned to this exact concept, so this is a direct semantic match rather than a chapter-theme grouping.",
+      "counterpart_riptutorial_objectives": [
+        "chapter-104/section-003",
+        "chapter-125/section-003",
+        "chapter-125/section-002"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c11/#objective-006",
+      "decision": "shared",
+      "concept_id": "shared.member-base-initialization-order",
+      "label": "Default/member/base initialization order and constructor invariants",
+      "rationale": "The LearnCpp body objective is the same specific language/library rule as the established shared concept `shared.member-base-initialization-order`: Delegate constructor setup to one canonical constructor so validated defaults are initialized consistently. The cited RIP objectives are already assigned to this exact concept, so this is a direct semantic match rather than a chapter-theme grouping.",
+      "counterpart_riptutorial_objectives": [
+        "chapter-022/section-007"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c11/#objective-007",
+      "decision": "shared",
+      "concept_id": "shared.enumeration-types-and-conversions",
+      "label": "Enumeration types, enumerators, and explicit conversions",
+      "rationale": "The LearnCpp body objective is the same specific language/library rule as the established shared concept `shared.enumeration-types-and-conversions`: Use scoped enums for state IDs that should not implicitly become integers; make conversions explicit at the wire boundary. The cited RIP objectives are already assigned to this exact concept, so this is a direct semantic match rather than a chapter-theme grouping.",
+      "counterpart_riptutorial_objectives": [
+        "chapter-133/section-005",
+        "chapter-133/section-004",
+        "chapter-039/section-006"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c11/#objective-008",
+      "decision": "shared",
+      "concept_id": "shared.translation-unit-headers-and-odr",
+      "label": "Declarations, definitions, translation units, and ODR constraints",
+      "rationale": "The LearnCpp body objective is the same specific language/library rule as the established shared concept `shared.translation-unit-headers-and-odr`: Use extern template declarations only with a matching explicit instantiation and linkable definition; inspect compile/link boundaries across translation units. The cited RIP objectives are already assigned to this exact concept, so this is a direct semantic match rather than a chapter-theme grouping.",
+      "counterpart_riptutorial_objectives": [
+        "chapter-072/section-004",
+        "chapter-051/section-006",
+        "chapter-072/section-001"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c11/#objective-009",
+      "decision": "shared",
+      "concept_id": "shared.lambda-closure-capture",
+      "label": "Lambda closures, capture modes, and lifetime",
+      "rationale": "The LearnCpp body objective is the same specific language/library rule as the established shared concept `shared.lambda-closure-capture`: Use lambda expressions for short behavior-local callbacks and choose capture modes that preserve ownership/lifetime across deferred execution. The cited RIP objectives are already assigned to this exact concept, so this is a direct semantic match rather than a chapter-theme grouping.",
+      "counterpart_riptutorial_objectives": [
+        "chapter-059/section-011",
+        "chapter-059/section-019",
+        "chapter-059/section-010"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c11/#objective-010",
+      "decision": "shared",
+      "concept_id": "shared.fundamental-type-domains",
+      "label": "Fundamental type categories and representable domains",
+      "rationale": "The LearnCpp body objective is the same specific language/library rule as the established shared concept `shared.fundamental-type-domains`: Compare long long with fixed-width integer types and avoid using its host object size as a protocol width. The cited RIP objectives are already assigned to this exact concept, so this is a direct semantic match rather than a chapter-theme grouping.",
+      "counterpart_riptutorial_objectives": [
+        "chapter-010/section-001"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c11/#objective-011",
+      "decision": "shared",
+      "concept_id": "shared.copy-move-special-members",
+      "label": "Copy/move construction, assignment, and special-member policy",
+      "rationale": "The LearnCpp body objective is the same specific language/library rule as the established shared concept `shared.copy-move-special-members`: Move construction and assignment transfer resources when the source may be consumed; test moved-from validity and copy/move selection. The cited RIP objectives are already assigned to this exact concept, so this is a direct semantic match rather than a chapter-theme grouping.",
+      "counterpart_riptutorial_objectives": [
+        "chapter-125/section-002",
+        "chapter-104/section-003",
+        "chapter-125/section-005"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c11/#objective-012",
+      "decision": "shared",
+      "concept_id": "shared.copy-move-special-members",
+      "label": "Copy/move construction, assignment, and special-member policy",
+      "rationale": "The LearnCpp body objective is the same specific language/library rule as the established shared concept `shared.copy-move-special-members`: Treat noexcept as a truthful operation contract; test its effect on relocation rather than claiming every move is nonthrowing. The cited RIP objectives are already assigned to this exact concept, so this is a direct semantic match rather than a chapter-theme grouping.",
+      "counterpart_riptutorial_objectives": [
+        "chapter-125/section-002",
+        "chapter-125/section-005"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c11/#objective-013",
+      "decision": "shared",
+      "concept_id": "shared.pointer-borrowing-validity",
+      "label": "Pointer values, nullability, arithmetic, and bounded borrowing",
+      "rationale": "The LearnCpp body objective is the same specific language/library rule as the established shared concept `shared.pointer-borrowing-validity`: Use nullptr for a null pointer value and distinguish it from integer zero in overload resolution and pointer APIs. The cited RIP objectives are already assigned to this exact concept, so this is a direct semantic match rather than a chapter-theme grouping.",
+      "counterpart_riptutorial_objectives": [
+        "chapter-081/section-001",
+        "chapter-081/section-006",
+        "chapter-081/section-005"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c11/#objective-014",
+      "decision": "shared",
+      "concept_id": "shared.virtual-dispatch-override",
+      "label": "Virtual dispatch, overriding, abstract interfaces, and destruction",
+      "rationale": "The LearnCpp body objective is the same specific language/library rule as the established shared concept `shared.virtual-dispatch-override`: Use override to verify intended virtual replacement and final only to deliberately close further override/inheritance. The cited RIP objectives are already assigned to this exact concept, so this is a direct semantic match rather than a chapter-theme grouping.",
+      "counterpart_riptutorial_objectives": [
+        "chapter-147/section-006",
+        "chapter-147/section-005",
+        "chapter-147/section-004"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c11/#objective-015",
+      "decision": "shared",
+      "concept_id": "shared.range-for-iteration-policy",
+      "label": "Range-based iteration and element access policy",
+      "rationale": "The LearnCpp body objective is the same specific language/library rule as the established shared concept `shared.range-for-iteration-policy`: Use range-for when the range contract is clear; choose references for mutation/avoiding copies and preserve iterator invalidation rules. The cited RIP objectives are already assigned to this exact concept, so this is a direct semantic match rather than a chapter-theme grouping.",
+      "counterpart_riptutorial_objectives": [
+        "chapter-056/section-007"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c11/#objective-016",
+      "decision": "shared",
+      "concept_id": "shared.value-categories",
+      "label": "Expression value categories and binding selection",
+      "rationale": "The LearnCpp body objective is the same specific language/library rule as the established shared concept `shared.value-categories`: Rvalue references enable overloads for consumable expressions; keep expression category separate from the type/name of a named reference variable. The cited RIP objectives are already assigned to this exact concept, so this is a direct semantic match rather than a chapter-theme grouping.",
+      "counterpart_riptutorial_objectives": [
+        "chapter-041/section-003",
+        "chapter-145/section-007",
+        "chapter-145/section-004"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c11/#objective-017",
+      "decision": "shared",
+      "concept_id": "shared.compile-time-constant-evaluation",
+      "label": "Constant expressions, constexpr, and compile-time evaluation",
+      "rationale": "The LearnCpp body objective is the same specific language/library rule as the established shared concept `shared.compile-time-constant-evaluation`: Use static_assert for constraints that must be rejected during translation and keep runtime validation for packet/config values. The cited RIP objectives are already assigned to this exact concept, so this is a direct semantic match rather than a chapter-theme grouping.",
+      "counterpart_riptutorial_objectives": [
+        "chapter-030/section-004"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c11/#objective-018",
+      "decision": "shared",
+      "concept_id": "shared.container-generic-invariants",
+      "label": "Container interfaces, invariants, and initializer-list construction",
+      "rationale": "The LearnCpp body objective is the same specific language/library rule as the established shared concept `shared.container-generic-invariants`: Use initializer_list construction only when list semantics and const backing elements match the API; compare brace forms with size/value construction. The cited RIP objectives are already assigned to this exact concept, so this is a direct semantic match rather than a chapter-theme grouping.",
+      "counterpart_riptutorial_objectives": [
+        "chapter-016/section-001"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c11/#objective-019",
+      "decision": "shared",
+      "concept_id": "shared.templates-deduction",
+      "label": "Template argument deduction, auto, decltype, and CTAD",
+      "rationale": "The LearnCpp body objective is the same specific language/library rule as the established shared concept `shared.templates-deduction`: Use trailing return syntax when the return type depends on parameter expressions; compare it with an equivalent deduced or alias-based interface. The cited RIP objectives are already assigned to this exact concept, so this is a direct semantic match rather than a chapter-theme grouping.",
+      "counterpart_riptutorial_objectives": [
+        "chapter-008/section-006",
+        "chapter-129/section-001",
+        "chapter-129/section-005"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c11/#objective-020",
+      "decision": "shared",
+      "concept_id": "shared.cpp-type-aliases",
+      "label": "Typedefs, using aliases, and alias templates",
+      "rationale": "The LearnCpp body objective is the same specific language/library rule as the established shared concept `shared.cpp-type-aliases`: Use aliases to name long server-facing types and alias templates to transform a type family; test that the alias does not create a new type. The cited RIP objectives are already assigned to this exact concept, so this is a direct semantic match rather than a chapter-theme grouping.",
+      "counterpart_riptutorial_objectives": [
+        "chapter-135/section-003",
+        "chapter-135/section-002",
+        "chapter-135/section-001"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c11/#objective-021",
+      "decision": "shared",
+      "concept_id": "shared.container-generic-invariants",
+      "label": "Container interfaces, invariants, and initializer-list construction",
+      "rationale": "The LearnCpp body objective is the same specific language/library rule as the established shared concept `shared.container-generic-invariants`: Use uniform/list initialization to make aggregate intent visible and reject narrowing when required; do not assume all brace forms select the same constructor. The cited RIP objectives are already assigned to this exact concept, so this is a direct semantic match rather than a chapter-theme grouping.",
+      "counterpart_riptutorial_objectives": [
+        "chapter-016/section-001"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c11/#objective-024",
+      "decision": "shared",
+      "concept_id": "shared.templates-parameterization",
+      "label": "Function/class template parameters, definitions, and instantiation",
+      "rationale": "The LearnCpp body objective is the same specific language/library rule as the established shared concept `shared.templates-parameterization`: C++11 permits adjacent template closing brackets without an intervening space; verify the source-mode compatibility change with a nested server type. The cited RIP objectives are already assigned to this exact concept, so this is a direct semantic match rather than a chapter-theme grouping.",
+      "counterpart_riptutorial_objectives": [
+        "chapter-123/section-005"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c11/#objective-025",
+      "decision": "shared",
+      "concept_id": "shared.static-storage-duration",
+      "label": "Static local duration and initialization",
+      "rationale": "The LearnCpp body objective is the same specific language/library rule as the established shared concept `shared.static-storage-duration`: Use thread_local for per-thread state, not for synchronization of shared world/player data; verify distinct worker instances. The cited RIP objectives are already assigned to this exact concept, so this is a direct semantic match rather than a chapter-theme grouping.",
+      "counterpart_riptutorial_objectives": [
+        "chapter-121/section-006"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c11/#objective-026",
+      "decision": "shared",
+      "concept_id": "shared.container-generic-invariants",
+      "label": "Container interfaces, invariants, and initializer-list construction",
+      "rationale": "The LearnCpp body objective is the same specific language/library rule as the established shared concept `shared.container-generic-invariants`: Choose hash-based lookup for registry membership only after specifying hash/equality and iteration-order requirements. The cited RIP objectives are already assigned to this exact concept, so this is a direct semantic match rather than a chapter-theme grouping.",
+      "counterpart_riptutorial_objectives": [
+        "chapter-016/section-001"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c11/#objective-027",
+      "decision": "shared",
+      "concept_id": "shared.random-generation",
+      "label": "Pseudo-random engines, distributions, and reproducibility",
+      "rationale": "The LearnCpp body objective is the same specific language/library rule as the established shared concept `shared.random-generation`: Use a seeded random engine/distribution for reproducible procedural generation and distinguish deterministic test seeds from production entropy policy. The cited RIP objectives are already assigned to this exact concept, so this is a direct semantic match rather than a chapter-theme grouping.",
+      "counterpart_riptutorial_objectives": [
+        "chapter-087/section-001",
+        "chapter-087/section-002",
+        "chapter-087/section-004"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c11/#objective-028",
+      "decision": "shared",
+      "concept_id": "shared.pointer-borrowing-validity",
+      "label": "Pointer values, nullability, arithmetic, and bounded borrowing",
+      "rationale": "The LearnCpp body objective is the same specific language/library rule as the established shared concept `shared.pointer-borrowing-validity`: Use reference_wrapper when a standard container must store references; document referent lifetime and distinguish it from ownership. The cited RIP objectives are already assigned to this exact concept, so this is a direct semantic match rather than a chapter-theme grouping.",
+      "counterpart_riptutorial_objectives": [
+        "chapter-081/section-001",
+        "chapter-081/section-007"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c11/#objective-029",
+      "decision": "shared",
+      "concept_id": "shared.string-owning-sequence",
+      "label": "std::string ownership, bounded operations, and invalidation",
+      "rationale": "The LearnCpp body objective is the same specific language/library rule as the established shared concept `shared.string-owning-sequence`: Use regex only for a bounded text grammar when its complexity and failure behavior fit; keep packet framing and binary validation in explicit codecs. The cited RIP objectives are already assigned to this exact concept, so this is a direct semantic match rather than a chapter-theme grouping.",
+      "counterpart_riptutorial_objectives": [
+        "chapter-118/section-022"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c11/#objective-030",
+      "decision": "shared",
+      "concept_id": "shared.raii-resource-ownership",
+      "label": "RAII, scoped cleanup, and explicit resource ownership",
+      "rationale": "The LearnCpp body objective is the same specific language/library rule as the established shared concept `shared.raii-resource-ownership`: Treat auto_ptr as a removed historical facility and use a move-only unique owner in current C++20 code. The cited RIP objectives are already assigned to this exact concept, so this is a direct semantic match rather than a chapter-theme grouping.",
+      "counterpart_riptutorial_objectives": [
+        "chapter-102/section-008",
+        "chapter-093/section-003",
+        "chapter-093/section-002"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c11/#objective-032",
+      "decision": "shared",
+      "concept_id": "shared.raii-resource-ownership",
+      "label": "RAII, scoped cleanup, and explicit resource ownership",
+      "rationale": "The LearnCpp body objective is the same specific language/library rule as the established shared concept `shared.raii-resource-ownership`: Use unique_ptr for exclusive dynamic ownership and make transfer explicit; prefer value containers for ordinary sequences. The cited RIP objectives are already assigned to this exact concept, so this is a direct semantic match rather than a chapter-theme grouping.",
+      "counterpart_riptutorial_objectives": [
+        "chapter-064/section-005",
+        "chapter-102/section-008",
+        "chapter-102/section-002"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c14/#objective-001",
+      "decision": "shared",
+      "concept_id": "shared.class-types-invariants-access",
+      "label": "Class/struct types, member state, encapsulation, and access control",
+      "rationale": "The LearnCpp body objective is the same specific language/library rule as the established shared concept `shared.class-types-invariants-access`: Explain the C++14 aggregate member-initialization change and test the accepted aggregate form in the historical language mode. The cited RIP objectives are already assigned to this exact concept, so this is a direct semantic match rather than a chapter-theme grouping.",
+      "counterpart_riptutorial_objectives": [
+        "chapter-022/section-010"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c14/#objective-002",
+      "decision": "shared",
+      "concept_id": "shared.literal-forms-and-user-defined-literals",
+      "label": "Literal types, suffixes, and user-defined literal operators",
+      "rationale": "The LearnCpp body objective is the same specific language/library rule as the established shared concept `shared.literal-forms-and-user-defined-literals`: Read and write C++14 binary integer literals and distinguish their value from source spelling. The cited RIP objectives are already assigned to this exact concept, so this is a direct semantic match rather than a chapter-theme grouping.",
+      "counterpart_riptutorial_objectives": [
+        "chapter-038/section-001",
+        "chapter-062/section-001",
+        "chapter-062/section-007"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c14/#objective-003",
+      "decision": "shared",
+      "concept_id": "shared.standard-version-and-support-evidence",
+      "label": "Published standard versions, drafts, and implementation support",
+      "rationale": "The LearnCpp body objective is the same specific language/library rule as the established shared concept `shared.standard-version-and-support-evidence`: Use [[deprecated]] to mark a legacy API and inspect the diagnostic without treating a warning as a language error. The cited RIP objectives are already assigned to this exact concept, so this is a direct semantic match rather than a chapter-theme grouping.",
+      "counterpart_riptutorial_objectives": [
+        "chapter-001/section-002"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c14/#objective-004",
+      "decision": "shared",
+      "concept_id": "shared.literal-forms-and-user-defined-literals",
+      "label": "Literal types, suffixes, and user-defined literal operators",
+      "rationale": "The LearnCpp body objective is the same specific language/library rule as the established shared concept `shared.literal-forms-and-user-defined-literals`: Use digit separators to group long numeric literals while preserving the underlying value. The cited RIP objectives are already assigned to this exact concept, so this is a direct semantic match rather than a chapter-theme grouping.",
+      "counterpart_riptutorial_objectives": [
+        "chapter-038/section-001",
+        "chapter-038/section-002",
+        "chapter-062/section-004"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c14/#objective-005",
+      "decision": "shared",
+      "concept_id": "shared.function-declaration-call-and-return",
+      "label": "Function declarations, definitions, calls, and return contracts",
+      "rationale": "The LearnCpp body objective is the same specific language/library rule as the established shared concept `shared.function-declaration-call-and-return`: Explain when C++14 permits a function return type to be deduced and identify cases requiring a trailing or explicit return type. The cited RIP objectives are already assigned to this exact concept, so this is a direct semantic match rather than a chapter-theme grouping.",
+      "counterpart_riptutorial_objectives": [
+        "chapter-001/section-014"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c14/#objective-006",
+      "decision": "shared",
+      "concept_id": "shared.lambda-closure-capture",
+      "label": "Lambda closures, capture modes, and lifetime",
+      "rationale": "The LearnCpp body objective is the same specific language/library rule as the established shared concept `shared.lambda-closure-capture`: Use a generic lambda parameter and explain how its call operator becomes a template. The cited RIP objectives are already assigned to this exact concept, so this is a direct semantic match rather than a chapter-theme grouping.",
+      "counterpart_riptutorial_objectives": [
+        "chapter-059/section-014",
+        "chapter-068/section-003",
+        "chapter-059/section-018"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c14/#objective-007",
+      "decision": "shared",
+      "concept_id": "shared.compile-time-constant-evaluation",
+      "label": "Constant expressions, constexpr, and compile-time evaluation",
+      "rationale": "The LearnCpp body objective is the same specific language/library rule as the established shared concept `shared.compile-time-constant-evaluation`: Identify the C++14 relaxation to constexpr function bodies and verify a constant-evaluation use. The cited RIP objectives are already assigned to this exact concept, so this is a direct semantic match rather than a chapter-theme grouping.",
+      "counterpart_riptutorial_objectives": [
+        "chapter-030/section-004",
+        "chapter-030/section-003",
+        "chapter-065/section-009"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c14/#objective-008",
+      "decision": "shared",
+      "concept_id": "shared.templates-parameterization",
+      "label": "Function/class template parameters, definitions, and instantiation",
+      "rationale": "The LearnCpp body objective is the same specific language/library rule as the established shared concept `shared.templates-parameterization`: Declare a variable template and distinguish its per-specialization object from a type alias. The cited RIP objectives are already assigned to this exact concept, so this is a direct semantic match rather than a chapter-theme grouping.",
+      "counterpart_riptutorial_objectives": [
+        "chapter-123/section-005"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c14/#objective-009",
+      "decision": "shared",
+      "concept_id": "shared.raii-resource-ownership",
+      "label": "RAII, scoped cleanup, and explicit resource ownership",
+      "rationale": "The LearnCpp body objective is the same specific language/library rule as the established shared concept `shared.raii-resource-ownership`: Use std::make_unique to construct an owning object and explain why it simplifies exception-safe ownership transfer. The cited RIP objectives are already assigned to this exact concept, so this is a direct semantic match rather than a chapter-theme grouping.",
+      "counterpart_riptutorial_objectives": [
+        "chapter-102/section-008",
+        "chapter-102/section-011",
+        "chapter-086/section-001"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c17/#objective-001",
+      "decision": "shared",
+      "concept_id": "shared.templates-deduction",
+      "label": "Template argument deduction, auto, decltype, and CTAD",
+      "rationale": "The LearnCpp body objective is the same specific language/library rule as the established shared concept `shared.templates-deduction`: Use class template argument deduction and identify when a deduction guide changes the inferred specialization. The cited RIP objectives are already assigned to this exact concept, so this is a direct semantic match rather than a chapter-theme grouping.",
+      "counterpart_riptutorial_objectives": [
+        "chapter-130/section-003",
+        "chapter-130/section-004"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c17/#objective-002",
+      "decision": "shared",
+      "concept_id": "shared.compile-time-constant-evaluation",
+      "label": "Constant expressions, constexpr, and compile-time evaluation",
+      "rationale": "The LearnCpp body objective is the same specific language/library rule as the established shared concept `shared.compile-time-constant-evaluation`: Use if constexpr to discard a compile-time branch and distinguish it from an ordinary runtime if. The cited RIP objectives are already assigned to this exact concept, so this is a direct semantic match rather than a chapter-theme grouping.",
+      "counterpart_riptutorial_objectives": [
+        "chapter-030/section-001",
+        "chapter-065/section-011",
+        "chapter-065/section-009"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c17/#objective-003",
+      "decision": "shared",
+      "concept_id": "shared.conditional-branching",
+      "label": "if conditions and mutually exclusive branches",
+      "rationale": "The LearnCpp body objective is the same specific language/library rule as the established shared concept `shared.conditional-branching`: Use an initializer in if/switch to constrain a temporary’s scope to the decision. The cited RIP objectives are already assigned to this exact concept, so this is a direct semantic match rather than a chapter-theme grouping.",
+      "counterpart_riptutorial_objectives": [
+        "chapter-045/section-007"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c17/#objective-004",
+      "decision": "shared",
+      "concept_id": "shared.inline-definition-odr",
+      "label": "Inline definitions across translation units",
+      "rationale": "The LearnCpp body objective is the same specific language/library rule as the established shared concept `shared.inline-definition-odr`: Use an inline variable across translation units without violating the one-definition rule. The cited RIP objectives are already assigned to this exact concept, so this is a direct semantic match rather than a chapter-theme grouping.",
+      "counterpart_riptutorial_objectives": [
+        "chapter-054/section-001",
+        "chapter-053/section-008",
+        "chapter-072/section-003"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c17/#objective-005",
+      "decision": "shared",
+      "concept_id": "shared.templates-packs-metaprogramming",
+      "label": "Parameter packs, folds, and compile-time sequence expansion",
+      "rationale": "The LearnCpp body objective is the same specific language/library rule as the established shared concept `shared.templates-packs-metaprogramming`: Use a fold expression to reduce a parameter pack and state the empty-pack boundary. The cited RIP objectives are already assigned to this exact concept, so this is a direct semantic match rather than a chapter-theme grouping.",
+      "counterpart_riptutorial_objectives": [
+        "chapter-065/section-005",
+        "chapter-046/section-001",
+        "chapter-078/section-002"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c17/#objective-006",
+      "decision": "shared",
+      "concept_id": "shared.copy-move-special-members",
+      "label": "Copy/move construction, assignment, and special-member policy",
+      "rationale": "The LearnCpp body objective is the same specific language/library rule as the established shared concept `shared.copy-move-special-members`: Recognize C++17 guaranteed copy elision cases and avoid requiring an observable copy or move. The cited RIP objectives are already assigned to this exact concept, so this is a direct semantic match rather than a chapter-theme grouping.",
+      "counterpart_riptutorial_objectives": [
+        "chapter-104/section-003",
+        "chapter-031/section-001",
+        "chapter-031/section-005"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c17/#objective-007",
+      "decision": "shared",
+      "concept_id": "shared.namespace-organization-and-qualification",
+      "label": "Namespace organization, qualification, and using declarations",
+      "rationale": "The LearnCpp body objective is the same specific language/library rule as the established shared concept `shared.namespace-organization-and-qualification`: Write nested namespace definitions with the C++17 shorthand and preserve the same namespace structure. The cited RIP objectives are already assigned to this exact concept, so this is a direct semantic match rather than a chapter-theme grouping.",
+      "counterpart_riptutorial_objectives": [
+        "chapter-070/section-007",
+        "chapter-070/section-002",
+        "chapter-070/section-013"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c17/#objective-008",
+      "decision": "shared",
+      "concept_id": "shared.raii-resource-ownership",
+      "label": "RAII, scoped cleanup, and explicit resource ownership",
+      "rationale": "The LearnCpp body objective is the same specific language/library rule as the established shared concept `shared.raii-resource-ownership`: Identify removal of std::auto_ptr and related deprecated facilities and select a current ownership type. The cited RIP objectives are already assigned to this exact concept, so this is a direct semantic match rather than a chapter-theme grouping.",
+      "counterpart_riptutorial_objectives": [
+        "chapter-102/section-008",
+        "chapter-102/section-003"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c17/#objective-009",
+      "decision": "shared",
+      "concept_id": "shared.compile-time-constant-evaluation",
+      "label": "Constant expressions, constexpr, and compile-time evaluation",
+      "rationale": "The LearnCpp body objective is the same specific language/library rule as the established shared concept `shared.compile-time-constant-evaluation`: Use static_assert without a diagnostic string in C++17 and retain useful messages where supported by older modes. The cited RIP objectives are already assigned to this exact concept, so this is a direct semantic match rather than a chapter-theme grouping.",
+      "counterpart_riptutorial_objectives": [
+        "chapter-030/section-001"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c17/#objective-011",
+      "decision": "shared",
+      "concept_id": "shared.fundamental-type-domains",
+      "label": "Fundamental type categories and representable domains",
+      "rationale": "The LearnCpp body objective is the same specific language/library rule as the established shared concept `shared.fundamental-type-domains`: Use std::byte for byte-oriented storage and distinguish it from arithmetic integer types. The cited RIP objectives are already assigned to this exact concept, so this is a direct semantic match rather than a chapter-theme grouping.",
+      "counterpart_riptutorial_objectives": [
+        "chapter-010/section-001"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c17/#objective-012",
+      "decision": "shared",
+      "concept_id": "shared.file-streams",
+      "label": "File streams, binary mode, and checked random access",
+      "rationale": "The LearnCpp body objective is the same specific language/library rule as the established shared concept `shared.file-streams`: Use std::filesystem paths and operations while reporting filesystem errors at the boundary. The cited RIP objectives are already assigned to this exact concept, so this is a direct semantic match rather than a chapter-theme grouping.",
+      "counterpart_riptutorial_objectives": [
+        "chapter-043/section-001"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c17/#objective-013",
+      "decision": "shared",
+      "concept_id": "shared.optional-value-state",
+      "label": "std::optional and explicit presence of a value",
+      "rationale": "The LearnCpp body objective is the same specific language/library rule as the established shared concept `shared.optional-value-state`: Represent a possibly absent value with std::optional and handle the empty state explicitly. The cited RIP objectives are already assigned to this exact concept, so this is a direct semantic match rather than a chapter-theme grouping.",
+      "counterpart_riptutorial_objectives": [
+        "chapter-115/section-007",
+        "chapter-115/section-005",
+        "chapter-115/section-006"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c17/#objective-015",
+      "decision": "shared",
+      "concept_id": "shared.container-c-array",
+      "label": "Built-in array extent, decay, indexing, and multidimensional layout",
+      "rationale": "The LearnCpp body objective is the same specific language/library rule as the established shared concept `shared.container-c-array`: Use std::size to obtain a fixed array’s element count without decaying it to a pointer. The cited RIP objectives are already assigned to this exact concept, so this is a direct semantic match rather than a chapter-theme grouping.",
+      "counterpart_riptutorial_objectives": [
+        "chapter-005/section-003"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c17/#objective-016",
+      "decision": "shared",
+      "concept_id": "shared.string-view-borrow",
+      "label": "std::string_view as a non-owning bounded character view",
+      "rationale": "The LearnCpp body objective is the same specific language/library rule as the established shared concept `shared.string-view-borrow`: Use std::string_view as a borrowed read-only character range and document the owner that outlives it. The cited RIP objectives are already assigned to this exact concept, so this is a direct semantic match rather than a chapter-theme grouping.",
+      "counterpart_riptutorial_objectives": [
+        "chapter-118/section-021"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c17/#objective-019",
+      "decision": "shared",
+      "concept_id": "shared.templates-parameterization",
+      "label": "Function/class template parameters, definitions, and instantiation",
+      "rationale": "The LearnCpp body objective is the same specific language/library rule as the established shared concept `shared.templates-parameterization`: Use typename in a template-template parameter where C++17 permits it and distinguish this from type names in dependent contexts. The cited RIP objectives are already assigned to this exact concept, so this is a direct semantic match rather than a chapter-theme grouping.",
+      "counterpart_riptutorial_objectives": [
+        "chapter-123/section-005",
+        "chapter-123/section-002"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c20/#objective-007",
+      "decision": "shared",
+      "concept_id": "shared.static-storage-duration",
+      "label": "Static local duration and initialization",
+      "rationale": "The LearnCpp body objective is the same specific language/library rule as the established shared concept `shared.static-storage-duration`: Use constinit to assert static initialization for shared compile-time server metadata; reject an initializer that requires dynamic initialization. The cited RIP objectives are already assigned to this exact concept, so this is a direct semantic match rather than a chapter-theme grouping.",
+      "counterpart_riptutorial_objectives": [
+        "chapter-121/section-006"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c20/#objective-009",
+      "decision": "shared",
+      "concept_id": "shared.class-types-invariants-access",
+      "label": "Class/struct types, member state, encapsulation, and access control",
+      "rationale": "The LearnCpp body objective is the same specific language/library rule as the established shared concept `shared.class-types-invariants-access`: Use designated initialization for aggregate configuration with declaration-order designators; compare with constructors and ordinary aggregate braces. The cited RIP objectives are already assigned to this exact concept, so this is a direct semantic match rather than a chapter-theme grouping.",
+      "counterpart_riptutorial_objectives": [
+        "chapter-022/section-001"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c20/#objective-010",
+      "decision": "shared",
+      "concept_id": "shared.compile-time-constant-evaluation",
+      "label": "Constant expressions, constexpr, and compile-time evaluation",
+      "rationale": "The LearnCpp body objective is the same specific language/library rule as the established shared concept `shared.compile-time-constant-evaluation`: Use consteval for immediate helper calls that must be compile-time, and include a rejected runtime-input case. The cited RIP objectives are already assigned to this exact concept, so this is a direct semantic match rather than a chapter-theme grouping.",
+      "counterpart_riptutorial_objectives": [
+        "chapter-030/section-003",
+        "chapter-065/section-009",
+        "chapter-030/section-005"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c20/#objective-011",
+      "decision": "shared",
+      "concept_id": "shared.translation-unit-headers-and-odr",
+      "label": "Declarations, definitions, translation units, and ODR constraints",
+      "rationale": "The LearnCpp body objective is the same specific language/library rule as the established shared concept `shared.translation-unit-headers-and-odr`: Probe a module interface/import pair and document toolchain/build-cache support; retain header-based builds as the course target. The cited RIP objectives are already assigned to this exact concept, so this is a direct semantic match rather than a chapter-theme grouping.",
+      "counterpart_riptutorial_objectives": [
+        "chapter-051/section-001"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c20/#objective-012",
+      "decision": "shared",
+      "concept_id": "shared.standard-algorithms",
+      "label": "Standard algorithms over iterator ranges",
+      "rationale": "The LearnCpp body objective is the same specific language/library rule as the established shared concept `shared.standard-algorithms`: Use ranges views for lazy filtering/transform only while the source range lifetime is valid; compare with the eager algorithm result. The cited RIP objectives are already assigned to this exact concept, so this is a direct semantic match rather than a chapter-theme grouping.",
+      "counterpart_riptutorial_objectives": [
+        "chapter-105/section-001"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c20/#objective-013",
+      "decision": "shared",
+      "concept_id": "shared.container-vector",
+      "label": "std::vector size/capacity, growth, access, and invalidation",
+      "rationale": "The LearnCpp body objective is the same specific language/library rule as the established shared concept `shared.container-vector`: Use std::erase/erase_if to express removal intent and verify its result against container-specific iterator rules. The cited RIP objectives are already assigned to this exact concept, so this is a direct semantic match rather than a chapter-theme grouping.",
+      "counterpart_riptutorial_objectives": [
+        "chapter-120/section-016",
+        "chapter-120/section-021",
+        "chapter-120/section-013"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c20/#objective-015",
+      "decision": "shared",
+      "concept_id": "shared.container-generic-invariants",
+      "label": "Container interfaces, invariants, and initializer-list construction",
+      "rationale": "The LearnCpp body objective is the same specific language/library rule as the established shared concept `shared.container-generic-invariants`: Use map::contains for membership without insertion and compare its semantics with find. The cited RIP objectives are already assigned to this exact concept, so this is a direct semantic match rather than a chapter-theme grouping.",
+      "counterpart_riptutorial_objectives": [
+        "chapter-016/section-001"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c20/#objective-016",
+      "decision": "shared",
+      "concept_id": "shared.pointer-borrowing-validity",
+      "label": "Pointer values, nullability, arithmetic, and bounded borrowing",
+      "rationale": "The LearnCpp body objective is the same specific language/library rule as the established shared concept `shared.pointer-borrowing-validity`: Use span as a bounded borrowed view into packet storage and state the owner/lifetime precondition. The cited RIP objectives are already assigned to this exact concept, so this is a direct semantic match rather than a chapter-theme grouping.",
+      "counterpart_riptutorial_objectives": [
+        "chapter-081/section-001"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c20/#objective-017",
+      "decision": "shared",
+      "concept_id": "shared.streams-formatting-validation",
+      "label": "Formatted streams, stream state, and input validation",
+      "rationale": "The LearnCpp body objective is the same specific language/library rule as the established shared concept `shared.streams-formatting-validation`: Probe std::format support and format only human-readable diagnostics; do not substitute formatted text for binary serialization. The cited RIP objectives are already assigned to this exact concept, so this is a direct semantic match rather than a chapter-theme grouping.",
+      "counterpart_riptutorial_objectives": [
+        "chapter-122/section-001",
+        "chapter-019/section-003",
+        "chapter-019/section-006"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c20/#objective-019",
+      "decision": "shared",
+      "concept_id": "shared.operator-overloading",
+      "label": "Operator overload interfaces and member/non-member placement",
+      "rationale": "The LearnCpp body objective is the same specific language/library rule as the established shared concept `shared.operator-overloading`: Use three-way comparison to define a consistent coordinate ordering and inspect the inferred comparison category. The cited RIP objectives are already assigned to this exact concept, so this is a direct semantic match rather than a chapter-theme grouping.",
+      "counterpart_riptutorial_objectives": [
+        "chapter-073/section-006"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c20/#objective-020",
+      "decision": "shared",
+      "concept_id": "shared.enumeration-types-and-conversions",
+      "label": "Enumeration types, enumerators, and explicit conversions",
+      "rationale": "The LearnCpp body objective is the same specific language/library rule as the established shared concept `shared.enumeration-types-and-conversions`: Use scoped enums for state identity and explicit conversion at packet boundaries. The cited RIP objectives are already assigned to this exact concept, so this is a direct semantic match rather than a chapter-theme grouping.",
+      "counterpart_riptutorial_objectives": [
+        "chapter-133/section-005",
+        "chapter-133/section-004",
+        "chapter-039/section-006"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c20/#objective-021",
+      "decision": "shared",
+      "concept_id": "shared.standard-algorithms",
+      "label": "Standard algorithms over iterator ranges",
+      "rationale": "The LearnCpp body objective is the same specific language/library rule as the established shared concept `shared.standard-algorithms`: Use views as non-owning adaptors over stable ranges and prove the source owner outlives evaluation. The cited RIP objectives are already assigned to this exact concept, so this is a direct semantic match rather than a chapter-theme grouping.",
+      "counterpart_riptutorial_objectives": [
+        "chapter-105/section-001"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/the-override-and-final-specifiers-and-covariant-return-types/#objective-001",
+      "decision": "shared",
+      "concept_id": "shared.virtual-dispatch-override",
+      "label": "Virtual dispatch, overriding, abstract interfaces, and destruction",
+      "rationale": "The LearnCpp body objective is the same specific language/library rule as the established shared concept `shared.virtual-dispatch-override`: Mark intended overrides with override and use final only when further overriding/inheritance must be prohibited; compile a signature mismatch to show it would otherwise silently hide. The cited RIP objectives are already assigned to this exact concept, so this is a direct semantic match rather than a chapter-theme grouping.",
+      "counterpart_riptutorial_objectives": [
+        "chapter-147/section-006",
+        "chapter-147/section-005",
+        "chapter-147/section-004"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/chapter-20-summary-and-quiz/#objective-001",
+      "decision": "unique",
+      "concept_id": "unique.learncpp-reconciliation.chapter-20-summary-and-quiz.001",
+      "label": "20.x — Chapter 20 summary and quiz",
+      "rationale": "This distinct LearnCpp source objective requires the learner to: Write function declarations with appropriate value/reference and const contracts for a maximum function, an in/out swap, and an array result interface. The related concept families identify component ideas used by its exercise; none of the cited RIP section objectives has this same specific outcome or combined acceptance criterion. Keep it as a source-local objective so coverage does not collapse a distinct investigation into a broad topic match.",
+      "related_concept_ids": [
+        "shared.function-overload-resolution",
+        "shared.function-parameter-passing",
+        "shared.heap-automatic-storage-and-allocation",
+        "shared.hosted-main-and-program-statements",
+        "shared.integer-remainder-domain",
+        "shared.recursion-and-progress-measure",
+        "shared.reference-binding-lifetime",
+        "shared.standard-algorithms"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/chapter-20-summary-and-quiz/#objective-002",
+      "decision": "unique",
+      "concept_id": "unique.learncpp-reconciliation.chapter-20-summary-and-quiz.002",
+      "label": "20.x — Chapter 20 summary and quiz",
+      "rationale": "This distinct LearnCpp source objective requires the learner to: Diagnose returning a reference to a local object and repair the API by returning a value or referencing an object with a guaranteed longer lifetime. The related concept families identify component ideas used by its exercise; none of the cited RIP section objectives has this same specific outcome or combined acceptance criterion. Keep it as a source-local objective so coverage does not collapse a distinct investigation into a broad topic match.",
+      "related_concept_ids": [
+        "shared.function-overload-resolution",
+        "shared.function-parameter-passing",
+        "shared.heap-automatic-storage-and-allocation",
+        "shared.hosted-main-and-program-statements",
+        "shared.integer-remainder-domain",
+        "shared.recursion-and-progress-measure",
+        "shared.reference-binding-lifetime",
+        "shared.standard-algorithms"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/chapter-20-summary-and-quiz/#objective-003",
+      "decision": "unique",
+      "concept_id": "unique.learncpp-reconciliation.chapter-20-summary-and-quiz.003",
+      "label": "20.x — Chapter 20 summary and quiz",
+      "rationale": "This distinct LearnCpp source objective requires the learner to: Diagnose duplicate function signatures that differ only by return type; preserve valid overloading only when parameter lists distinguish the overloads. The related concept families identify component ideas used by its exercise; none of the cited RIP section objectives has this same specific outcome or combined acceptance criterion. Keep it as a source-local objective so coverage does not collapse a distinct investigation into a broad topic match.",
+      "related_concept_ids": [
+        "shared.function-overload-resolution",
+        "shared.function-parameter-passing",
+        "shared.heap-automatic-storage-and-allocation",
+        "shared.hosted-main-and-program-statements",
+        "shared.integer-remainder-domain",
+        "shared.recursion-and-progress-measure",
+        "shared.reference-binding-lifetime",
+        "shared.standard-algorithms"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/chapter-20-summary-and-quiz/#objective-004",
+      "decision": "unique",
+      "concept_id": "unique.learncpp-reconciliation.chapter-20-summary-and-quiz.004",
+      "label": "20.x — Chapter 20 summary and quiz",
+      "rationale": "This distinct LearnCpp source objective requires the learner to: Check division-by-zero and result-domain boundaries; state why return type is not part of overload identity. The related concept families identify component ideas used by its exercise; none of the cited RIP section objectives has this same specific outcome or combined acceptance criterion. Keep it as a source-local objective so coverage does not collapse a distinct investigation into a broad topic match.",
+      "related_concept_ids": [
+        "shared.function-overload-resolution",
+        "shared.function-parameter-passing",
+        "shared.heap-automatic-storage-and-allocation",
+        "shared.hosted-main-and-program-statements",
+        "shared.integer-remainder-domain",
+        "shared.recursion-and-progress-measure",
+        "shared.reference-binding-lifetime",
+        "shared.standard-algorithms"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/chapter-20-summary-and-quiz/#objective-005",
+      "decision": "unique",
+      "concept_id": "unique.learncpp-reconciliation.chapter-20-summary-and-quiz.005",
+      "label": "20.x — Chapter 20 summary and quiz",
+      "rationale": "This distinct LearnCpp source objective requires the learner to: Diagnose an automatic array that exceeds practical stack limits on a target, and compare bounded automatic storage with RAII-managed dynamic storage. The related concept families identify component ideas used by its exercise; none of the cited RIP section objectives has this same specific outcome or combined acceptance criterion. Keep it as a source-local objective so coverage does not collapse a distinct investigation into a broad topic match.",
+      "related_concept_ids": [
+        "shared.function-overload-resolution",
+        "shared.function-parameter-passing",
+        "shared.heap-automatic-storage-and-allocation",
+        "shared.hosted-main-and-program-statements",
+        "shared.integer-remainder-domain",
+        "shared.recursion-and-progress-measure",
+        "shared.reference-binding-lifetime",
+        "shared.standard-algorithms"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/chapter-20-summary-and-quiz/#objective-006",
+      "decision": "unique",
+      "concept_id": "unique.learncpp-reconciliation.chapter-20-summary-and-quiz.006",
+      "label": "20.x — Chapter 20 summary and quiz",
+      "rationale": "This distinct LearnCpp source objective requires the learner to: Check argc before indexing argv, and parse numeric strings through a checked conversion routine that rejects trailing or malformed input. The related concept families identify component ideas used by its exercise; none of the cited RIP section objectives has this same specific outcome or combined acceptance criterion. Keep it as a source-local objective so coverage does not collapse a distinct investigation into a broad topic match.",
+      "related_concept_ids": [
+        "shared.function-overload-resolution",
+        "shared.function-parameter-passing",
+        "shared.heap-automatic-storage-and-allocation",
+        "shared.hosted-main-and-program-statements",
+        "shared.integer-remainder-domain",
+        "shared.recursion-and-progress-measure",
+        "shared.reference-binding-lifetime",
+        "shared.standard-algorithms"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/chapter-20-summary-and-quiz/#objective-007",
+      "decision": "unique",
+      "concept_id": "unique.learncpp-reconciliation.chapter-20-summary-and-quiz.007",
+      "label": "20.x — Chapter 20 summary and quiz",
+      "rationale": "This distinct LearnCpp source objective requires the learner to: Implement iterative binary search over a sorted range with a shrinking interval invariant and safe midpoint calculation. The related concept families identify component ideas used by its exercise; none of the cited RIP section objectives has this same specific outcome or combined acceptance criterion. Keep it as a source-local objective so coverage does not collapse a distinct investigation into a broad topic match.",
+      "related_concept_ids": [
+        "shared.function-overload-resolution",
+        "shared.function-parameter-passing",
+        "shared.heap-automatic-storage-and-allocation",
+        "shared.hosted-main-and-program-statements",
+        "shared.integer-remainder-domain",
+        "shared.recursion-and-progress-measure",
+        "shared.reference-binding-lifetime",
+        "shared.standard-algorithms"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/chapter-20-summary-and-quiz/#objective-008",
+      "decision": "unique",
+      "concept_id": "unique.learncpp-reconciliation.chapter-20-summary-and-quiz.008",
+      "label": "20.x — Chapter 20 summary and quiz",
+      "rationale": "This distinct LearnCpp source objective requires the learner to: Implement recursive binary search with the same sorted-input precondition and explicit not-found base case; compare stack use with the iterative form. The related concept families identify component ideas used by its exercise; none of the cited RIP section objectives has this same specific outcome or combined acceptance criterion. Keep it as a source-local objective so coverage does not collapse a distinct investigation into a broad topic match.",
+      "related_concept_ids": [
+        "shared.function-overload-resolution",
+        "shared.function-parameter-passing",
+        "shared.heap-automatic-storage-and-allocation",
+        "shared.hosted-main-and-program-statements",
+        "shared.integer-remainder-domain",
+        "shared.recursion-and-progress-measure",
+        "shared.reference-binding-lifetime",
+        "shared.standard-algorithms"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/chapter-21-summary-and-quiz/#objective-001",
+      "decision": "unique",
+      "concept_id": "unique.learncpp-reconciliation.chapter-21-summary-and-quiz.001",
+      "label": "21.x — Chapter 21 summary and quiz",
+      "rationale": "This distinct LearnCpp source objective requires the learner to: For a coordinate value, select member versus nonmember placement for symmetric binary arithmetic and explain conversions on the left operand. The related concept families identify component ideas used by its exercise; none of the cited RIP section objectives has this same specific outcome or combined acceptance criterion. Keep it as a source-local objective so coverage does not collapse a distinct investigation into a broad topic match.",
+      "related_concept_ids": [
+        "shared.container-generic-invariants",
+        "shared.copy-move-special-members",
+        "shared.floating-representation-precision",
+        "shared.function-overload-resolution",
+        "shared.operator-overloading",
+        "shared.streams-formatting-validation"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/chapter-21-summary-and-quiz/#objective-002",
+      "decision": "unique",
+      "concept_id": "unique.learncpp-reconciliation.chapter-21-summary-and-quiz.002",
+      "label": "21.x — Chapter 21 summary and quiz",
+      "rationale": "This distinct LearnCpp source objective requires the learner to: Select and implement unary operator placement for a program-defined coordinate type. The related concept families identify component ideas used by its exercise; none of the cited RIP section objectives has this same specific outcome or combined acceptance criterion. Keep it as a source-local objective so coverage does not collapse a distinct investigation into a broad topic match.",
+      "related_concept_ids": [
+        "shared.container-generic-invariants",
+        "shared.copy-move-special-members",
+        "shared.floating-representation-precision",
+        "shared.function-overload-resolution",
+        "shared.operator-overloading",
+        "shared.streams-formatting-validation"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/chapter-21-summary-and-quiz/#objective-003",
+      "decision": "unique",
+      "concept_id": "unique.learncpp-reconciliation.chapter-21-summary-and-quiz.003",
+      "label": "21.x — Chapter 21 summary and quiz",
+      "rationale": "This distinct LearnCpp source objective requires the learner to: Implement chained output of a coordinate while preserving the stream reference and format contract. The related concept families identify component ideas used by its exercise; none of the cited RIP section objectives has this same specific outcome or combined acceptance criterion. Keep it as a source-local objective so coverage does not collapse a distinct investigation into a broad topic match.",
+      "related_concept_ids": [
+        "shared.container-generic-invariants",
+        "shared.copy-move-special-members",
+        "shared.floating-representation-precision",
+        "shared.function-overload-resolution",
+        "shared.operator-overloading",
+        "shared.streams-formatting-validation"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/chapter-21-summary-and-quiz/#objective-004",
+      "decision": "unique",
+      "concept_id": "unique.learncpp-reconciliation.chapter-21-summary-and-quiz.004",
+      "label": "21.x — Chapter 21 summary and quiz",
+      "rationale": "This distinct LearnCpp source objective requires the learner to: Compare prefix and postfix return values and verify update ordering. The related concept families identify component ideas used by its exercise; none of the cited RIP section objectives has this same specific outcome or combined acceptance criterion. Keep it as a source-local objective so coverage does not collapse a distinct investigation into a broad topic match.",
+      "related_concept_ids": [
+        "shared.container-generic-invariants",
+        "shared.copy-move-special-members",
+        "shared.floating-representation-precision",
+        "shared.function-overload-resolution",
+        "shared.operator-overloading",
+        "shared.streams-formatting-validation"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/chapter-21-summary-and-quiz/#objective-005",
+      "decision": "unique",
+      "concept_id": "unique.learncpp-reconciliation.chapter-21-summary-and-quiz.005",
+      "label": "21.x — Chapter 21 summary and quiz",
+      "rationale": "This distinct LearnCpp source objective requires the learner to: Implement a value-like average accumulator with += chaining and stream output; handle zero observations and avoid integer division. The related concept families identify component ideas used by its exercise; none of the cited RIP section objectives has this same specific outcome or combined acceptance criterion. Keep it as a source-local objective so coverage does not collapse a distinct investigation into a broad topic match.",
+      "related_concept_ids": [
+        "shared.container-generic-invariants",
+        "shared.copy-move-special-members",
+        "shared.floating-representation-precision",
+        "shared.function-overload-resolution",
+        "shared.operator-overloading",
+        "shared.streams-formatting-validation"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/chapter-21-summary-and-quiz/#objective-006",
+      "decision": "unique",
+      "concept_id": "unique.learncpp-reconciliation.chapter-21-summary-and-quiz.006",
+      "label": "21.x — Chapter 21 summary and quiz",
+      "rationale": "This distinct LearnCpp source objective requires the learner to: Implement a dynamically sized owning array with deep copy construction, copy assignment, self-assignment safety and independent elements; contrast with std::vector and the Rule of Zero. The related concept families identify component ideas used by its exercise; none of the cited RIP section objectives has this same specific outcome or combined acceptance criterion. Keep it as a source-local objective so coverage does not collapse a distinct investigation into a broad topic match.",
+      "related_concept_ids": [
+        "shared.container-generic-invariants",
+        "shared.copy-move-special-members",
+        "shared.floating-representation-precision",
+        "shared.function-overload-resolution",
+        "shared.operator-overloading",
+        "shared.streams-formatting-validation"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/chapter-21-summary-and-quiz/#objective-007",
+      "decision": "unique",
+      "concept_id": "unique.learncpp-reconciliation.chapter-21-summary-and-quiz.007",
+      "label": "21.x — Chapter 21 summary and quiz",
+      "rationale": "This distinct LearnCpp source objective requires the learner to: Implement checked mutable and const subscript access for an owning or non-owning array view. The related concept families identify component ideas used by its exercise; none of the cited RIP section objectives has this same specific outcome or combined acceptance criterion. Keep it as a source-local objective so coverage does not collapse a distinct investigation into a broad topic match.",
+      "related_concept_ids": [
+        "shared.container-generic-invariants",
+        "shared.copy-move-special-members",
+        "shared.floating-representation-precision",
+        "shared.function-overload-resolution",
+        "shared.operator-overloading",
+        "shared.streams-formatting-validation"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/chapter-21-summary-and-quiz/#objective-008",
+      "decision": "unique",
+      "concept_id": "unique.learncpp-reconciliation.chapter-21-summary-and-quiz.008",
+      "label": "21.x — Chapter 21 summary and quiz",
+      "rationale": "This distinct LearnCpp source objective requires the learner to: Represent fixed two-decimal values without binary floating storage; test sign normalization, exact conversion, range and invalid fractional values. The related concept families identify component ideas used by its exercise; none of the cited RIP section objectives has this same specific outcome or combined acceptance criterion. Keep it as a source-local objective so coverage does not collapse a distinct investigation into a broad topic match.",
+      "related_concept_ids": [
+        "shared.container-generic-invariants",
+        "shared.copy-move-special-members",
+        "shared.floating-representation-precision",
+        "shared.function-overload-resolution",
+        "shared.operator-overloading",
+        "shared.streams-formatting-validation"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/chapter-21-project/#objective-001",
+      "decision": "unique",
+      "concept_id": "unique.learncpp-reconciliation.chapter-21-project.001",
+      "label": "21.y — Chapter 21 project",
+      "rationale": "This distinct LearnCpp source objective requires the learner to: Apply a staged decomposition to an authoritative block-edit command: parse input, validate it, update state once, and produce deterministic output. The related concept families identify component ideas used by its exercise; none of the cited RIP section objectives has this same specific outcome or combined acceptance criterion. Keep it as a source-local objective so coverage does not collapse a distinct investigation into a broad topic match.",
+      "related_concept_ids": [
+        "shared.class-types-invariants-access",
+        "shared.container-c-array",
+        "shared.function-declaration-call-and-return",
+        "shared.operator-overloading"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/chapter-21-project/#objective-002",
+      "decision": "unique",
+      "concept_id": "unique.learncpp-reconciliation.chapter-21-project.002",
+      "label": "21.y — Chapter 21 project",
+      "rationale": "This distinct LearnCpp source objective requires the learner to: Separate session, command, coordinate and grid roles using explicit composition, association and dependency relationships. The related concept families identify component ideas used by its exercise; none of the cited RIP section objectives has this same specific outcome or combined acceptance criterion. Keep it as a source-local objective so coverage does not collapse a distinct investigation into a broad topic match.",
+      "related_concept_ids": [
+        "shared.class-types-invariants-access",
+        "shared.container-c-array",
+        "shared.function-declaration-call-and-return",
+        "shared.operator-overloading"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/chapter-21-project/#objective-003",
+      "decision": "unique",
+      "concept_id": "unique.learncpp-reconciliation.chapter-21-project.003",
+      "label": "21.y — Chapter 21 project",
+      "rationale": "This distinct LearnCpp source objective requires the learner to: Model typed grid positions, direction changes, checked indexing and equality while preserving grid ownership and coordinate value semantics. The related concept families identify component ideas used by its exercise; none of the cited RIP section objectives has this same specific outcome or combined acceptance criterion. Keep it as a source-local objective so coverage does not collapse a distinct investigation into a broad topic match.",
+      "related_concept_ids": [
+        "shared.class-types-invariants-access",
+        "shared.container-c-array",
+        "shared.function-declaration-call-and-return",
+        "shared.operator-overloading"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/chapter-22-summary-and-quiz/#objective-001",
+      "decision": "unique",
+      "concept_id": "unique.learncpp-reconciliation.chapter-22-summary-and-quiz.001",
+      "label": "22.x — Chapter 22 summary and quiz",
+      "rationale": "This distinct LearnCpp source objective requires the learner to: Choose unique_ptr for exclusive ownership, shared_ptr for shared ownership, and weak_ptr for observation without extending lifetime; reject removed auto_ptr in modern code. The related concept families identify component ideas used by its exercise; none of the cited RIP section objectives has this same specific outcome or combined acceptance criterion. Keep it as a source-local objective so coverage does not collapse a distinct investigation into a broad topic match.",
+      "related_concept_ids": [
+        "shared.copy-move-special-members",
+        "shared.raii-resource-ownership",
+        "shared.value-categories"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/chapter-22-summary-and-quiz/#objective-002",
+      "decision": "unique",
+      "concept_id": "unique.learncpp-reconciliation.chapter-22-summary-and-quiz.002",
+      "label": "22.x — Chapter 22 summary and quiz",
+      "rationale": "This distinct LearnCpp source objective requires the learner to: Explain the temporary-value rationale for moves and state why an rvalue reference should rarely be returned. The related concept families identify component ideas used by its exercise; none of the cited RIP section objectives has this same specific outcome or combined acceptance criterion. Keep it as a source-local objective so coverage does not collapse a distinct investigation into a broad topic match.",
+      "related_concept_ids": [
+        "shared.copy-move-special-members",
+        "shared.raii-resource-ownership",
+        "shared.value-categories"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/chapter-22-summary-and-quiz/#objective-003",
+      "decision": "unique",
+      "concept_id": "unique.learncpp-reconciliation.chapter-22-summary-and-quiz.003",
+      "label": "22.x — Chapter 22 summary and quiz",
+      "rationale": "This distinct LearnCpp source objective requires the learner to: Diagnose duplicated ownership in copy-like code and repair it using the intended owner type rather than assuming std::move is always valid. The related concept families identify component ideas used by its exercise; none of the cited RIP section objectives has this same specific outcome or combined acceptance criterion. Keep it as a source-local objective so coverage does not collapse a distinct investigation into a broad topic match.",
+      "related_concept_ids": [
+        "shared.copy-move-special-members",
+        "shared.raii-resource-ownership",
+        "shared.value-categories"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/object-relationships/#objective-001",
+      "decision": "unique",
+      "concept_id": "unique.learncpp-reconciliation.object-relationships.001",
+      "label": "23.1 — Object relationships",
+      "rationale": "This distinct LearnCpp source objective requires the learner to: Classify the player/session/world relationships by tracing construction and destruction, stored references, and temporary calls; distinguish composition, aggregation, association, and dependency using concrete ownership evidence. The related concept families identify component ideas used by its exercise; none of the cited RIP section objectives has this same specific outcome or combined acceptance criterion. Keep it as a source-local objective so coverage does not collapse a distinct investigation into a broad topic match.",
+      "related_concept_ids": [
+        "shared.class-types-invariants-access",
+        "shared.inheritance-substitutability-access",
+        "shared.raii-resource-ownership"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/composition/#objective-001",
+      "decision": "unique",
+      "concept_id": "unique.learncpp-reconciliation.composition.001",
+      "label": "23.2 — Composition",
+      "rationale": "This distinct LearnCpp source objective requires the learner to: Model session-owned command state as a member and demonstrate its construction/destruction nested within the session lifetime. The related concept families identify component ideas used by its exercise; none of the cited RIP section objectives has this same specific outcome or combined acceptance criterion. Keep it as a source-local objective so coverage does not collapse a distinct investigation into a broad topic match.",
+      "related_concept_ids": [
+        "shared.member-base-initialization-order",
+        "shared.raii-resource-ownership"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/aggregation/#objective-001",
+      "decision": "unique",
+      "concept_id": "unique.learncpp-reconciliation.aggregation.001",
+      "label": "23.3 — Aggregation",
+      "rationale": "This distinct LearnCpp source objective requires the learner to: Model a player that refers to the server-owned world; demonstrate the player can disappear without destroying the world and document the lifetime guarantee. The related concept families identify component ideas used by its exercise; none of the cited RIP section objectives has this same specific outcome or combined acceptance criterion. Keep it as a source-local objective so coverage does not collapse a distinct investigation into a broad topic match.",
+      "related_concept_ids": [
+        "shared.class-types-invariants-access",
+        "shared.pointer-borrowing-validity",
+        "shared.raii-resource-ownership"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/association/#objective-001",
+      "decision": "unique",
+      "concept_id": "unique.learncpp-reconciliation.association.001",
+      "label": "23.4 — Association",
+      "rationale": "This distinct LearnCpp source objective requires the learner to: Map both directions of the player/session association, identify lifetime control, and remove the links safely on disconnect. The related concept families identify component ideas used by its exercise; none of the cited RIP section objectives has this same specific outcome or combined acceptance criterion. Keep it as a source-local objective so coverage does not collapse a distinct investigation into a broad topic match.",
+      "related_concept_ids": [
+        "shared.pointer-borrowing-validity",
+        "shared.raii-resource-ownership"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/dependencies/#objective-001",
+      "decision": "unique",
+      "concept_id": "unique.learncpp-reconciliation.dependencies.001",
+      "label": "23.5 — Dependencies",
+      "rationale": "This distinct LearnCpp source objective requires the learner to: Pass a codec or world query into a handler for a single call; show the handler does not store the dependency or extend its lifetime. The related concept families identify component ideas used by its exercise; none of the cited RIP section objectives has this same specific outcome or combined acceptance criterion. Keep it as a source-local objective so coverage does not collapse a distinct investigation into a broad topic match.",
+      "related_concept_ids": [
+        "shared.function-parameter-passing",
+        "shared.pointer-borrowing-validity"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/chapter-23-summary-and-quiz/#objective-001",
+      "decision": "unique",
+      "concept_id": "unique.learncpp-reconciliation.chapter-23-summary-and-quiz.001",
+      "label": "23.x — Chapter 23 summary and quiz",
+      "rationale": "This distinct LearnCpp source objective requires the learner to: Classify server-specific relationships by tracing who creates/destroys each object and which references are stored: complete the separate composition, aggregation, association, and dependency graphs. The related concept families identify component ideas used by its exercise; none of the cited RIP section objectives has this same specific outcome or combined acceptance criterion. Keep it as a source-local objective so coverage does not collapse a distinct investigation into a broad topic match.",
+      "related_concept_ids": [
+        "shared.container-generic-invariants",
+        "shared.member-base-initialization-order",
+        "shared.raii-resource-ownership"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/chapter-23-summary-and-quiz/#objective-002",
+      "decision": "unique",
+      "concept_id": "unique.learncpp-reconciliation.chapter-23-summary-and-quiz.002",
+      "label": "23.x — Chapter 23 summary and quiz",
+      "rationale": "This distinct LearnCpp source objective requires the learner to: Diagnose braces selecting an initializer_list overload and distinguish its const temporary elements from the container’s owned storage. The related concept families identify component ideas used by its exercise; none of the cited RIP section objectives has this same specific outcome or combined acceptance criterion. Keep it as a source-local objective so coverage does not collapse a distinct investigation into a broad topic match.",
+      "related_concept_ids": [
+        "shared.container-generic-invariants",
+        "shared.member-base-initialization-order",
+        "shared.raii-resource-ownership"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/chapter-23-summary-and-quiz/#objective-003",
+      "decision": "unique",
+      "concept_id": "unique.learncpp-reconciliation.chapter-23-summary-and-quiz.003",
+      "label": "23.x — Chapter 23 summary and quiz",
+      "rationale": "This distinct LearnCpp source objective requires the learner to: For a transient command handler dependency and a session-owned component, explain why a call-only use should remain a dependency while a part with nested lifetime is composition; do not store a collaborator merely because it is available. The related concept families identify component ideas used by its exercise; none of the cited RIP section objectives has this same specific outcome or combined acceptance criterion. Keep it as a source-local objective so coverage does not collapse a distinct investigation into a broad topic match.",
+      "related_concept_ids": [
+        "shared.container-generic-invariants",
+        "shared.member-base-initialization-order",
+        "shared.raii-resource-ownership"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/chapter-24-summary-and-quiz/#objective-001",
+      "decision": "unique",
+      "concept_id": "unique.learncpp-reconciliation.chapter-24-summary-and-quiz.001",
+      "label": "24.x — Chapter 24 summary and quiz",
+      "rationale": "This distinct LearnCpp source objective requires the learner to: Inspect a nested server behavior class hierarchy and predict base/member/derived construction and reverse destruction before checking the trace. The related concept families identify component ideas used by its exercise; none of the cited RIP section objectives has this same specific outcome or combined acceptance criterion. Keep it as a source-local objective so coverage does not collapse a distinct investigation into a broad topic match.",
+      "related_concept_ids": [
+        "shared.inheritance-substitutability-access",
+        "shared.member-base-initialization-order",
+        "shared.virtual-dispatch-override"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/chapter-24-summary-and-quiz/#objective-002",
+      "decision": "unique",
+      "concept_id": "unique.learncpp-reconciliation.chapter-24-summary-and-quiz.002",
+      "label": "24.x — Chapter 24 summary and quiz",
+      "rationale": "This distinct LearnCpp source objective requires the learner to: Diagnose compile-time access outcomes for private and protected base members, then fill the public/private/protected inheritance access matrix from the language rules. The related concept families identify component ideas used by its exercise; none of the cited RIP section objectives has this same specific outcome or combined acceptance criterion. Keep it as a source-local objective so coverage does not collapse a distinct investigation into a broad topic match.",
+      "related_concept_ids": [
+        "shared.inheritance-substitutability-access",
+        "shared.member-base-initialization-order",
+        "shared.virtual-dispatch-override"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/chapter-24-summary-and-quiz/#objective-003",
+      "decision": "unique",
+      "concept_id": "unique.learncpp-reconciliation.chapter-24-summary-and-quiz.003",
+      "label": "24.x — Chapter 24 summary and quiz",
+      "rationale": "This distinct LearnCpp source objective requires the learner to: Build an original server Entity interface with player and block-marker behavior types; initialize base state explicitly, dispatch through the interface, and destroy objects through registry-owned base handles. The related concept families identify component ideas used by its exercise; none of the cited RIP section objectives has this same specific outcome or combined acceptance criterion. Keep it as a source-local objective so coverage does not collapse a distinct investigation into a broad topic match.",
+      "related_concept_ids": [
+        "shared.inheritance-substitutability-access",
+        "shared.member-base-initialization-order",
+        "shared.virtual-dispatch-override"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/chapter-25-summary-and-quiz/#objective-001",
+      "decision": "unique",
+      "concept_id": "unique.learncpp-reconciliation.chapter-25-summary-and-quiz.001",
+      "label": "25.x — Chapter 25 summary and quiz",
+      "rationale": "This distinct LearnCpp source objective requires the learner to: Choose between a base pointer/reference and a value copy by testing whether the task needs dynamic dispatch or value semantics; explain the slicing case. The related concept families identify component ideas used by its exercise; none of the cited RIP section objectives has this same specific outcome or combined acceptance criterion. Keep it as a source-local objective so coverage does not collapse a distinct investigation into a broad topic match.",
+      "related_concept_ids": [
+        "shared.inheritance-substitutability-access",
+        "shared.raii-resource-ownership",
+        "shared.rtti-dynamic-cast",
+        "shared.virtual-dispatch-override"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/chapter-25-summary-and-quiz/#objective-002",
+      "decision": "unique",
+      "concept_id": "unique.learncpp-reconciliation.chapter-25-summary-and-quiz.002",
+      "label": "25.x — Chapter 25 summary and quiz",
+      "rationale": "This distinct LearnCpp source objective requires the learner to: Trace virtual override selection, virtual destructor cleanup, and a failed checked downcast through an abstract server interface. The related concept families identify component ideas used by its exercise; none of the cited RIP section objectives has this same specific outcome or combined acceptance criterion. Keep it as a source-local objective so coverage does not collapse a distinct investigation into a broad topic match.",
+      "related_concept_ids": [
+        "shared.inheritance-substitutability-access",
+        "shared.raii-resource-ownership",
+        "shared.rtti-dynamic-cast",
+        "shared.virtual-dispatch-override"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/chapter-25-summary-and-quiz/#objective-003",
+      "decision": "unique",
+      "concept_id": "unique.learncpp-reconciliation.chapter-25-summary-and-quiz.003",
+      "label": "25.x — Chapter 25 summary and quiz",
+      "rationale": "This distinct LearnCpp source objective requires the learner to: Build an abstract server behavior interface with virtual stream output and a virtual destructor, then implement two derived data types and verify output through a base reference. The related concept families identify component ideas used by its exercise; none of the cited RIP section objectives has this same specific outcome or combined acceptance criterion. Keep it as a source-local objective so coverage does not collapse a distinct investigation into a broad topic match.",
+      "related_concept_ids": [
+        "shared.inheritance-substitutability-access",
+        "shared.raii-resource-ownership",
+        "shared.rtti-dynamic-cast",
+        "shared.virtual-dispatch-override"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/chapter-25-summary-and-quiz/#objective-004",
+      "decision": "unique",
+      "concept_id": "unique.learncpp-reconciliation.chapter-25-summary-and-quiz.004",
+      "label": "25.x — Chapter 25 summary and quiz",
+      "rationale": "This distinct LearnCpp source objective requires the learner to: Store several heterogeneous behavior objects in an owning collection of unique_ptr, dispatch through the abstract base, and prove the type is noncopyable while destruction remains correct. The related concept families identify component ideas used by its exercise; none of the cited RIP section objectives has this same specific outcome or combined acceptance criterion. Keep it as a source-local objective so coverage does not collapse a distinct investigation into a broad topic match.",
+      "related_concept_ids": [
+        "shared.inheritance-substitutability-access",
+        "shared.raii-resource-ownership",
+        "shared.rtti-dynamic-cast",
+        "shared.virtual-dispatch-override"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/chapter-25-summary-and-quiz/#objective-005",
+      "decision": "unique",
+      "concept_id": "unique.learncpp-reconciliation.chapter-25-summary-and-quiz.005",
+      "label": "25.x — Chapter 25 summary and quiz",
+      "rationale": "This distinct LearnCpp source objective requires the learner to: Inspect defective inherited-class call sites before compiling, then diagnose missing virtual/override declarations, static dispatch, or value slicing and verify the repair. The related concept families identify component ideas used by its exercise; none of the cited RIP section objectives has this same specific outcome or combined acceptance criterion. Keep it as a source-local objective so coverage does not collapse a distinct investigation into a broad topic match.",
+      "related_concept_ids": [
+        "shared.inheritance-substitutability-access",
+        "shared.raii-resource-ownership",
+        "shared.rtti-dynamic-cast",
+        "shared.virtual-dispatch-override"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/chapter-26-summary-and-quiz/#objective-003",
+      "decision": "unique",
+      "concept_id": "unique.learncpp-reconciliation.chapter-26-summary-and-quiz.003",
+      "label": "26.x — Chapter 26 summary and quiz",
+      "rationale": "This distinct LearnCpp source objective requires the learner to: Compile a template declaration from two translation units and diagnose why a template member definition hidden only in a .cpp file cannot be implicitly instantiated by a caller. The related concept families identify component ideas used by its exercise; none of the cited RIP section objectives has this same specific outcome or combined acceptance criterion. Keep it as a source-local objective so coverage does not collapse a distinct investigation into a broad topic match.",
+      "related_concept_ids": [
+        "shared.templates-parameterization",
+        "shared.templates-specialization",
+        "shared.translation-unit-headers-and-odr"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/chapter-26-summary-and-quiz/#objective-004",
+      "decision": "unique",
+      "concept_id": "unique.learncpp-reconciliation.chapter-26-summary-and-quiz.004",
+      "label": "26.x — Chapter 26 summary and quiz",
+      "rationale": "This distinct LearnCpp source objective requires the learner to: Compare the primary class template and type-specific specializations for two data types; record which implementation is selected and verify that the behavior difference is justified by an invariant. The related concept families identify component ideas used by its exercise; none of the cited RIP section objectives has this same specific outcome or combined acceptance criterion. Keep it as a source-local objective so coverage does not collapse a distinct investigation into a broad topic match.",
+      "related_concept_ids": [
+        "shared.templates-parameterization",
+        "shared.templates-specialization",
+        "shared.translation-unit-headers-and-odr"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/chapter-27-summary-and-quiz/#objective-001",
+      "decision": "unique",
+      "concept_id": "unique.learncpp-reconciliation.chapter-27-summary-and-quiz.001",
+      "label": "27.x — Chapter 27 summary and quiz",
+      "rationale": "This distinct LearnCpp source objective requires the learner to: Submit a malformed-frame failure path that unwinds scoped resources, preserves exception context, and maps only the intended error category to a client disconnect. The related concept families identify component ideas used by its exercise; none of the cited RIP section objectives has this same specific outcome or combined acceptance criterion. Keep it as a source-local objective so coverage does not collapse a distinct investigation into a broad topic match.",
+      "related_concept_ids": [
+        "shared.exception-propagation",
+        "shared.raii-resource-ownership"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/cpp-faq/#objective-013",
+      "decision": "unique",
+      "concept_id": "unique.learncpp-reconciliation.cpp-faq.013",
+      "label": "A.4 — C++ FAQ",
+      "rationale": "This distinct LearnCpp source objective requires the learner to: Sequence state-changing reads as separate statements instead of relying on argument evaluation order; name the C++ version when describing the sequencing guarantee. The related concept families identify component ideas used by its exercise; none of the cited RIP section objectives has this same specific outcome or combined acceptance criterion. Keep it as a source-local objective so coverage does not collapse a distinct investigation into a broad topic match.",
+      "related_concept_ids": [
+        "shared.compile-time-constant-evaluation",
+        "shared.const-correctness-interfaces",
+        "shared.debugging-workflow",
+        "shared.hosted-main-and-program-statements",
+        "shared.namespace-organization-and-qualification",
+        "shared.operator-precedence-and-associativity",
+        "shared.templates-deduction",
+        "shared.translation-unit-headers-and-odr",
+        "shared.undefined-behavior-and-valid-execution"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/cpp-faq/#objective-014",
+      "decision": "unique",
+      "concept_id": "unique.learncpp-reconciliation.cpp-faq.014",
+      "label": "A.4 — C++ FAQ",
+      "rationale": "This distinct LearnCpp source objective requires the learner to: Turn an unanswered language question into a minimal probe plus a standards/reference lookup, then select additional practice from an unresolved source objective. The related concept families identify component ideas used by its exercise; none of the cited RIP section objectives has this same specific outcome or combined acceptance criterion. Keep it as a source-local objective so coverage does not collapse a distinct investigation into a broad topic match.",
+      "related_concept_ids": [
+        "shared.compile-time-constant-evaluation",
+        "shared.const-correctness-interfaces",
+        "shared.debugging-workflow",
+        "shared.hosted-main-and-program-statements",
+        "shared.namespace-organization-and-qualification",
+        "shared.operator-precedence-and-associativity",
+        "shared.templates-deduction",
+        "shared.translation-unit-headers-and-odr",
+        "shared.undefined-behavior-and-valid-execution"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c17/#objective-010",
+      "decision": "unique",
+      "concept_id": "unique.learncpp-reconciliation.introduction-to-c17.010",
+      "label": "B.3 — Introduction to C++17",
+      "rationale": "This distinct LearnCpp source objective requires the learner to: Describe std::any as type-erased value storage and state the cost and failure boundary of a wrong-type access. The related concept families identify component ideas used by its exercise; none of the cited RIP section objectives has this same specific outcome or combined acceptance criterion. Keep it as a source-local objective so coverage does not collapse a distinct investigation into a broad topic match.",
+      "related_concept_ids": [
+        "shared.compile-time-constant-evaluation",
+        "shared.container-c-array",
+        "shared.copy-move-special-members",
+        "shared.file-streams",
+        "shared.fundamental-type-domains",
+        "shared.inline-definition-odr",
+        "shared.namespace-organization-and-qualification",
+        "shared.optional-value-state",
+        "shared.raii-resource-ownership",
+        "shared.standard-version-and-support-evidence",
+        "shared.string-view-borrow",
+        "shared.templates-deduction",
+        "shared.templates-packs-metaprogramming",
+        "shared.templates-parameterization"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c17/#objective-014",
+      "decision": "unique",
+      "concept_id": "unique.learncpp-reconciliation.introduction-to-c17.014",
+      "label": "B.3 — Introduction to C++17",
+      "rationale": "This distinct LearnCpp source objective requires the learner to: Use std::shared_ptr array specializations only when shared ownership is required and preserve array deletion semantics. The related concept families identify component ideas used by its exercise; none of the cited RIP section objectives has this same specific outcome or combined acceptance criterion. Keep it as a source-local objective so coverage does not collapse a distinct investigation into a broad topic match.",
+      "related_concept_ids": [
+        "shared.compile-time-constant-evaluation",
+        "shared.container-c-array",
+        "shared.copy-move-special-members",
+        "shared.file-streams",
+        "shared.fundamental-type-domains",
+        "shared.inline-definition-odr",
+        "shared.namespace-organization-and-qualification",
+        "shared.optional-value-state",
+        "shared.raii-resource-ownership",
+        "shared.standard-version-and-support-evidence",
+        "shared.string-view-borrow",
+        "shared.templates-deduction",
+        "shared.templates-packs-metaprogramming",
+        "shared.templates-parameterization"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c17/#objective-018",
+      "decision": "unique",
+      "concept_id": "unique.learncpp-reconciliation.introduction-to-c17.018",
+      "label": "B.3 — Introduction to C++17",
+      "rationale": "This distinct LearnCpp source objective requires the learner to: Recognize removal of trigraph preprocessing and classify old source that depended on those sequences. The related concept families identify component ideas used by its exercise; none of the cited RIP section objectives has this same specific outcome or combined acceptance criterion. Keep it as a source-local objective so coverage does not collapse a distinct investigation into a broad topic match.",
+      "related_concept_ids": [
+        "shared.compile-time-constant-evaluation",
+        "shared.container-c-array",
+        "shared.copy-move-special-members",
+        "shared.file-streams",
+        "shared.fundamental-type-domains",
+        "shared.inline-definition-odr",
+        "shared.namespace-organization-and-qualification",
+        "shared.optional-value-state",
+        "shared.raii-resource-ownership",
+        "shared.standard-version-and-support-evidence",
+        "shared.string-view-borrow",
+        "shared.templates-deduction",
+        "shared.templates-packs-metaprogramming",
+        "shared.templates-parameterization"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c17/#objective-020",
+      "decision": "unique",
+      "concept_id": "unique.learncpp-reconciliation.introduction-to-c17.020",
+      "label": "B.3 — Introduction to C++17",
+      "rationale": "This distinct LearnCpp source objective requires the learner to: Explain the C++17 u8 character-literal form and qualify its character type across later standards. The related concept families identify component ideas used by its exercise; none of the cited RIP section objectives has this same specific outcome or combined acceptance criterion. Keep it as a source-local objective so coverage does not collapse a distinct investigation into a broad topic match.",
+      "related_concept_ids": [
+        "shared.compile-time-constant-evaluation",
+        "shared.container-c-array",
+        "shared.copy-move-special-members",
+        "shared.file-streams",
+        "shared.fundamental-type-domains",
+        "shared.inline-definition-odr",
+        "shared.namespace-organization-and-qualification",
+        "shared.optional-value-state",
+        "shared.raii-resource-ownership",
+        "shared.standard-version-and-support-evidence",
+        "shared.string-view-borrow",
+        "shared.templates-deduction",
+        "shared.templates-packs-metaprogramming",
+        "shared.templates-parameterization"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c20/#objective-002",
+      "decision": "unique",
+      "concept_id": "unique.learncpp-reconciliation.introduction-to-c20.002",
+      "label": "B.4 — Introduction to C++20",
+      "rationale": "This distinct LearnCpp source objective requires the learner to: Probe chrono calendar/time-zone support independently from core language mode and record library/compiler capability. The related concept families identify component ideas used by its exercise; none of the cited RIP section objectives has this same specific outcome or combined acceptance criterion. Keep it as a source-local objective so coverage does not collapse a distinct investigation into a broad topic match.",
+      "related_concept_ids": [
+        "shared.compile-time-constant-evaluation",
+        "shared.container-vector",
+        "shared.enumeration-types-and-conversions",
+        "shared.operator-overloading",
+        "shared.optional-value-state",
+        "shared.pointer-borrowing-validity",
+        "shared.standard-algorithms",
+        "shared.standard-version-and-support-evidence",
+        "shared.streams-formatting-validation",
+        "shared.translation-unit-headers-and-odr"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c20/#objective-004",
+      "decision": "unique",
+      "concept_id": "unique.learncpp-reconciliation.introduction-to-c20.004",
+      "label": "B.4 — Introduction to C++20",
+      "rationale": "This distinct LearnCpp source objective requires the learner to: Test constexpr dynamic_cast/typeid support in the selected C++20 implementation and distinguish specification from toolchain status. The related concept families identify component ideas used by its exercise; none of the cited RIP section objectives has this same specific outcome or combined acceptance criterion. Keep it as a source-local objective so coverage does not collapse a distinct investigation into a broad topic match.",
+      "related_concept_ids": [
+        "shared.compile-time-constant-evaluation",
+        "shared.container-vector",
+        "shared.enumeration-types-and-conversions",
+        "shared.operator-overloading",
+        "shared.optional-value-state",
+        "shared.pointer-borrowing-validity",
+        "shared.standard-algorithms",
+        "shared.standard-version-and-support-evidence",
+        "shared.streams-formatting-validation",
+        "shared.translation-unit-headers-and-odr"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c20/#objective-005",
+      "decision": "unique",
+      "concept_id": "unique.learncpp-reconciliation.introduction-to-c20.005",
+      "label": "B.4 — Introduction to C++20",
+      "rationale": "This distinct LearnCpp source objective requires the learner to: Probe constexpr virtual calls only in a valid constant-evaluation context and report implementation constraints separately. The related concept families identify component ideas used by its exercise; none of the cited RIP section objectives has this same specific outcome or combined acceptance criterion. Keep it as a source-local objective so coverage does not collapse a distinct investigation into a broad topic match.",
+      "related_concept_ids": [
+        "shared.compile-time-constant-evaluation",
+        "shared.container-vector",
+        "shared.enumeration-types-and-conversions",
+        "shared.operator-overloading",
+        "shared.optional-value-state",
+        "shared.pointer-borrowing-validity",
+        "shared.standard-algorithms",
+        "shared.standard-version-and-support-evidence",
+        "shared.streams-formatting-validation",
+        "shared.translation-unit-headers-and-odr"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c20/#objective-006",
+      "decision": "unique",
+      "concept_id": "unique.learncpp-reconciliation.introduction-to-c20.006",
+      "label": "B.4 — Introduction to C++20",
+      "rationale": "This distinct LearnCpp source objective requires the learner to: Test constexpr try/catch against the applicable published standard and a later mode; do not accept a vendor extension as C++20 behavior. The related concept families identify component ideas used by its exercise; none of the cited RIP section objectives has this same specific outcome or combined acceptance criterion. Keep it as a source-local objective so coverage does not collapse a distinct investigation into a broad topic match.",
+      "related_concept_ids": [
+        "shared.compile-time-constant-evaluation",
+        "shared.container-vector",
+        "shared.enumeration-types-and-conversions",
+        "shared.operator-overloading",
+        "shared.optional-value-state",
+        "shared.pointer-borrowing-validity",
+        "shared.standard-algorithms",
+        "shared.standard-version-and-support-evidence",
+        "shared.streams-formatting-validation",
+        "shared.translation-unit-headers-and-odr"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c20/#objective-008",
+      "decision": "unique",
+      "concept_id": "unique.learncpp-reconciliation.introduction-to-c20.008",
+      "label": "B.4 — Introduction to C++20",
+      "rationale": "This distinct LearnCpp source objective requires the learner to: Treat coroutines as an optional runtime abstraction with compiler, library, and build-system prerequisites; report unsupported capability without marking it passed. The related concept families identify component ideas used by its exercise; none of the cited RIP section objectives has this same specific outcome or combined acceptance criterion. Keep it as a source-local objective so coverage does not collapse a distinct investigation into a broad topic match.",
+      "related_concept_ids": [
+        "shared.compile-time-constant-evaluation",
+        "shared.container-vector",
+        "shared.enumeration-types-and-conversions",
+        "shared.operator-overloading",
+        "shared.optional-value-state",
+        "shared.pointer-borrowing-validity",
+        "shared.standard-algorithms",
+        "shared.standard-version-and-support-evidence",
+        "shared.streams-formatting-validation",
+        "shared.translation-unit-headers-and-odr"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c20/#objective-014",
+      "decision": "unique",
+      "concept_id": "unique.learncpp-reconciliation.introduction-to-c20.014",
+      "label": "B.4 — Introduction to C++20",
+      "rationale": "This distinct LearnCpp source objective requires the learner to: Probe make_shared array ownership and destruction under the selected library; compare with vector where sequence mutation is needed. The related concept families identify component ideas used by its exercise; none of the cited RIP section objectives has this same specific outcome or combined acceptance criterion. Keep it as a source-local objective so coverage does not collapse a distinct investigation into a broad topic match.",
+      "related_concept_ids": [
+        "shared.compile-time-constant-evaluation",
+        "shared.container-vector",
+        "shared.enumeration-types-and-conversions",
+        "shared.operator-overloading",
+        "shared.optional-value-state",
+        "shared.pointer-borrowing-validity",
+        "shared.standard-algorithms",
+        "shared.standard-version-and-support-evidence",
+        "shared.streams-formatting-validation",
+        "shared.translation-unit-headers-and-odr"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/appendix-c-the-end/#objective-001",
+      "decision": "unique",
+      "concept_id": "unique.learncpp-reconciliation.appendix-c-the-end.001",
+      "label": "C.1 — The end?",
+      "rationale": "This distinct LearnCpp source objective requires the learner to: Choose a concrete next study direction from data structures/algorithms, standard-library facilities, concurrency, or platform tooling; cite one reference and specify a small server-related experiment. The related concept families identify component ideas used by its exercise; none of the cited RIP section objectives has this same specific outcome or combined acceptance criterion. Keep it as a source-local objective so coverage does not collapse a distinct investigation into a broad topic match."
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/appendix-c-the-end/#objective-002",
+      "decision": "unique",
+      "concept_id": "unique.learncpp-reconciliation.appendix-c-the-end.002",
+      "label": "C.1 — The end?",
+      "rationale": "This distinct LearnCpp source objective requires the learner to: Use the finished course ledger to identify one mapped and one pending objective, then write a deliberate practice plan that uses an original exercise and a primary reference. The related concept families identify component ideas used by its exercise; none of the cited RIP section objectives has this same specific outcome or combined acceptance criterion. Keep it as a source-local objective so coverage does not collapse a distinct investigation into a broad topic match."
+    }
+  ]
+}

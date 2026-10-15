@@ -1,0 +1,213 @@
+{
+  "source": "riptutorial",
+  "entries": [
+    {
+      "source": "riptutorial",
+      "id": "chapter-085",
+      "title": "Profiling",
+      "chapter": 85,
+      "printed_page": 493,
+      "pdf_page": 536,
+      "objectives": [
+        {
+          "id": "chapter-085/section-001",
+          "description": "Apply the profiling chapter through original reproducible investigations; umbrella heading has no separate technical objective.",
+          "teaching_stage": "55",
+          "application_stages": [
+            "53",
+            "56",
+            "58",
+            "60"
+          ],
+          "prerequisites": [
+            "07",
+            "53"
+          ],
+          "exercises": [
+            "55.gprof",
+            "55.callgraph",
+            "55.sampling",
+            "55.interpret"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "55.gprof",
+            "55.callgraph",
+            "55.sampling",
+            "55.interpret"
+          ],
+          "version": "C++20 workload; profiling tools are platform capabilities, not language guarantees.",
+          "duplicates": [],
+          "correction": "Use g++/C++ driver and -pg at compilation and linking; converter is gprof2dot. Actual profiler library locations and sampling-frequency support are environment-specific. Sampled percentages are not wall-time shares.",
+          "authoring_state": "reviewed",
+          "source_evidence": {
+            "toc_title": "Examples",
+            "toc_depth": 1,
+            "printed_page": 493,
+            "pdf_page": 536,
+            "body_page_sha256": "bb0c8b830047cad82c5305f6cc76c430e888e862ed3741b980848ddc266cd629",
+            "body_page_available": true,
+            "mapping_method": "source-section keyword match"
+          },
+          "teaching_evidence": "docs/PROFILING_LAB.md",
+          "body_review": {
+            "pdf_pages": [
+              536,
+              537,
+              538,
+              539,
+              540
+            ],
+            "reviewed_at": "2026-10-07",
+            "method": "Read complete chapter body and reconcile against GNU gprof/gprof2dot/gperftools primary documentation."
+          }
+        },
+        {
+          "id": "chapter-085/section-002",
+          "description": "Instrument compilation and linking, produce GNU gprof artifacts, and interpret sampled time/call data with measurement limits.",
+          "teaching_stage": "55",
+          "application_stages": [
+            "53",
+            "56",
+            "58",
+            "60"
+          ],
+          "prerequisites": [
+            "07",
+            "53"
+          ],
+          "exercises": [
+            "55.gprof",
+            "55.interpret"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "55.gprof",
+            "55.interpret"
+          ],
+          "version": "C++20 workload; profiling tools are platform capabilities, not language guarantees.",
+          "duplicates": [],
+          "correction": "Use g++/C++ driver and -pg at compilation and linking; converter is gprof2dot. Actual profiler library locations and sampling-frequency support are environment-specific. Sampled percentages are not wall-time shares.",
+          "authoring_state": "reviewed",
+          "source_evidence": {
+            "toc_title": "Profiling with gcc and gprof",
+            "toc_depth": 2,
+            "printed_page": 493,
+            "pdf_page": 536,
+            "body_page_sha256": "bb0c8b830047cad82c5305f6cc76c430e888e862ed3741b980848ddc266cd629",
+            "body_page_available": true,
+            "mapping_method": "source-section keyword match"
+          },
+          "teaching_evidence": "docs/PROFILING_LAB.md",
+          "body_review": {
+            "pdf_pages": [
+              536,
+              537,
+              538,
+              539,
+              540
+            ],
+            "reviewed_at": "2026-10-07",
+            "method": "Read complete chapter body and reconcile against GNU gprof/gprof2dot/gperftools primary documentation."
+          }
+        },
+        {
+          "id": "chapter-085/section-003",
+          "description": "Convert or annotate callgraph relationships and preserve their underlying samples; reconcile the source converter-name typo.",
+          "teaching_stage": "55",
+          "application_stages": [
+            "53",
+            "56",
+            "58",
+            "60"
+          ],
+          "prerequisites": [
+            "07",
+            "53"
+          ],
+          "exercises": [
+            "55.callgraph"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "55.callgraph"
+          ],
+          "version": "C++20 workload; profiling tools are platform capabilities, not language guarantees.",
+          "duplicates": [],
+          "correction": "Use g++/C++ driver and -pg at compilation and linking; converter is gprof2dot. Actual profiler library locations and sampling-frequency support are environment-specific. Sampled percentages are not wall-time shares.",
+          "authoring_state": "reviewed",
+          "source_evidence": {
+            "toc_title": "Generating callgraph diagrams with gperf2dot",
+            "toc_depth": 2,
+            "printed_page": 494,
+            "pdf_page": 537,
+            "body_page_sha256": "d466ae54257653517ede74e17cc6b815afc857bff5603b259a003956236015c5",
+            "body_page_available": true,
+            "mapping_method": "source-section keyword match"
+          },
+          "teaching_evidence": "docs/PROFILING_LAB.md",
+          "body_review": {
+            "pdf_pages": [
+              536,
+              537,
+              538,
+              539,
+              540
+            ],
+            "reviewed_at": "2026-10-07",
+            "method": "Read complete chapter body and reconcile against GNU gprof/gprof2dot/gperftools primary documentation."
+          }
+        },
+        {
+          "id": "chapter-085/section-004",
+          "description": "Investigate Google CPU-profiler sampling setup, environment variables, runtime library location and profile postprocessing with capability evidence.",
+          "teaching_stage": "55",
+          "application_stages": [
+            "53",
+            "56",
+            "58",
+            "60"
+          ],
+          "prerequisites": [
+            "07",
+            "53"
+          ],
+          "exercises": [
+            "55.sampling",
+            "55.interpret"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "55.sampling",
+            "55.interpret"
+          ],
+          "version": "C++20 workload; profiling tools are platform capabilities, not language guarantees.",
+          "duplicates": [],
+          "correction": "Use g++/C++ driver and -pg at compilation and linking; converter is gprof2dot. Actual profiler library locations and sampling-frequency support are environment-specific. Sampled percentages are not wall-time shares.",
+          "authoring_state": "reviewed",
+          "source_evidence": {
+            "toc_title": "Profiling CPU Usage with gcc and Google Perf Tools",
+            "toc_depth": 2,
+            "printed_page": 495,
+            "pdf_page": 538,
+            "body_page_sha256": "7c79266d7f340e4b83058a0b9e78b18efc60e9b202e92d762f1dd5864b39ccf8",
+            "body_page_available": true,
+            "mapping_method": "source-section keyword match"
+          },
+          "teaching_evidence": "docs/PROFILING_LAB.md",
+          "body_review": {
+            "pdf_pages": [
+              536,
+              537,
+              538,
+              539,
+              540
+            ],
+            "reviewed_at": "2026-10-07",
+            "method": "Read complete chapter body and reconcile against GNU gprof/gprof2dot/gperftools primary documentation."
+          }
+        }
+      ]
+    }
+  ]
+}

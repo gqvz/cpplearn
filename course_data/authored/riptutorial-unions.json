@@ -1,0 +1,249 @@
+{
+  "source": "riptutorial",
+  "entry_id": "chapter-137",
+  "objectives": [
+    {
+      "id": "chapter-137/section-001",
+      "description": "Reconcile overlapping union storage, active-member lifetime and std::variant alternatives; correct the PDF alignment remark and qualify inactive reads.",
+      "teaching_stage": "62",
+      "application_stages": [
+        "07",
+        "28",
+        "38"
+      ],
+      "prerequisites": [
+        "13",
+        "15",
+        "17",
+        "61"
+      ],
+      "exercises": [
+        "62.layout",
+        "62.classify",
+        "62.variant"
+      ],
+      "checks": [],
+      "review_evidence": [
+        "62.layout",
+        "62.classify",
+        "62.variant"
+      ],
+      "version": "C++20; std::variant introduced in C++17.",
+      "duplicates": [],
+      "correction": "All non-static union members have the same address in C++20; PDF claim that member addresses may differ is false. Active lifetime, not simply the most recent write, governs validity; common initial sequence has a qualified exception.",
+      "authoring_state": "reviewed",
+      "source_evidence": {
+        "toc_title": "Remarks",
+        "toc_depth": 1,
+        "printed_page": 806,
+        "pdf_page": 849,
+        "body_page_sha256": "40c081bdcda84c43bd9ac9cdc67d0290739d5a58d1cd7cbbbc6bf7a8a1403c59",
+        "body_page_available": true,
+        "mapping_method": "source-section keyword match"
+      },
+      "teaching_evidence": "docs/UNION_LAB.md",
+      "body_review": {
+        "pdf_pages": [
+          849,
+          850
+        ],
+        "reviewed_at": "2026-10-07",
+        "method": "Read both complete extracted body pages; reconciled against N4861 class.union/class.mem/basic.life/bit.cast/variant."
+      }
+    },
+    {
+      "id": "chapter-137/section-002",
+      "description": "Apply the chapter examples through the four original union investigations; this umbrella label introduces no separate technical concept.",
+      "teaching_stage": "62",
+      "application_stages": [
+        "07",
+        "28",
+        "38"
+      ],
+      "prerequisites": [
+        "13",
+        "15",
+        "17",
+        "61"
+      ],
+      "exercises": [
+        "62.layout",
+        "62.switching",
+        "62.classify",
+        "62.variant"
+      ],
+      "checks": [],
+      "review_evidence": [
+        "62.layout",
+        "62.switching",
+        "62.classify",
+        "62.variant"
+      ],
+      "version": "C++20; std::variant introduced in C++17.",
+      "duplicates": [
+        "chapter-137/section-003",
+        "chapter-137/section-004",
+        "chapter-137/section-005"
+      ],
+      "correction": null,
+      "authoring_state": "reviewed",
+      "source_evidence": {
+        "toc_title": "Examples",
+        "toc_depth": 1,
+        "printed_page": 806,
+        "pdf_page": 849,
+        "body_page_sha256": "40c081bdcda84c43bd9ac9cdc67d0290739d5a58d1cd7cbbbc6bf7a8a1403c59",
+        "body_page_available": true,
+        "mapping_method": "source-section keyword match"
+      },
+      "teaching_evidence": "docs/UNION_LAB.md",
+      "body_review": {
+        "pdf_pages": [
+          849,
+          850
+        ],
+        "reviewed_at": "2026-10-07",
+        "method": "Read both complete extracted body pages; reconciled against N4861 class.union/class.mem/basic.life/bit.cast/variant."
+      }
+    },
+    {
+      "id": "chapter-137/section-003",
+      "description": "Demonstrate member address equality and portable size/alignment bounds; distinguish shared storage from valid access to an active object.",
+      "teaching_stage": "62",
+      "application_stages": [
+        "07",
+        "28",
+        "38"
+      ],
+      "prerequisites": [
+        "13",
+        "15",
+        "17",
+        "61"
+      ],
+      "exercises": [
+        "62.layout"
+      ],
+      "checks": [],
+      "review_evidence": [
+        "62.layout"
+      ],
+      "version": "C++20; std::variant introduced in C++17.",
+      "duplicates": [],
+      "correction": "Do not evaluate the PDF example float after assigning its integer alternative. Its output is not portable.",
+      "authoring_state": "reviewed",
+      "source_evidence": {
+        "toc_title": "Basic Union Features",
+        "toc_depth": 2,
+        "printed_page": 806,
+        "pdf_page": 849,
+        "body_page_sha256": "40c081bdcda84c43bd9ac9cdc67d0290739d5a58d1cd7cbbbc6bf7a8a1403c59",
+        "body_page_available": true,
+        "mapping_method": "source-section keyword match"
+      },
+      "teaching_evidence": "docs/UNION_LAB.md",
+      "body_review": {
+        "pdf_pages": [
+          849,
+          850
+        ],
+        "reviewed_at": "2026-10-07",
+        "method": "Read both complete extracted body pages; reconciled against N4861 class.union/class.mem/basic.life/bit.cast/variant."
+      }
+    },
+    {
+      "id": "chapter-137/section-004",
+      "description": "Implement an explicit tagged union, dispatch by its active alternative, and compare conversions with std::variant visitation.",
+      "teaching_stage": "62",
+      "application_stages": [
+        "07",
+        "28",
+        "38"
+      ],
+      "prerequisites": [
+        "13",
+        "15",
+        "17",
+        "61"
+      ],
+      "exercises": [
+        "62.switching",
+        "62.variant"
+      ],
+      "checks": [
+        "62.union_lifetime"
+      ],
+      "review_evidence": [
+        "62.switching",
+        "62.variant"
+      ],
+      "version": "C++20; std::variant introduced in C++17.",
+      "duplicates": [],
+      "correction": null,
+      "authoring_state": "reviewed",
+      "source_evidence": {
+        "toc_title": "Typical Use",
+        "toc_depth": 2,
+        "printed_page": 806,
+        "pdf_page": 849,
+        "body_page_sha256": "40c081bdcda84c43bd9ac9cdc67d0290739d5a58d1cd7cbbbc6bf7a8a1403c59",
+        "body_page_available": true,
+        "mapping_method": "source-section keyword match"
+      },
+      "teaching_evidence": "docs/UNION_LAB.md",
+      "body_review": {
+        "pdf_pages": [
+          849,
+          850
+        ],
+        "reviewed_at": "2026-10-07",
+        "method": "Read both complete extracted body pages; reconciled against N4861 class.union/class.mem/basic.life/bit.cast/variant."
+      }
+    },
+    {
+      "id": "chapter-137/section-005",
+      "description": "Classify inactive-member reads without executing undefined behavior; explain the standard-layout common-initial-sequence exception and portable representation copying.",
+      "teaching_stage": "62",
+      "application_stages": [
+        "07",
+        "28",
+        "38"
+      ],
+      "prerequisites": [
+        "13",
+        "15",
+        "17",
+        "61"
+      ],
+      "exercises": [
+        "62.classify"
+      ],
+      "checks": [],
+      "review_evidence": [
+        "62.classify"
+      ],
+      "version": "C++20; std::variant introduced in C++17.",
+      "duplicates": [],
+      "correction": null,
+      "authoring_state": "reviewed",
+      "source_evidence": {
+        "toc_title": "Undefined Behavior",
+        "toc_depth": 2,
+        "printed_page": 807,
+        "pdf_page": 850,
+        "body_page_sha256": "b544d89bb0806d2f57a7284425fc3d86ab79acb8b6e406362a4c828cd1106fef",
+        "body_page_available": true,
+        "mapping_method": "source-section keyword match"
+      },
+      "teaching_evidence": "docs/UNION_LAB.md",
+      "body_review": {
+        "pdf_pages": [
+          849,
+          850
+        ],
+        "reviewed_at": "2026-10-07",
+        "method": "Read both complete extracted body pages; reconciled against N4861 class.union/class.mem/basic.life/bit.cast/variant."
+      }
+    }
+  ]
+}

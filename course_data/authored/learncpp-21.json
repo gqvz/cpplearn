@@ -1,0 +1,1065 @@
+{
+  "source": "learncpp",
+  "entries": [
+    {
+      "id": "https://www.learncpp.com/cpp-tutorial/the-standard-library/",
+      "objectives": [
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/the-standard-library/#objective-001",
+          "concept_id": "learncpp.the-standard-library.001",
+          "description": "Identify the standard library as the language’s reusable, specification-backed library and distinguish headers, namespaces, types and algorithms from compiler extensions.",
+          "teaching_stage": "32",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "32.library_reference"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "32.library_reference"
+          ],
+          "version": "C++20 project target; source examples are checked against the standard version they require.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_SOURCE_LABS.md",
+          "source_evidence": {
+            "toc_title": "21.1 — The Standard Library",
+            "url": "https://www.learncpp.com/cpp-tutorial/the-standard-library/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "a466f7a65d95703a4fcc0e16861dfa4404b19f43ebbd580075adbaabbe1fff69",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete numbered article extraction, including its examples and quiz/project requirements, and restated the objectives as original server-related tasks."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://www.learncpp.com/cpp-tutorial/stl-containers-overview/",
+      "objectives": [
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/stl-containers-overview/#objective-001",
+          "concept_id": "learncpp.stl-containers-overview.001",
+          "description": "Compare sequence and associative containers by access pattern, ordering, uniqueness, iterator/reference stability and invalidation; choose one that fits a bounded server collection.",
+          "teaching_stage": "21",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "21.container_selection"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "21.container_selection"
+          ],
+          "version": "C++20 project target; source examples are checked against the standard version they require.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_SOURCE_LABS.md",
+          "source_evidence": {
+            "toc_title": "21.2 — STL containers overview",
+            "url": "https://www.learncpp.com/cpp-tutorial/stl-containers-overview/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "0fd8c71c92c6b1919480be547f5d89f76193df2647513f3fbc660f30fbad3807",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete numbered article extraction, including its examples and quiz/project requirements, and restated the objectives as original server-related tasks."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://www.learncpp.com/cpp-tutorial/stl-iterators-overview/",
+      "objectives": [
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/stl-iterators-overview/#objective-001",
+          "concept_id": "learncpp.stl-iterators-overview.001",
+          "description": "Classify iterator categories and relate them to valid algorithms; use half-open ranges and never dereference the end iterator.",
+          "teaching_stage": "32",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "32.algorithm_contracts"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "32.algorithm_contracts"
+          ],
+          "version": "C++20 project target; source examples are checked against the standard version they require.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_SOURCE_LABS.md",
+          "source_evidence": {
+            "toc_title": "21.3 — STL iterators overview",
+            "url": "https://www.learncpp.com/cpp-tutorial/stl-iterators-overview/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "5e9fc093736afe4496f84906d87c8ec31da9695ae7379c409fdef568b6fbec80",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete numbered article extraction, including its examples and quiz/project requirements, and restated the objectives as original server-related tasks."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://www.learncpp.com/cpp-tutorial/stl-algorithms-overview/",
+      "objectives": [
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/stl-algorithms-overview/#objective-001",
+          "concept_id": "learncpp.stl-algorithms-overview.001",
+          "description": "Separate inspection, mutation and transformation algorithms; select them by iterator requirements and preconditions rather than reimplementing a loop reflexively.",
+          "teaching_stage": "32",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "32.algorithm_contracts"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "32.algorithm_contracts"
+          ],
+          "version": "C++20 project target; source examples are checked against the standard version they require.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_SOURCE_LABS.md",
+          "source_evidence": {
+            "toc_title": "21.4 — STL algorithms overview",
+            "url": "https://www.learncpp.com/cpp-tutorial/stl-algorithms-overview/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "cbf43de804fd9494a39d7ccb0e7bd07f5d20f39d6482e507f5012dc7ce1020a8",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete numbered article extraction, including its examples and quiz/project requirements, and restated the objectives as original server-related tasks."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://www.learncpp.com/cpp-tutorial/introduction-to-operator-overloading/",
+      "objectives": [
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/introduction-to-operator-overloading/#objective-001",
+          "concept_id": "learncpp.introduction-to-operator-overloading.001",
+          "description": "Explain the mapping from operator syntax to function calls and the language constraints: at least one program-defined operand, fixed operand count, and unchanged precedence/associativity.",
+          "teaching_stage": "36a",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "36a.operator_contracts"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "36a.operator_contracts"
+          ],
+          "version": "C++20 project target; source examples are checked against the standard version they require.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_SOURCE_LABS.md",
+          "source_evidence": {
+            "toc_title": "21.1 — Introduction to operator overloading",
+            "url": "https://www.learncpp.com/cpp-tutorial/introduction-to-operator-overloading/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "0cb1f4bb926fe620d87fdbc046f3de8e0230f15fab064150129b205d8f293977",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete numbered article extraction, including its examples and quiz/project requirements, and restated the objectives as original server-related tasks."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://www.learncpp.com/cpp-tutorial/overloading-the-arithmetic-operators-using-friend-functions/",
+      "objectives": [
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/overloading-the-arithmetic-operators-using-friend-functions/#objective-001",
+          "concept_id": "learncpp.overloading-the-arithmetic-operators-using-friend-functions.001",
+          "description": "Implement symmetric binary arithmetic for a value type as nonmember/friend overloads when left/right operands should be treated symmetrically.",
+          "teaching_stage": "36a",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "36a.binary_placement"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "36a.binary_placement"
+          ],
+          "version": "C++20 project target; source examples are checked against the standard version they require.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_SOURCE_LABS.md",
+          "source_evidence": {
+            "toc_title": "21.2 — Overloading the arithmetic operators using friend functions",
+            "url": "https://www.learncpp.com/cpp-tutorial/overloading-the-arithmetic-operators-using-friend-functions/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "289650536f6c509f855b417a40708a9959c8b7cafc19d98f9dfe0da4275c13da",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete numbered article extraction, including its examples and quiz/project requirements, and restated the objectives as original server-related tasks."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/overloading-the-arithmetic-operators-using-friend-functions/#objective-002",
+          "concept_id": "learncpp.overloading-the-arithmetic-operators-using-friend-functions.002",
+          "description": "Keep arithmetic operators value-like and const-correct; support mixed operands only where conversions and units remain unambiguous.",
+          "teaching_stage": "36a",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "36a.binary_placement"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "36a.binary_placement"
+          ],
+          "version": "C++20 project target; source examples are checked against the standard version they require.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_SOURCE_LABS.md",
+          "source_evidence": {
+            "toc_title": "21.2 — Overloading the arithmetic operators using friend functions",
+            "url": "https://www.learncpp.com/cpp-tutorial/overloading-the-arithmetic-operators-using-friend-functions/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "289650536f6c509f855b417a40708a9959c8b7cafc19d98f9dfe0da4275c13da",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete numbered article extraction, including its examples and quiz/project requirements, and restated the objectives as original server-related tasks."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://www.learncpp.com/cpp-tutorial/overloading-operators-using-normal-functions/",
+      "objectives": [
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/overloading-operators-using-normal-functions/#objective-001",
+          "concept_id": "learncpp.overloading-operators-using-normal-functions.001",
+          "description": "Prefer public accessors and a nonmember overload when friendship is unnecessary; place it so ordinary lookup and ADL find it.",
+          "teaching_stage": "36a",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "36a.normal_operator_adl"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "36a.normal_operator_adl"
+          ],
+          "version": "C++20 project target; source examples are checked against the standard version they require.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_SOURCE_LABS.md",
+          "source_evidence": {
+            "toc_title": "21.3 — Overloading operators using normal functions",
+            "url": "https://www.learncpp.com/cpp-tutorial/overloading-operators-using-normal-functions/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "c86a6f1c956bd657f255050c317442c598ed708cf87262551cb9a7b175f67d76",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete numbered article extraction, including its examples and quiz/project requirements, and restated the objectives as original server-related tasks."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://www.learncpp.com/cpp-tutorial/overloading-the-io-operators/",
+      "objectives": [
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/overloading-the-io-operators/#objective-001",
+          "concept_id": "learncpp.overloading-the-io-operators.001",
+          "description": "Implement stream insertion/extraction with the stream as the left operand, return the stream for chaining, and preserve failure state on invalid input.",
+          "teaching_stage": "36a",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "36a.stream_operators"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "36a.stream_operators"
+          ],
+          "version": "C++20 project target; source examples are checked against the standard version they require.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_SOURCE_LABS.md",
+          "source_evidence": {
+            "toc_title": "21.4 — Overloading the I/O operators",
+            "url": "https://www.learncpp.com/cpp-tutorial/overloading-the-io-operators/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "7ee1c637e0a28639359b8554f59c7a2f8a09157c469b2b7c585f21717068ebdd",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete numbered article extraction, including its examples and quiz/project requirements, and restated the objectives as original server-related tasks."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://www.learncpp.com/cpp-tutorial/overloading-operators-using-member-functions/",
+      "objectives": [
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/overloading-operators-using-member-functions/#objective-001",
+          "concept_id": "learncpp.overloading-operators-using-member-functions.001",
+          "description": "Use member operators when the left operand is the class object; compare member/nonmember placement for implicit conversions on the left operand.",
+          "teaching_stage": "36a",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "36a.binary_placement"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "36a.binary_placement"
+          ],
+          "version": "C++20 project target; source examples are checked against the standard version they require.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_SOURCE_LABS.md",
+          "source_evidence": {
+            "toc_title": "21.5 — Overloading operators using member functions",
+            "url": "https://www.learncpp.com/cpp-tutorial/overloading-operators-using-member-functions/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "7f5a4516cb8ad08f26416e8bef12eb21b860f62fb11a83b9cc2ba49da4aac223",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete numbered article extraction, including its examples and quiz/project requirements, and restated the objectives as original server-related tasks."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://www.learncpp.com/cpp-tutorial/overloading-unary-operators/",
+      "objectives": [
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/overloading-unary-operators/#objective-001",
+          "concept_id": "learncpp.overloading-unary-operators.001",
+          "description": "Overload unary plus, minus and logical-not with intuitive, const-correct semantics; do not mutate an operand for a value-producing operator.",
+          "teaching_stage": "36a",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "36a.unary_operators"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "36a.unary_operators"
+          ],
+          "version": "C++20 project target; source examples are checked against the standard version they require.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_SOURCE_LABS.md",
+          "source_evidence": {
+            "toc_title": "21.6 — Overloading unary operators +, -, and !",
+            "url": "https://www.learncpp.com/cpp-tutorial/overloading-unary-operators/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "ecf8bd0a504ca8dd18f61434c78cf14a1030d0632f6166680a3adbee60b76421",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete numbered article extraction, including its examples and quiz/project requirements, and restated the objectives as original server-related tasks."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://www.learncpp.com/cpp-tutorial/overloading-the-comparison-operators/",
+      "objectives": [
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/overloading-the-comparison-operators/#objective-001",
+          "concept_id": "learncpp.overloading-the-comparison-operators.001",
+          "description": "Define comparisons from a coherent key order and ensure equivalence and strict ordering satisfy the algorithms that consume them.",
+          "teaching_stage": "36a",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "36a.comparison_operators"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "36a.comparison_operators"
+          ],
+          "version": "C++20 project target; source examples are checked against the standard version they require.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_SOURCE_LABS.md",
+          "source_evidence": {
+            "toc_title": "21.7 — Overloading the comparison operators",
+            "url": "https://www.learncpp.com/cpp-tutorial/overloading-the-comparison-operators/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "8b27909976302b5421b2dbc99ef7c0f27be802dc162c687959486b0f2c76db9e",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete numbered article extraction, including its examples and quiz/project requirements, and restated the objectives as original server-related tasks."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://www.learncpp.com/cpp-tutorial/overloading-the-increment-and-decrement-operators/",
+      "objectives": [
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/overloading-the-increment-and-decrement-operators/#objective-001",
+          "concept_id": "learncpp.overloading-the-increment-and-decrement-operators.001",
+          "description": "Distinguish prefix and postfix signatures and behavior: prefix returns the updated object by reference; postfix returns the prior value.",
+          "teaching_stage": "36a",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "36a.increment_operators"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "36a.increment_operators"
+          ],
+          "version": "C++20 project target; source examples are checked against the standard version they require.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_SOURCE_LABS.md",
+          "source_evidence": {
+            "toc_title": "21.8 — Overloading the increment and decrement operators",
+            "url": "https://www.learncpp.com/cpp-tutorial/overloading-the-increment-and-decrement-operators/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "58d0a5728dd419833c5767b5d58b4f803591fabf2ffd99d4adb5c7cc72c8e393",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete numbered article extraction, including its examples and quiz/project requirements, and restated the objectives as original server-related tasks."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://www.learncpp.com/cpp-tutorial/overloading-the-subscript-operator/",
+      "objectives": [
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/overloading-the-subscript-operator/#objective-001",
+          "concept_id": "learncpp.overloading-the-subscript-operator.001",
+          "description": "Provide mutable and const indexed access with a documented bounds policy; return a reference when callers are meant to modify an element.",
+          "teaching_stage": "36a",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "36a.subscript_operator"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "36a.subscript_operator"
+          ],
+          "version": "C++20 project target; source examples are checked against the standard version they require.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_SOURCE_LABS.md",
+          "source_evidence": {
+            "toc_title": "21.9 — Overloading the subscript operator",
+            "url": "https://www.learncpp.com/cpp-tutorial/overloading-the-subscript-operator/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "4a74eda5f6e1d3f8fc12b35d4de5e36185c60f06b4392e9fba7365d1d3654704",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete numbered article extraction, including its examples and quiz/project requirements, and restated the objectives as original server-related tasks."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://www.learncpp.com/cpp-tutorial/overloading-the-parenthesis-operator/",
+      "objectives": [
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/overloading-the-parenthesis-operator/#objective-001",
+          "concept_id": "learncpp.overloading-the-parenthesis-operator.001",
+          "description": "Use operator() to make a callable value object and compare its state/lifetime behavior with a lambda or function pointer.",
+          "teaching_stage": "36a",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "36a.call_operator"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "36a.call_operator"
+          ],
+          "version": "C++20 project target; source examples are checked against the standard version they require.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_SOURCE_LABS.md",
+          "source_evidence": {
+            "toc_title": "21.10 — Overloading the parenthesis operator",
+            "url": "https://www.learncpp.com/cpp-tutorial/overloading-the-parenthesis-operator/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "e41312e438d18e89e7ad549e3b3819525b36410c29a716216acaae62989de6b3",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete numbered article extraction, including its examples and quiz/project requirements, and restated the objectives as original server-related tasks."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://www.learncpp.com/cpp-tutorial/overloading-typecasts/",
+      "objectives": [
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/overloading-typecasts/#objective-001",
+          "concept_id": "learncpp.overloading-typecasts.001",
+          "description": "Use explicit conversions for packet/domain changes that can narrow or violate invariants; distinguish conversion constructors from conversion operators.",
+          "teaching_stage": "36a",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "36a.explicit_conversions"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "36a.explicit_conversions"
+          ],
+          "version": "C++20 project target; source examples are checked against the standard version they require.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_SOURCE_LABS.md",
+          "source_evidence": {
+            "toc_title": "21.11 — Overloading typecasts",
+            "url": "https://www.learncpp.com/cpp-tutorial/overloading-typecasts/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "43a3f3403d3cf6b0cc9baa177bd64ccaecd9949d35d2f9beb43207aff9f9353b",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete numbered article extraction, including its examples and quiz/project requirements, and restated the objectives as original server-related tasks."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://www.learncpp.com/cpp-tutorial/overloading-the-assignment-operator/",
+      "objectives": [
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/overloading-the-assignment-operator/#objective-001",
+          "concept_id": "learncpp.overloading-the-assignment-operator.001",
+          "description": "Implement copy assignment with self-assignment and exception-safety considered; alternatively delete copying for a unique resource owner.",
+          "teaching_stage": "15a",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "15a.copy_assignment"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "15a.copy_assignment"
+          ],
+          "version": "C++20 project target; source examples are checked against the standard version they require.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_SOURCE_LABS.md",
+          "source_evidence": {
+            "toc_title": "21.12 — Overloading the assignment operator",
+            "url": "https://www.learncpp.com/cpp-tutorial/overloading-the-assignment-operator/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "0b35125cd2ecab5bf8c647ebc5a2a2cc8a8474222209975e549c6ce54a5c0ed6",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete numbered article extraction, including its examples and quiz/project requirements, and restated the objectives as original server-related tasks."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://www.learncpp.com/cpp-tutorial/shallow-vs-deep-copying/",
+      "objectives": [
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/shallow-vs-deep-copying/#objective-001",
+          "concept_id": "learncpp.shallow-vs-deep-copying.001",
+          "description": "Explain memberwise shallow copying of pointer members, implement independent deep-copy semantics or prohibit copies, and connect the decision to the Rule of Three/Five/Zero.",
+          "teaching_stage": "15a",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "15a.copy_assignment"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "15a.copy_assignment"
+          ],
+          "version": "C++20 project target; source examples are checked against the standard version they require.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_SOURCE_LABS.md",
+          "source_evidence": {
+            "toc_title": "21.13 — Shallow vs. deep copying",
+            "url": "https://www.learncpp.com/cpp-tutorial/shallow-vs-deep-copying/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "c13fa26d2ce7cebcac7a2a4190b1c3e71eedeb99241bf52300124859cab6d247",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete numbered article extraction, including its examples and quiz/project requirements, and restated the objectives as original server-related tasks."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://www.learncpp.com/cpp-tutorial/overloading-operators-and-function-templates/",
+      "objectives": [
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/overloading-operators-and-function-templates/#objective-001",
+          "concept_id": "learncpp.overloading-operators-and-function-templates.001",
+          "description": "Make the operations required by a function template available for a program-defined type, then constrain supported operands so diagnostics and overload resolution remain understandable.",
+          "teaching_stage": "42",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "42.operator_templates"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "42.operator_templates"
+          ],
+          "version": "C++20 project target; source examples are checked against the standard version they require.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_SOURCE_LABS.md",
+          "source_evidence": {
+            "toc_title": "21.14 — Overloading operators and function templates",
+            "url": "https://www.learncpp.com/cpp-tutorial/overloading-operators-and-function-templates/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "753dbde91224948e53f93b24c817f04a359129c1c85eaa31d137e2083ce3d81c",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete numbered article extraction, including its examples and quiz/project requirements, and restated the objectives as original server-related tasks."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://www.learncpp.com/cpp-tutorial/chapter-21-summary-and-quiz/",
+      "objectives": [
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/chapter-21-summary-and-quiz/#objective-001",
+          "concept_id": "learncpp.chapter-21-summary-and-quiz.001",
+          "description": "For a coordinate value, select member versus nonmember placement for symmetric binary arithmetic and explain conversions on the left operand.",
+          "teaching_stage": "36a",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "36a.binary_placement"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "36a.binary_placement"
+          ],
+          "version": "C++20 project target; source examples are checked against the standard version they require.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_SOURCE_LABS.md",
+          "source_evidence": {
+            "toc_title": "21.x — Chapter 21 summary and quiz",
+            "url": "https://www.learncpp.com/cpp-tutorial/chapter-21-summary-and-quiz/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "b2fb1b72265d26bf2c4dd825ffcfb30a400c246ad9b452062ac073a3beceb6f1",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete numbered article extraction, including its examples and quiz/project requirements, and restated the objectives as original server-related tasks."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/chapter-21-summary-and-quiz/#objective-002",
+          "concept_id": "learncpp.chapter-21-summary-and-quiz.002",
+          "description": "Select and implement unary operator placement for a program-defined coordinate type.",
+          "teaching_stage": "36a",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "36a.unary_operators"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "36a.unary_operators"
+          ],
+          "version": "C++20 project target; source examples are checked against the standard version they require.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_SOURCE_LABS.md",
+          "source_evidence": {
+            "toc_title": "21.x — Chapter 21 summary and quiz",
+            "url": "https://www.learncpp.com/cpp-tutorial/chapter-21-summary-and-quiz/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "b2fb1b72265d26bf2c4dd825ffcfb30a400c246ad9b452062ac073a3beceb6f1",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete numbered article extraction, including its examples and quiz/project requirements, and restated the objectives as original server-related tasks."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/chapter-21-summary-and-quiz/#objective-003",
+          "concept_id": "learncpp.chapter-21-summary-and-quiz.003",
+          "description": "Implement chained output of a coordinate while preserving the stream reference and format contract.",
+          "teaching_stage": "36a",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "36a.stream_operators"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "36a.stream_operators"
+          ],
+          "version": "C++20 project target; source examples are checked against the standard version they require.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_SOURCE_LABS.md",
+          "source_evidence": {
+            "toc_title": "21.x — Chapter 21 summary and quiz",
+            "url": "https://www.learncpp.com/cpp-tutorial/chapter-21-summary-and-quiz/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "b2fb1b72265d26bf2c4dd825ffcfb30a400c246ad9b452062ac073a3beceb6f1",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete numbered article extraction, including its examples and quiz/project requirements, and restated the objectives as original server-related tasks."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/chapter-21-summary-and-quiz/#objective-004",
+          "concept_id": "learncpp.chapter-21-summary-and-quiz.004",
+          "description": "Compare prefix and postfix return values and verify update ordering.",
+          "teaching_stage": "36a",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "36a.increment_operators"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "36a.increment_operators"
+          ],
+          "version": "C++20 project target; source examples are checked against the standard version they require.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_SOURCE_LABS.md",
+          "source_evidence": {
+            "toc_title": "21.x — Chapter 21 summary and quiz",
+            "url": "https://www.learncpp.com/cpp-tutorial/chapter-21-summary-and-quiz/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "b2fb1b72265d26bf2c4dd825ffcfb30a400c246ad9b452062ac073a3beceb6f1",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete numbered article extraction, including its examples and quiz/project requirements, and restated the objectives as original server-related tasks."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/chapter-21-summary-and-quiz/#objective-005",
+          "concept_id": "learncpp.chapter-21-summary-and-quiz.005",
+          "description": "Implement a value-like average accumulator with += chaining and stream output; handle zero observations and avoid integer division.",
+          "teaching_stage": "36a",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "36a.fraction_average"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "36a.fraction_average"
+          ],
+          "version": "C++20 project target; source examples are checked against the standard version they require.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_SOURCE_LABS.md",
+          "source_evidence": {
+            "toc_title": "21.x — Chapter 21 summary and quiz",
+            "url": "https://www.learncpp.com/cpp-tutorial/chapter-21-summary-and-quiz/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "b2fb1b72265d26bf2c4dd825ffcfb30a400c246ad9b452062ac073a3beceb6f1",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete numbered article extraction, including its examples and quiz/project requirements, and restated the objectives as original server-related tasks."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/chapter-21-summary-and-quiz/#objective-006",
+          "concept_id": "learncpp.chapter-21-summary-and-quiz.006",
+          "description": "Implement a dynamically sized owning array with deep copy construction, copy assignment, self-assignment safety and independent elements; contrast with std::vector and the Rule of Zero.",
+          "teaching_stage": "15a",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "15a.copy_assignment"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "15a.copy_assignment"
+          ],
+          "version": "C++20 project target; source examples are checked against the standard version they require.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_SOURCE_LABS.md",
+          "source_evidence": {
+            "toc_title": "21.x — Chapter 21 summary and quiz",
+            "url": "https://www.learncpp.com/cpp-tutorial/chapter-21-summary-and-quiz/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "b2fb1b72265d26bf2c4dd825ffcfb30a400c246ad9b452062ac073a3beceb6f1",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete numbered article extraction, including its examples and quiz/project requirements, and restated the objectives as original server-related tasks."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/chapter-21-summary-and-quiz/#objective-007",
+          "concept_id": "learncpp.chapter-21-summary-and-quiz.007",
+          "description": "Implement checked mutable and const subscript access for an owning or non-owning array view.",
+          "teaching_stage": "36a",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "36a.subscript_operator"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "36a.subscript_operator"
+          ],
+          "version": "C++20 project target; source examples are checked against the standard version they require.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_SOURCE_LABS.md",
+          "source_evidence": {
+            "toc_title": "21.x — Chapter 21 summary and quiz",
+            "url": "https://www.learncpp.com/cpp-tutorial/chapter-21-summary-and-quiz/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "b2fb1b72265d26bf2c4dd825ffcfb30a400c246ad9b452062ac073a3beceb6f1",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete numbered article extraction, including its examples and quiz/project requirements, and restated the objectives as original server-related tasks."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/chapter-21-summary-and-quiz/#objective-008",
+          "concept_id": "learncpp.chapter-21-summary-and-quiz.008",
+          "description": "Represent fixed two-decimal values without binary floating storage; test sign normalization, exact conversion, range and invalid fractional values.",
+          "teaching_stage": "36a",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "36a.fixed_point"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "36a.fixed_point"
+          ],
+          "version": "C++20 project target; source examples are checked against the standard version they require.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_SOURCE_LABS.md",
+          "source_evidence": {
+            "toc_title": "21.x — Chapter 21 summary and quiz",
+            "url": "https://www.learncpp.com/cpp-tutorial/chapter-21-summary-and-quiz/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "b2fb1b72265d26bf2c4dd825ffcfb30a400c246ad9b452062ac073a3beceb6f1",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete numbered article extraction, including its examples and quiz/project requirements, and restated the objectives as original server-related tasks."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://www.learncpp.com/cpp-tutorial/chapter-21-project/",
+      "objectives": [
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/chapter-21-project/#objective-001",
+          "concept_id": "learncpp.chapter-21-project.001",
+          "description": "Apply a staged decomposition to an authoritative block-edit command: parse input, validate it, update state once, and produce deterministic output.",
+          "teaching_stage": "29",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "29.operator_project_command"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "29.operator_project_command"
+          ],
+          "version": "C++20 project target; source examples are checked against the standard version they require.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_SOURCE_LABS.md",
+          "source_evidence": {
+            "toc_title": "21.y — Chapter 21 project",
+            "url": "https://www.learncpp.com/cpp-tutorial/chapter-21-project/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "087b7585cc4ccbe715d57a4566b6bae5bda68a619188bbdad9e10e33e47e9ddc",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete numbered article extraction, including its examples and quiz/project requirements, and restated the objectives as original server-related tasks."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/chapter-21-project/#objective-002",
+          "concept_id": "learncpp.chapter-21-project.002",
+          "description": "Separate session, command, coordinate and grid roles using explicit composition, association and dependency relationships.",
+          "teaching_stage": "32b",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "32b.operator_project_values"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "32b.operator_project_values"
+          ],
+          "version": "C++20 project target; source examples are checked against the standard version they require.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_SOURCE_LABS.md",
+          "source_evidence": {
+            "toc_title": "21.y — Chapter 21 project",
+            "url": "https://www.learncpp.com/cpp-tutorial/chapter-21-project/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "087b7585cc4ccbe715d57a4566b6bae5bda68a619188bbdad9e10e33e47e9ddc",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete numbered article extraction, including its examples and quiz/project requirements, and restated the objectives as original server-related tasks."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/chapter-21-project/#objective-003",
+          "concept_id": "learncpp.chapter-21-project.003",
+          "description": "Model typed grid positions, direction changes, checked indexing and equality while preserving grid ownership and coordinate value semantics.",
+          "teaching_stage": "36a",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "36a.project_grid"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "36a.project_grid"
+          ],
+          "version": "C++20 project target; source examples are checked against the standard version they require.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_SOURCE_LABS.md",
+          "source_evidence": {
+            "toc_title": "21.y — Chapter 21 project",
+            "url": "https://www.learncpp.com/cpp-tutorial/chapter-21-project/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "087b7585cc4ccbe715d57a4566b6bae5bda68a619188bbdad9e10e33e47e9ddc",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete numbered article extraction, including its examples and quiz/project requirements, and restated the objectives as original server-related tasks."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,897 @@
+{
+  "06a": [
+    {
+      "name": "06a.initialization",
+      "file": "initialization.cpp",
+      "expect": "accept",
+      "standard": "c++20",
+      "task": "Write a Config aggregate with a default port of 25565. Demonstrate default, value, direct, copy, list, aggregate and default-member initialization using initialized objects. Include static_asserts for aggregate and type properties. Print: initialized\\n. Review why reading an uninitialized int is excluded.",
+      "stdout": "initialized\n"
+    }
+  ],
+  "07a": [
+    {
+      "name": "07a.narrowing",
+      "file": "narrowing.cpp",
+      "expect": "reject",
+      "standard": "c++20",
+      "task": "Declare a non-constant double initialized to 3.5 and try to list-initialize an int from it. This must be rejected for narrowing, not for a syntax or link error.",
+      "diagnostic_regex": "narrow"
+    },
+    {
+      "name": "07a.checked_conversion",
+      "file": "checked_conversion.cpp",
+      "expect": "accept",
+      "standard": "c++20",
+      "task": "Implement a checked length conversion from int64_t to uint32_t. Test -1, 0, UINT32_MAX and UINT32_MAX+1 without overflow. Print: boundaries\\n.",
+      "stdout": "boundaries\n"
+    }
+  ],
+  "14a": [
+    {
+      "name": "14a.const_view",
+      "file": "const_view.cpp",
+      "expect": "reject",
+      "standard": "c++20",
+      "task": "Create std::span<const std::byte> over a live std::array<std::byte,2>, then attempt to assign to its first element. Rejection must be due to constness.",
+      "diagnostic_regex": "read.only|const|qualifier"
+    },
+    {
+      "name": "14a.view_lifetime",
+      "file": "view_lifetime.cpp",
+      "expect": "accept",
+      "standard": "c++20",
+      "task": "Build an owning packet buffer and borrowed std::span<const std::byte>. Consume the view while the owner lives. Demonstrate string_view::substr on a live string. Do not return a view of a local owner. Print: live views\\n.",
+      "stdout": "live views\n"
+    }
+  ],
+  "15a": [
+    {
+      "name": "15a.relocation",
+      "file": "relocation.cpp",
+      "expect": "accept",
+      "standard": "c++20",
+      "task": "Instrument copy/move constructors for a copyable type with a potentially throwing move and for a type with noexcept move. Check std::move_if_noexcept selection with type traits and controlled vector growth. Inject a copy-construction failure and assert unchanged vector contents. Print: strong guarantee\\n. Do not assert a capacity growth factor.",
+      "stdout": "strong guarantee\n"
+    },
+    {
+      "name": "15a.rule_zero_traits",
+      "file": "rule_zero_traits.cpp",
+      "expect": "accept",
+      "standard": "c++20",
+      "task": "Compose a Resource value from std::vector<std::byte> and std::unique_ptr<int> without declaring special members. Use static_assert to show it is move-constructible and not copy-constructible. Add a separate copyable value type using std::string and verify the defaulted value semantics. Print: special members checked\\n.",
+      "stdout": "special members checked\n"
+    }
+  ],
+  "20a": [
+    {
+      "name": "20a.container_types",
+      "file": "container_types.cpp",
+      "expect": "accept",
+      "standard": "c++20",
+      "task": "Use static_assert to show raw arrays decay when passed by value, std::array retains extent, and vector<bool>::reference is not bool&. Exercise a 2x3 array and reference_wrapper without accessing invalidated references. Print: container types\\n.",
+      "stdout": "container types\n"
+    },
+    {
+      "name": "20a.map_key_const",
+      "file": "map_key_const.cpp",
+      "expect": "reject",
+      "standard": "c++20",
+      "task": "Create a std::map<int,int>, obtain a mutable iterator, and attempt to assign through iterator->first. Compilation must fail because map keys are immutable through iterators. Do not use const_cast.",
+      "diagnostic_regex": "const|read.only|assignment"
+    }
+  ],
+  "32a": [
+    {
+      "name": "32a.ranking",
+      "file": "ranking.cpp",
+      "expect": "accept",
+      "standard": "c++20",
+      "task": "Implement both selection sort and std::sort of player records by descending score then ascending name. Verify empty input, equal scores, duplicate records, and comparator irreflexivity/transitivity. Compare results without relying on unstable order for equivalent keys. Print: ranking verified\\n.",
+      "stdout": "ranking verified\n"
+    }
+  ],
+  "32b": [
+    {
+      "name": "32b.relationships",
+      "file": "relationships.cpp",
+      "expect": "accept",
+      "standard": "c++20",
+      "task": "Model composition with a uniquely owned Session, aggregation with a non-owning World reference, association with a stable player ID, dependency with a log callback argument. Count object lifetimes across disconnect; assert no observer owns the server. Print: ownership verified\\n.",
+      "stdout": "ownership verified\n"
+    }
+  ],
+  "36a": [
+    {
+      "name": "36a.operators",
+      "file": "operators.cpp",
+      "expect": "accept",
+      "standard": "c++20",
+      "task": "Implement a coordinate value type with nonmember addition, prefix/postfix increment, const/nonconst subscript, explicit conversion and equality. Check prefix returns a reference and postfix returns the old value. Print: operators verified\\n.",
+      "stdout": "operators verified\n"
+    },
+    {
+      "name": "36a.explicit_conversion",
+      "file": "explicit_conversion.cpp",
+      "expect": "reject",
+      "standard": "c++20",
+      "task": "Define a coordinate wrapper with an explicit conversion operator to int. Try copy-initialization of int from the wrapper. Rejection must report unavailable implicit conversion.",
+      "diagnostic_regex": "convert|conversion"
+    }
+  ],
+  "39": [
+    {
+      "name": "39.constant_context",
+      "file": "constant_context.cpp",
+      "expect": "accept",
+      "standard": "c++20",
+      "task": "Define constexpr chunk_index(x,z) and consteval configured_limit(). Require both in static_asserts and array bounds. Call the constexpr function with runtime values read from a volatile initialized int to force a runtime path. Assert runtime and compile-time results agree. Print: constexpr and runtime\\n.",
+      "stdout": "constexpr and runtime\n"
+    },
+    {
+      "name": "39.immediate_runtime",
+      "file": "immediate_runtime.cpp",
+      "expect": "reject",
+      "standard": "c++20",
+      "task": "Define a consteval function, read argc at runtime, and pass argc to that function. This must fail because the invocation is not a constant expression.",
+      "diagnostic_regex": "constant expression|constant.evaluate|consteval"
+    },
+    {
+      "name": "39.constant_initialization",
+      "file": "constant_initialization.cpp",
+      "expect": "reject",
+      "standard": "c++20",
+      "task": "Declare a non-constexpr function reading runtime state. Use its result to initialize a constinit global. Rejection must describe a non-constant initializer.",
+      "diagnostic_regex": "constant|constinit"
+    },
+    {
+      "name": "39.structural_nttp",
+      "file": "structural_nttp.cpp",
+      "expect": "accept",
+      "standard": "c++20",
+      "task": "Define a public structural coordinate type with two int members and a constexpr defaulted comparison. Use one coordinate as a C++20 class-type non-type template argument and static_assert its values. Include a rejected non-structural variant as a separate compile experiment. Print: structural value\\n.",
+      "stdout": "structural value\n"
+    },
+    {
+      "name": "39.trailing_return_lookup",
+      "file": "trailing_return_lookup.cpp",
+      "expect": "accept",
+      "standard": "c++20",
+      "task": "Define a template whose trailing return type names a nested dependent type through its function parameter. Instantiate it and static_assert the exact result type. Add a prefix-auto form where the return expression does not depend on a parameter name and compare readability. Print: dependent return\\n.",
+      "stdout": "dependent return\n"
+    },
+    {
+      "name": "39.non_structural_nttp",
+      "file": "non_structural_nttp.cpp",
+      "expect": "reject",
+      "standard": "c++20",
+      "task": "Define a class with a private non-static data member, then attempt to use an object of that class type as a C++20 non-type template argument. The class is not structural and the instantiation must be rejected for that reason.",
+      "diagnostic_regex": "structural|template argument"
+    }
+  ],
+  "40a": [
+    {
+      "name": "40a.deduction",
+      "file": "deduction.cpp",
+      "expect": "accept",
+      "standard": "c++20",
+      "task": "Build a class template PacketBox<T>, a deduction guide accepting a pair of iterator arguments, and an alias template for immutable byte views. Check CTAD deduces the intended types. Instantiate a specialized encoder and explain where specialization definitions belong. Print: deduction verified\\n.",
+      "stdout": "deduction verified\n"
+    },
+    {
+      "name": "40a.deleted_overload",
+      "file": "deleted_overload.cpp",
+      "expect": "reject",
+      "standard": "c++20",
+      "task": "Define encode(int), delete encode(double), then pass a double. Rejection must identify use of the deleted function.",
+      "diagnostic_regex": "deleted"
+    },
+    {
+      "name": "40a.auto_brace_deduction",
+      "file": "auto_brace_deduction.cpp",
+      "expect": "accept",
+      "standard": "c++20",
+      "task": "Use static_assert on decltype(auto_value) for auto auto_value{1} and on decltype(list_value) for auto list_value = {1}. Confirm the former is int and the latter is std::initializer_list<int>. Also test auto bad{1,2} as an expected rejection in a separate source. Print: brace deduction checked\\n.",
+      "stdout": "brace deduction checked\n"
+    },
+    {
+      "name": "40a.auto_brace_multiple",
+      "file": "auto_brace_multiple.cpp",
+      "expect": "reject",
+      "standard": "c++20",
+      "task": "Declare auto values{1,2}; direct-list auto deduction with multiple elements must be rejected. Keep auto values = {1,2}; in a separate accepted example to distinguish initializer_list deduction.",
+      "diagnostic_regex": "deduc|initializer.list|direct.list"
+    }
+  ],
+  "41": [
+    {
+      "name": "41.adl",
+      "file": "adl.cpp",
+      "expect": "accept",
+      "standard": "c++20",
+      "task": "Define a packet type and encode in its namespace. Call encode unqualified from a function template with a dependent argument; verify ADL resolves it. Include a hidden-friend equality operation. Print: adl verified\\n.",
+      "stdout": "adl verified\n"
+    }
+  ],
+  "42": [
+    {
+      "name": "42.constraints",
+      "file": "constraints.cpp",
+      "expect": "reject",
+      "standard": "c++20",
+      "task": "Constrain a codec template to unsigned integral types with a C++20 requires clause. Attempt instantiation with std::string. Rejection must identify unsatisfied constraints.",
+      "diagnostic_regex": "constraint|satisf"
+    }
+  ],
+  "43": [
+    {
+      "name": "43.empty_pack",
+      "file": "empty_pack.cpp",
+      "expect": "accept",
+      "standard": "c++20",
+      "task": "Implement byte-size aggregation with a fold expression whose identity handles an empty pack. Use index_sequence to expand a tuple into a callback. Test zero, one and three elements. Print: packs verified\\n.",
+      "stdout": "packs verified\n"
+    },
+    {
+      "name": "43.index_sequence_expansion",
+      "file": "index_sequence_expansion.cpp",
+      "expect": "accept",
+      "standard": "c++20",
+      "task": "Include <array>, <cstddef>, <tuple>, <type_traits>, and <utility>. Use std::index_sequence_for and std::tuple_element_t to verify that tuple<int,double,char> expands to the expected element types and three positions in order. Also generate an empty index sequence and verify it produces an empty result. Do not create runtime arrays for compile-time indices. Print: indices expanded\\n.",
+      "stdout": "indices expanded\n"
+    }
+  ],
+  "43a": [
+    {
+      "name": "43a.variadic_calls",
+      "file": "variadic_calls.cpp",
+      "expect": "accept",
+      "standard": "c++20",
+      "task": "Use std::apply with a tuple and a typed logging function template. Demonstrate default promotions in a safe C-style variadic function reading an int and a double with va_arg, balanced va_start/va_end. Never execute a mismatched argument read. Print: variadic verified\\n.",
+      "stdout": "variadic verified\n"
+    }
+  ],
+  "44": [
+    {
+      "name": "44.forwarding",
+      "file": "forwarding.cpp",
+      "expect": "accept",
+      "standard": "c++20",
+      "task": "Use a factory with forwarding references and std::forward, and overload constructors for lvalue and rvalue arguments. Assert the selected overload for each. Explain why named rvalue-reference parameters are lvalues. Print: forwarding verified\\n.",
+      "stdout": "forwarding verified\n"
+    }
+  ],
+  "45": [
+    {
+      "name": "45.crtp",
+      "file": "crtp.cpp",
+      "expect": "accept",
+      "standard": "c++20",
+      "task": "Implement a CRTP helper requiring Derived::tick and count calls without virtual functions. Use static_assert to distinguish it from runtime polymorphism. Do not static_cast a base object that is not a Derived. Print: crtp verified\\n.",
+      "stdout": "crtp verified\n"
+    }
+  ],
+  "47": [
+    {
+      "name": "47.joining",
+      "file": "joining.cpp",
+      "expect": "accept",
+      "standard": "c++20",
+      "task": "Create a std::jthread consuming a stop token. Request stop and join deterministically with a synchronization signal; assert one job completes. Avoid sleep-based correctness. Print: joined\\n.",
+      "stdout": "joined\n"
+    }
+  ],
+  "48": [
+    {
+      "name": "48.bounded_queue",
+      "file": "bounded_queue.cpp",
+      "expect": "accept",
+      "standard": "c++20",
+      "task": "Implement a capacity-one queue with condition_variable. Inject deterministic producer/consumer gates; assert blocked producer resumes after pop and close wakes every waiter. Join all threads. Print: queue closed\\n.",
+      "stdout": "queue closed\n"
+    },
+    {
+      "name": "48.shared_lock_contract",
+      "file": "shared_lock_contract.cpp",
+      "expect": "accept",
+      "standard": "c++20",
+      "task": "Include <mutex> and <shared_mutex>. Protect an integer registry with std::shared_mutex. Read it under std::shared_lock and update it under std::unique_lock. Assert the observed values after sequential operations and avoid timing or fairness assumptions. Print: lock modes checked\\n.",
+      "stdout": "lock modes checked\n",
+      "compiler_flags": [
+        "-pthread"
+      ]
+    }
+  ],
+  "49": [
+    {
+      "name": "49.future_exception",
+      "file": "future_exception.cpp",
+      "expect": "accept",
+      "standard": "c++20",
+      "task": "Return a worker exception through a promise/future and verify get rethrows it. Also test a successful result and join the worker. Print: future verified\\n.",
+      "stdout": "future verified\n"
+    }
+  ],
+  "50": [
+    {
+      "name": "50.atomic_counter",
+      "file": "atomic_counter.cpp",
+      "expect": "accept",
+      "standard": "c++20",
+      "task": "Increment an atomic counter from two joined threads using relaxed fetch_add. Assert the total after joins. Explain why relaxed ordering suffices for this counter but not publication of unrelated data. Print: atomic verified\\n.",
+      "stdout": "atomic verified\n"
+    }
+  ],
+  "51": [
+    {
+      "name": "51.publication",
+      "file": "publication.cpp",
+      "expect": "accept",
+      "standard": "c++20",
+      "task": "Publish an initialized payload using a release store and acquire load, with deterministic gates. Assert the payload only after observing publication. Draw the happens-before chain in the review. Do not run a data-race variant. Print: published\\n.",
+      "stdout": "published\n"
+    }
+  ],
+  "52": [
+    {
+      "name": "52.semaphore",
+      "file": "semaphore.cpp",
+      "expect": "accept",
+      "standard": "c++20",
+      "task": "Use counting_semaphore<2> to cap two worker leases with RAII release. Test exception unwinding releases a lease and shutdown joins all workers. Print: permits returned\\n.",
+      "stdout": "permits returned\n"
+    }
+  ],
+  "57": [
+    {
+      "name": "57.expression_lifetime",
+      "file": "expression_lifetime.cpp",
+      "expect": "accept",
+      "standard": "c++20",
+      "task": "Build a tiny expression object over live arrays and compare lazy evaluation with eager evaluation. Exercise aliases with a separate destination, count operations, and explain dangling operands. Print: expressions verified\\n.",
+      "stdout": "expressions verified\n"
+    }
+  ],
+  "62": [
+    {
+      "name": "62.union_lifetime",
+      "file": "union_lifetime.cpp",
+      "expect": "accept",
+      "standard": "c++20",
+      "task": "Build a tagged union with int and std::string alternatives. Use placement construction, explicit destruction, and an active-member tag. Exercise repeated transitions and cleanup. Never read an inactive member. Print: union verified\\n.",
+      "stdout": "union verified\n"
+    }
+  ],
+  "65": [
+    {
+      "name": "65.literal",
+      "file": "literal.cpp",
+      "expect": "accept",
+      "standard": "c++20",
+      "task": "Define a constexpr unsigned integer user-defined literal for tick counts, test its return type and bounds using static_assert. Compare raw and cooked literal forms in the review. Print: literal verified\\n.",
+      "stdout": "literal verified\n"
+    }
+  ],
+  "59a": [
+    {
+      "name": "59a.random_access",
+      "file": "random_access.cpp",
+      "expect": "accept",
+      "standard": "c++20",
+      "task": "Create a temporary binary file containing fixed-size chunk records, seek directly to a selected record, and read exactly one complete record. Check first and last valid records, an out-of-range index, checked offset multiplication, and a truncated file. Remove the temporary file with RAII cleanup. Print: random access verified\\n.",
+      "stdout": "random access verified\n"
+    },
+    {
+      "name": "59a.static_library",
+      "file": "library_main.cpp",
+      "expect": "accept",
+      "standard": "c++20",
+      "task": "Provide a codec header and implementation, then link the C++ driver to a static/shared library as specified by this case. The driver must exercise first/last indexed reads, out-of-range access, overflow, exact reads, and truncation. Print: library link verified\\n.",
+      "additional_sources": [
+        "codec.cpp"
+      ],
+      "link_mode": "static",
+      "stdout": "library link verified\n"
+    },
+    {
+      "name": "59a.shared_library",
+      "file": "library_main.cpp",
+      "expect": "accept",
+      "standard": "c++20",
+      "task": "Provide a codec header and implementation, then link the C++ driver to a static/shared library as specified by this case. The driver must exercise first/last indexed reads, out-of-range access, overflow, exact reads, and truncation. Print: library link verified\\n.",
+      "additional_sources": [
+        "codec.cpp"
+      ],
+      "link_mode": "shared",
+      "stdout": "library link verified\n"
+    }
+  ],
+  "63": [
+    {
+      "name": "63.cpp98_iterators",
+      "file": "cpp98_iterators.cpp",
+      "expect": "accept",
+      "standard": "c++98",
+      "task": "Compile in C++98 mode. Traverse a vector of packet lengths with an explicit const_iterator loop, accumulate a total, and verify empty and non-empty input. Use only C++98 syntax and library facilities; do not require a modern compiler's default language mode. Print: c++98 verified\\n.",
+      "stdout": "c++98 verified\n"
+    },
+    {
+      "name": "63.cpp11_move_ownership",
+      "file": "cpp11_move_ownership.cpp",
+      "expect": "accept",
+      "standard": "c++11",
+      "task": "Compile in C++11 mode. Compare an owning raw-pointer wrapper with a unique_ptr-based owner: disable copying where ownership is unique, implement or default a noexcept move, transfer ownership, and prove the moved-from object can be safely destroyed. Count resource acquisition and release exactly once. Print: move ownership verified\\n.",
+      "stdout": "move ownership verified\n"
+    },
+    {
+      "name": "63.cpp14_generic_lambda",
+      "file": "cpp14_generic_lambda.cpp",
+      "expect": "accept",
+      "standard": "c++14",
+      "task": "Compile in C++14 mode. Use a generic lambda with an auto&& parameter, remove_reference for an integral-type assertion, and std::forward when passing to lvalue/rvalue overloads. Test signed negative, zero, positive, unsigned input, and lvalue versus rvalue dispatch. Explain which syntax was not available in C++11. Print: generic lambda verified\\n.",
+      "stdout": "generic lambda verified\n"
+    },
+    {
+      "name": "63.cpp17_structured_bindings",
+      "file": "cpp17_structured_bindings.cpp",
+      "expect": "accept",
+      "standard": "c++17",
+      "task": "Compile in C++17 mode. Return a pair representing a protocol result and consumed-byte count, decompose it with a structured binding, and assert both values. Also decompose a small aggregate by reference and show that changing the binding changes the original. Print: structured bindings verified\\n.",
+      "stdout": "structured bindings verified\n"
+    },
+    {
+      "name": "63.dynamic_exception_spec",
+      "file": "dynamic_exception_spec.cpp",
+      "expect": "reject",
+      "standard": "c++17",
+      "task": "Compile under C++17. Declare a function using a dynamic exception specification such as throw(int); the declaration must be rejected as ill-formed in this standard mode. Do not reject auto_ptr, whose library availability can vary. Diagnostic must refer to the exception specification.",
+      "diagnostic_regex": "exception|throw|dynamic"
+    }
+  ],
+  "64": [
+    {
+      "name": "64.c_abi_static",
+      "file": "c_driver.c",
+      "expect": "accept",
+      "standard": "c++20",
+      "task": "Compile a C11 driver and C++ implementation plus C++ caller against the supplied C-compatible POD header, then link the implementation as a static/shared library. Exercise valid, empty, null, and oversized inputs from both languages. Return integer status and never throw across the C ABI.",
+      "additional_sources": [
+        "codec.cpp",
+        "cpp_caller.cpp"
+      ],
+      "link_mode": "static",
+      "c_standard": "c11",
+      "stdout": "C ABI linked and verified\n"
+    },
+    {
+      "name": "64.c_abi_shared",
+      "file": "c_driver.c",
+      "expect": "accept",
+      "standard": "c++20",
+      "task": "Compile a C11 driver and C++ implementation plus C++ caller against the supplied C-compatible POD header, then link the implementation as a static/shared library. Exercise valid, empty, null, and oversized inputs from both languages. Return integer status and never throw across the C ABI.",
+      "additional_sources": [
+        "codec.cpp",
+        "cpp_caller.cpp"
+      ],
+      "link_mode": "shared",
+      "c_standard": "c11",
+      "stdout": "C ABI linked and verified\n"
+    }
+  ],
+  "65a": [
+    {
+      "name": "65a.constexpr-math",
+      "file": "constexpr-math.cpp",
+      "expect": "accept",
+      "standard": "c++23",
+      "capability_id": "c++23-constexpr-math",
+      "task": "Use C++23 constexpr cmath/cstdlib in an isolated server-related micro-experiment. Include a type, value or behavior assertion exercising the feature. Explain the C++20 fallback and measured compiler/library support. After the assertion succeeds, print: modernized constexpr-math\\n. If the capability probe is unsupported, provide analysis evidence instead.",
+      "stdout": "modernized constexpr-math\n",
+      "compiler_flags": []
+    },
+    {
+      "name": "65a.constexpr-unique-ptr",
+      "file": "constexpr-unique-ptr.cpp",
+      "expect": "accept",
+      "standard": "c++23",
+      "capability_id": "c++23-constexpr-unique-ptr",
+      "task": "Use C++23 constexpr unique_ptr in an isolated server-related micro-experiment. Include a type, value or behavior assertion exercising the feature. Explain the C++20 fallback and measured compiler/library support. After the assertion succeeds, print: modernized constexpr-unique-ptr\\n. If the capability probe is unsupported, provide analysis evidence instead.",
+      "stdout": "modernized constexpr-unique-ptr\n",
+      "compiler_flags": []
+    },
+    {
+      "name": "65a.explicit-object",
+      "file": "explicit-object.cpp",
+      "expect": "accept",
+      "standard": "c++23",
+      "capability_id": "c++23-explicit-object",
+      "task": "Use C++23 explicit object parameter in an isolated server-related micro-experiment. Include a type, value or behavior assertion exercising the feature. Explain the C++20 fallback and measured compiler/library support. After the assertion succeeds, print: modernized explicit-object\\n. If the capability probe is unsupported, provide analysis evidence instead.",
+      "stdout": "modernized explicit-object\n",
+      "compiler_flags": []
+    },
+    {
+      "name": "65a.fixed-floats",
+      "file": "fixed-floats.cpp",
+      "expect": "accept",
+      "standard": "c++23",
+      "capability_id": "c++23-fixed-floats",
+      "task": "Use C++23 fixed-width floating types in an isolated server-related micro-experiment. Include a type, value or behavior assertion exercising the feature. Explain the C++20 fallback and measured compiler/library support. After the assertion succeeds, print: modernized fixed-floats\\n. If the capability probe is unsupported, provide analysis evidence instead.",
+      "stdout": "modernized fixed-floats\n",
+      "compiler_flags": []
+    },
+    {
+      "name": "65a.print",
+      "file": "print.cpp",
+      "expect": "accept",
+      "standard": "c++23",
+      "capability_id": "c++23-print",
+      "task": "Use C++23 print and println in an isolated server-related micro-experiment. Include a type, value or behavior assertion exercising the feature. Explain the C++20 fallback and measured compiler/library support. After the assertion succeeds, print: modernized print\\n. If the capability probe is unsupported, provide analysis evidence instead.",
+      "stdout": "modernized print\n",
+      "compiler_flags": []
+    },
+    {
+      "name": "65a.size-suffix",
+      "file": "size-suffix.cpp",
+      "expect": "accept",
+      "standard": "c++23",
+      "capability_id": "c++23-size-suffix",
+      "task": "Use C++23 size and signed-size literals in an isolated server-related micro-experiment. Include a type, value or behavior assertion exercising the feature. Explain the C++20 fallback and measured compiler/library support. After the assertion succeeds, print: modernized size-suffix\\n. If the capability probe is unsupported, provide analysis evidence instead.",
+      "stdout": "modernized size-suffix\n",
+      "compiler_flags": []
+    },
+    {
+      "name": "65a.multidimensional-subscript",
+      "file": "multidimensional-subscript.cpp",
+      "expect": "accept",
+      "standard": "c++23",
+      "capability_id": "c++23-multidimensional-subscript",
+      "task": "Use C++23 multidimensional subscript in an isolated server-related micro-experiment. Include a type, value or behavior assertion exercising the feature. Explain the C++20 fallback and measured compiler/library support. After the assertion succeeds, print: modernized multidimensional-subscript\\n. If the capability probe is unsupported, provide analysis evidence instead.",
+      "stdout": "modernized multidimensional-subscript\n",
+      "compiler_flags": []
+    },
+    {
+      "name": "65a.mdspan",
+      "file": "mdspan.cpp",
+      "expect": "accept",
+      "standard": "c++23",
+      "capability_id": "c++23-mdspan",
+      "task": "Use C++23 mdspan in an isolated server-related micro-experiment. Include a type, value or behavior assertion exercising the feature. Explain the C++20 fallback and measured compiler/library support. After the assertion succeeds, print: modernized mdspan\\n. If the capability probe is unsupported, provide analysis evidence instead.",
+      "stdout": "modernized mdspan\n",
+      "compiler_flags": []
+    },
+    {
+      "name": "65a.elifdef",
+      "file": "elifdef.cpp",
+      "expect": "accept",
+      "standard": "c++23",
+      "capability_id": "c++23-elifdef",
+      "task": "Use C++23 elifdef and elifndef in an isolated server-related micro-experiment. Include a type, value or behavior assertion exercising the feature. Explain the C++20 fallback and measured compiler/library support. After the assertion succeeds, print: modernized elifdef\\n. If the capability probe is unsupported, provide analysis evidence instead.",
+      "stdout": "modernized elifdef\n",
+      "compiler_flags": []
+    },
+    {
+      "name": "65a.warning",
+      "file": "warning.cpp",
+      "expect": "accept",
+      "standard": "c++23",
+      "capability_id": "c++23-warning",
+      "task": "Use C++23 warning directive in an isolated server-related micro-experiment. Include a type, value or behavior assertion exercising the feature. Explain the C++20 fallback and measured compiler/library support. After the assertion succeeds, print: modernized warning\\n. If the capability probe is unsupported, provide analysis evidence instead.",
+      "stdout": "modernized warning\n",
+      "compiler_flags": []
+    },
+    {
+      "name": "65a.stacktrace",
+      "file": "stacktrace.cpp",
+      "expect": "accept",
+      "standard": "c++23",
+      "capability_id": "c++23-stacktrace",
+      "task": "Use C++23 stacktrace in an isolated server-related micro-experiment. Include a type, value or behavior assertion exercising the feature. Explain the C++20 fallback and measured compiler/library support. After the assertion succeeds, print: modernized stacktrace\\n. If the capability probe is unsupported, provide analysis evidence instead.",
+      "stdout": "modernized stacktrace\n",
+      "compiler_flags": [
+        "-lstdc++exp"
+      ]
+    },
+    {
+      "name": "65a.standard-modules",
+      "file": "standard-modules.cpp",
+      "expect": "accept",
+      "standard": "c++23",
+      "capability_id": "c++23-standard-modules",
+      "task": "Use C++23 std and std.compat modules in an isolated server-related micro-experiment. Include a type, value or behavior assertion exercising the feature. Explain the C++20 fallback and measured compiler/library support. After the assertion succeeds, print: modernized standard-modules\\n. If the capability probe is unsupported, provide analysis evidence instead.",
+      "stdout": "modernized standard-modules\n",
+      "compiler_flags": [
+        "-fmodules"
+      ]
+    },
+    {
+      "name": "65a.static-call-subscript",
+      "file": "static-call-subscript.cpp",
+      "expect": "accept",
+      "standard": "c++23",
+      "capability_id": "c++23-static-call-subscript",
+      "task": "Use C++23 static call and subscript operators in an isolated server-related micro-experiment. Include a type, value or behavior assertion exercising the feature. Explain the C++20 fallback and measured compiler/library support. After the assertion succeeds, print: modernized static-call-subscript\\n. If the capability probe is unsupported, provide analysis evidence instead.",
+      "stdout": "modernized static-call-subscript\n",
+      "compiler_flags": []
+    },
+    {
+      "name": "65a.constexpr-bitset",
+      "file": "constexpr-bitset.cpp",
+      "expect": "accept",
+      "standard": "c++23",
+      "capability_id": "c++23-constexpr-bitset",
+      "task": "Use C++23 constexpr bitset in an isolated server-related micro-experiment. Include a type, value or behavior assertion exercising the feature. Explain the C++20 fallback and measured compiler/library support. After the assertion succeeds, print: modernized constexpr-bitset\\n. If the capability probe is unsupported, provide analysis evidence instead.",
+      "stdout": "modernized constexpr-bitset\n",
+      "compiler_flags": []
+    },
+    {
+      "name": "65a.expected",
+      "file": "expected.cpp",
+      "expect": "accept",
+      "standard": "c++23",
+      "capability_id": "c++23-expected",
+      "task": "Use C++23 expected in an isolated server-related micro-experiment. Include a type, value or behavior assertion exercising the feature. Explain the C++20 fallback and measured compiler/library support. After the assertion succeeds, print: modernized expected\\n. If the capability probe is unsupported, provide analysis evidence instead.",
+      "stdout": "modernized expected\n",
+      "compiler_flags": []
+    },
+    {
+      "name": "65a.ranges-search",
+      "file": "ranges-search.cpp",
+      "expect": "accept",
+      "standard": "c++23",
+      "capability_id": "c++23-ranges-search",
+      "task": "Use C++23 ranges starts_with ends_with contains in an isolated server-related micro-experiment. Include a type, value or behavior assertion exercising the feature. Explain the C++20 fallback and measured compiler/library support. After the assertion succeeds, print: modernized ranges-search\\n. If the capability probe is unsupported, provide analysis evidence instead.",
+      "stdout": "modernized ranges-search\n",
+      "compiler_flags": []
+    },
+    {
+      "name": "65a.string-contains",
+      "file": "string-contains.cpp",
+      "expect": "accept",
+      "standard": "c++23",
+      "capability_id": "c++23-string-contains",
+      "task": "Use C++23 string and string_view contains in an isolated server-related micro-experiment. Include a type, value or behavior assertion exercising the feature. Explain the C++20 fallback and measured compiler/library support. After the assertion succeeds, print: modernized string-contains\\n. If the capability probe is unsupported, provide analysis evidence instead.",
+      "stdout": "modernized string-contains\n",
+      "compiler_flags": []
+    },
+    {
+      "name": "65a.to-underlying",
+      "file": "to-underlying.cpp",
+      "expect": "accept",
+      "standard": "c++23",
+      "capability_id": "c++23-to-underlying",
+      "task": "Use C++23 to_underlying in an isolated server-related micro-experiment. Include a type, value or behavior assertion exercising the feature. Explain the C++20 fallback and measured compiler/library support. After the assertion succeeds, print: modernized to-underlying\\n. If the capability probe is unsupported, provide analysis evidence instead.",
+      "stdout": "modernized to-underlying\n",
+      "compiler_flags": []
+    },
+    {
+      "name": "65a.unreachable",
+      "file": "unreachable.cpp",
+      "expect": "accept",
+      "standard": "c++23",
+      "capability_id": "c++23-unreachable",
+      "task": "Use C++23 unreachable in an isolated server-related micro-experiment. Include a type, value or behavior assertion exercising the feature. Explain the C++20 fallback and measured compiler/library support. After the assertion succeeds, print: modernized unreachable\\n. If the capability probe is unsupported, provide analysis evidence instead.",
+      "stdout": "modernized unreachable\n",
+      "compiler_flags": []
+    },
+    {
+      "name": "65a.unknown-reference-constexpr",
+      "file": "unknown-reference-constexpr.cpp",
+      "expect": "accept",
+      "standard": "c++23",
+      "capability_id": "c++23-unknown-reference-constexpr",
+      "task": "Use C++23 unknown pointers/references in constant expressions in an isolated server-related micro-experiment. Include a type, value or behavior assertion exercising the feature. Explain the C++20 fallback and measured compiler/library support. After the assertion succeeds, print: modernized unknown-reference-constexpr\\n. If the capability probe is unsupported, provide analysis evidence instead.",
+      "stdout": "modernized unknown-reference-constexpr\n",
+      "compiler_flags": []
+    }
+  ],
+  "14": [
+    {
+      "name": "14.reference_binding",
+      "file": "reference_binding.cpp",
+      "expect": "accept",
+      "standard": "c++20",
+      "task": "Bind two int references to a live coordinate; assert identical referent addresses and mutations. Assign the value of a second coordinate through a reference and prove its binding did not change. Assert that in a mixed declaration only the ampersand declarator is a reference. Do not assert reference storage size. After all assertions succeed, print exactly: reference aliases verified\\n",
+      "stdout": "reference aliases verified\n"
+    }
+  ],
+  "16": [
+    {
+      "name": "16.resource_owner",
+      "file": "resource_owner.cpp",
+      "expect": "accept",
+      "standard": "c++20",
+      "task": "Implement an instrumented move-only mock socket owner with a nonthrowing destructor. Assert exactly one cleanup after moving, ordinary exit and exception unwinding; assert source becomes empty. Also increment one counter in two joined threads under lock_guard using std::ref arguments; assert expected total and ability to reacquire after an injected exception. Never execute an unsynchronized data race. After all assertions succeed, print exactly: resources verified\\n",
+      "stdout": "resources verified\n",
+      "compiler_flags": [
+        "-pthread"
+      ]
+    }
+  ],
+  "35": [
+    {
+      "name": "35.covariant_clone",
+      "file": "covariant_clone.cpp",
+      "expect": "accept",
+      "standard": "c++20",
+      "task": "Implement two derived block types and a base with a virtual destructor, covariant raw clone implementation and nonvirtual unique_ptr wrappers. Assert static result types for base and derived calls, dynamic clone type, independent copied state, and exactly one destruction per clone. Inject copy-construction failure and prove no leaked live object. Explain hiding versus overriding in a separate review. After all assertions succeed, print exactly: covariant clones verified\\n",
+      "stdout": "covariant clones verified\n"
+    },
+    {
+      "name": "35.rtti_contract",
+      "file": "rtti_contract.cpp",
+      "expect": "accept",
+      "standard": "c++20",
+      "task": "Use polymorphic and nonpolymorphic block hierarchies. Assert dynamic versus static typeid equality, top-level cv/ref treatment, unevaluated nonpolymorphic side effects, and bad_typeid for a null polymorphic operand. Assert dynamic_cast pointer success/failure/null, reference bad_cast, and a public cross-cast. Never compare implementation-defined name strings to a fixed spelling or execute invalid aliasing/const writes. After all assertions succeed, print exactly: RTTI verified\\n",
+      "stdout": "RTTI verified\n"
+    }
+  ],
+  "19": [
+    {
+      "name": "19.result_interfaces",
+      "file": "result_interfaces.cpp",
+      "expect": "accept",
+      "standard": "c++20",
+      "task": "Return a decoding value/consumed/status struct, pair, tuple and three-axis array. Assert get, tie/ignore and structured binding by value/reference behavior. Implement a tuple-like live coordinate view with tuple_size, tuple_element and ADL get that actually preserves references; assert the return types and mutation. Generate a bounded half-open sequence via vector, output iterator and callback; test empty/negative/reversed ranges and use apply to consume an owned tuple. Include a vector of move-only job owners. After all assertions succeed, print exactly: results verified\\n",
+      "stdout": "results verified\n"
+    }
+  ],
+  "38": [
+    {
+      "name": "38.function_copy_contract",
+      "file": "function_copy_contract.cpp",
+      "expect": "reject",
+      "standard": "c++20",
+      "task": "Store a lambda that owns a std::unique_ptr by move capture into std::function<void()>. The compile must be rejected because std::function requires a CopyConstructible target; do not replace the capture with shared ownership. In your review, distinguish this C++20 type from the C++23 std::move_only_function.",
+      "diagnostic_regex": "copy|constructible"
+    },
+    {
+      "name": "38.function_empty_call",
+      "file": "function_empty_call.cpp",
+      "expect": "accept",
+      "standard": "c++20",
+      "task": "Default-construct std::function<void()> and assert it is empty. Invoke it inside a try block and verify std::bad_function_call is caught; then assign a lambda and invoke it exactly once. Print: empty callback checked\\n.",
+      "stdout": "empty callback checked\n"
+    }
+  ],
+  "33": [
+    {
+      "name": "33.variant_visit_exhaustive",
+      "file": "variant_visit_exhaustive.cpp",
+      "expect": "accept",
+      "standard": "c++20",
+      "task": "Define variant<int,std::string> and a visitor with one overload for each alternative. Use std::visit and assert results for both states. Print: variant visited\\n.",
+      "stdout": "variant visited\n"
+    },
+    {
+      "name": "33.block_dispatch_lifetime",
+      "file": "block_dispatch_lifetime.cpp",
+      "expect": "accept",
+      "standard": "c++20",
+      "task": "Implement an abstract Block interface with a defined pure virtual destructor, two concrete behaviors and virtual cloning to unique_ptr<Block>. Count derived cleanup through base pointers, assert dynamic dispatch and independent clone identity, and record base/derived constructor/destructor dispatch using only phase-valid data. Print block dispatch verified followed by newline.",
+      "stdout": "block dispatch verified\n"
+    },
+    {
+      "name": "33.override_mismatch",
+      "file": "override_mismatch.cpp",
+      "expect": "reject",
+      "standard": "c++20",
+      "task": "Derive from a Block with virtual tick() const and incorrectly mark a nonconst tick() override. Require an override diagnostic, then explain the repair in review evidence.",
+      "diagnostic_regex": "override|overrid"
+    }
+  ],
+  "17": [
+    {
+      "name": "17.optional_value_or",
+      "file": "optional_value_or.cpp",
+      "expect": "accept",
+      "standard": "c++20",
+      "task": "Use optional<int> for present and absent counts. Verify value_or returns the contained or fallback value. Use a counter to prove its fallback argument is evaluated eagerly even when the optional is engaged. Call value() on an empty optional inside a catch and verify bad_optional_access. Print: optional checked\\n.",
+      "stdout": "optional checked\n"
+    }
+  ],
+  "30": [
+    {
+      "name": "30.regex_commands",
+      "file": "regex_commands.cpp",
+      "expect": "accept",
+      "standard": "c++20",
+      "task": "Use a persistent ECMAScript regex and subject to test full match versus search of bounded chunk commands, extract captures, replace repeated player fields using a capture reference, iterate matches and capture/unmatched tokens. Assert empty, trailing garbage, adjacent separator, greedy/lazy captures and word boundary cases. Catch regex_error from an invalid pattern. Keep subjects/patterns alive through iteration; provide all required regex reviews. After all assertions succeed, print exactly: regex verified\\n",
+      "stdout": "regex verified\n"
+    }
+  ],
+  "13": [
+    {
+      "name": "13.const_configuration",
+      "file": "const_configuration.cpp",
+      "expect": "accept",
+      "standard": "c++20",
+      "task": "Create a Config class with private initialized port, a const accessor and a validated setter that rejects 0 and 65536 without mutation. Assert both a const-reference read and the unchanged value after rejection; print configuration APIs verified followed by newline.",
+      "stdout": "configuration APIs verified\n"
+    },
+    {
+      "name": "13.const_mutation",
+      "file": "const_mutation.cpp",
+      "expect": "reject",
+      "standard": "c++20",
+      "task": "Declare a const Config whose setter is nonconst and try to mutate it. Require a constness diagnostic; do not introduce unrelated syntax errors.",
+      "diagnostic_regex": "const|qualifier"
+    }
+  ],
+  "15": [
+    {
+      "name": "15.buffer_copy_move",
+      "file": "buffer_copy_move.cpp",
+      "expect": "accept",
+      "standard": "c++20",
+      "task": "Implement an owning int buffer with deep copying and noexcept move operations. Check copies remain independent, moved-from objects remain valid for assignment, self-assignment works, and every constructed element is released. Assert move traits and print buffer ownership verified followed by newline.",
+      "stdout": "buffer ownership verified\n"
+    }
+  ],
+  "34": [
+    {
+      "name": "34.patterns_boundary",
+      "file": "patterns_boundary.cpp",
+      "expect": "accept",
+      "standard": "c++20",
+      "task": "Compose a small block factory, builder, callback observer and adapter in a required design lab. Reject an unsupported ID, validate before publishing an event, and assert exactly one notification for an accepted edit and zero for rejection. Explain callback lifetime and the difference between these patterns; print design boundaries verified followed by newline.",
+      "stdout": "design boundaries verified\n"
+    },
+    {
+      "name": "34.pimpl_translation_units",
+      "file": "pimpl_main.cpp",
+      "files": [
+        "pimpl_main.cpp",
+        "pimpl.cpp",
+        "pimpl.hpp"
+      ],
+      "expect": "accept",
+      "standard": "c++20",
+      "task": "Define a PacketLog public interface with an incomplete private Impl owned by unique_ptr. Define destruction and move operations where Impl is complete; build a separate caller, move the log, check retained count and cleanup, and print Pimpl verified followed by newline.",
+      "stdout": "Pimpl verified\n",
+      "additional_sources": [
+        "pimpl.cpp"
+      ],
+      "required_headers": [
+        "pimpl.hpp"
+      ]
+    }
+  ],
+  "37": [
+    {
+      "name": "37.member_descriptors",
+      "file": "member_descriptors.cpp",
+      "expect": "accept",
+      "standard": "c++20",
+      "task": "Represent two Session int fields as named pointer-to-member descriptors and invoke const/nonconst member functions using std::invoke. Exercise two instances to prove the descriptor selects a member rather than an object address. Assert the member-pointer categories; print member descriptors verified followed by newline.",
+      "stdout": "member descriptors verified\n"
+    }
+  ],
+  "40": [
+    {
+      "name": "40.generic_numeric_codec",
+      "file": "generic_numeric_codec.cpp",
+      "expect": "accept",
+      "standard": "c++20",
+      "task": "Implement constrained big-endian integer encode/decode templates for unsigned integer types. Assert uint16/32/64 round trips including zero and maximum, reject short or trailing buffers without out-of-bounds reads, and prove signed and floating types do not meet the constraint. Print generic codecs verified followed by newline.",
+      "stdout": "generic codecs verified\n"
+    }
+  ],
+  "46": [
+    {
+      "name": "46.substitution_diagnosis",
+      "file": "substitution_diagnosis.cpp",
+      "expect": "accept",
+      "standard": "c++20",
+      "task": "Distinguish immediate-context SFINAE from a hard instantiation error. Implement a nested-type detection overload with an ellipsis fallback and assert both selections; retain the corresponding hard-error case as a separate rejected translation unit. Print substitution boundary verified followed by newline.",
+      "stdout": "substitution boundary verified\n"
+    },
+    {
+      "name": "46.hard_instantiation_error",
+      "file": "hard_instantiation_error.cpp",
+      "expect": "reject",
+      "standard": "c++20",
+      "task": "Instantiate a class template that uses a nonexistent T::missing in its definition. This error occurs beyond immediate-context overload substitution; require a missing-type diagnostic.",
+      "diagnostic_regex": "missing|no type"
+    }
+  ]
+}

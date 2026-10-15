@@ -1,0 +1,9 @@
+#include "blocksmith/lab.hpp"
+#include <stdexcept>
+
+// Stage 47: Threads and joining
+// Read the lesson and implement this companion exercise.
+std::string blocksmith::solve(std::string_view input) {
+    (void)input;
+    throw std::logic_error("stage 47 is not implemented");
+}

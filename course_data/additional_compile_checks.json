@@ -1,0 +1,189 @@
+{
+  "14": [
+    {
+      "name": "14.reference_binding",
+      "file": "reference_binding.cpp",
+      "expect": "accept",
+      "standard": "c++20",
+      "task": "Bind two int references to a live coordinate; assert identical referent addresses and mutations. Assign the value of a second coordinate through a reference and prove its binding did not change. Assert that in a mixed declaration only the ampersand declarator is a reference. Do not assert reference storage size. After all assertions succeed, print exactly: reference aliases verified\\n",
+      "stdout": "reference aliases verified\n"
+    }
+  ],
+  "31": [],
+  "16": [
+    {
+      "name": "16.resource_owner",
+      "file": "resource_owner.cpp",
+      "expect": "accept",
+      "standard": "c++20",
+      "task": "Implement an instrumented move-only mock socket owner with a nonthrowing destructor. Assert exactly one cleanup after moving, ordinary exit and exception unwinding; assert source becomes empty. Also increment one counter in two joined threads under lock_guard using std::ref arguments; assert expected total and ability to reacquire after an injected exception. Never execute an unsynchronized data race. After all assertions succeed, print exactly: resources verified\\n",
+      "stdout": "resources verified\n",
+      "compiler_flags": [
+        "-pthread"
+      ]
+    }
+  ],
+  "35": [
+    {
+      "name": "35.covariant_clone",
+      "file": "covariant_clone.cpp",
+      "expect": "accept",
+      "standard": "c++20",
+      "task": "Implement two derived block types and a base with a virtual destructor, covariant raw clone implementation and nonvirtual unique_ptr wrappers. Assert static result types for base and derived calls, dynamic clone type, independent copied state, and exactly one destruction per clone. Inject copy-construction failure and prove no leaked live object. Explain hiding versus overriding in a separate review. After all assertions succeed, print exactly: covariant clones verified\\n",
+      "stdout": "covariant clones verified\n"
+    },
+    {
+      "name": "35.rtti_contract",
+      "file": "rtti_contract.cpp",
+      "expect": "accept",
+      "standard": "c++20",
+      "task": "Use polymorphic and nonpolymorphic block hierarchies. Assert dynamic versus static typeid equality, top-level cv/ref treatment, unevaluated nonpolymorphic side effects, and bad_typeid for a null polymorphic operand. Assert dynamic_cast pointer success/failure/null, reference bad_cast, and a public cross-cast. Never compare implementation-defined name strings to a fixed spelling or execute invalid aliasing/const writes. After all assertions succeed, print exactly: RTTI verified\\n",
+      "stdout": "RTTI verified\n"
+    }
+  ],
+  "19": [
+    {
+      "name": "19.result_interfaces",
+      "file": "result_interfaces.cpp",
+      "expect": "accept",
+      "standard": "c++20",
+      "task": "Return a decoding value/consumed/status struct, pair, tuple and three-axis array. Assert get, tie/ignore and structured binding by value/reference behavior. Implement a tuple-like live coordinate view with tuple_size, tuple_element and ADL get that actually preserves references; assert the return types and mutation. Generate a bounded half-open sequence via vector, output iterator and callback; test empty/negative/reversed ranges and use apply to consume an owned tuple. Include a vector of move-only job owners. After all assertions succeed, print exactly: results verified\\n",
+      "stdout": "results verified\n"
+    }
+  ],
+  "38": [
+    {
+      "name": "38.function_copy_contract",
+      "file": "function_copy_contract.cpp",
+      "expect": "reject",
+      "standard": "c++20",
+      "task": "Store a lambda that owns a std::unique_ptr by move capture into std::function<void()>. The compile must be rejected because std::function requires a CopyConstructible target; do not replace the capture with shared ownership. In your review, distinguish this C++20 type from the C++23 std::move_only_function.",
+      "diagnostic_regex": "copy|constructible"
+    },
+    {
+      "name": "38.function_empty_call",
+      "file": "function_empty_call.cpp",
+      "expect": "accept",
+      "standard": "c++20",
+      "task": "Default-construct std::function<void()> and assert it is empty. Invoke it inside a try block and verify std::bad_function_call is caught; then assign a lambda and invoke it exactly once. Print: empty callback checked\\n.",
+      "stdout": "empty callback checked\n"
+    }
+  ],
+  "43": [
+    {
+      "name": "43.index_sequence_expansion",
+      "file": "index_sequence_expansion.cpp",
+      "expect": "accept",
+      "standard": "c++20",
+      "task": "Include <array>, <cstddef>, <tuple>, <type_traits>, and <utility>. Use std::index_sequence_for and std::tuple_element_t to verify that tuple<int,double,char> expands to the expected element types and three positions in order. Also generate an empty index sequence and verify it produces an empty result. Do not create runtime arrays for compile-time indices. Print: indices expanded\\n.",
+      "stdout": "indices expanded\n"
+    }
+  ],
+  "20a": [
+    {
+      "name": "20a.map_key_const",
+      "file": "map_key_const.cpp",
+      "expect": "reject",
+      "standard": "c++20",
+      "task": "Create a std::map<int,int>, obtain a mutable iterator, and attempt to assign through iterator->first. Compilation must fail because map keys are immutable through iterators. Do not use const_cast.",
+      "diagnostic_regex": "const|read.only|assignment"
+    }
+  ],
+  "33": [
+    {
+      "name": "33.variant_visit_exhaustive",
+      "file": "variant_visit_exhaustive.cpp",
+      "expect": "accept",
+      "standard": "c++20",
+      "task": "Define variant<int,std::string> and a visitor with one overload for each alternative. Use std::visit and assert results for both states. Print: variant visited\\n.",
+      "stdout": "variant visited\n"
+    }
+  ],
+  "39": [
+    {
+      "name": "39.structural_nttp",
+      "file": "structural_nttp.cpp",
+      "expect": "accept",
+      "standard": "c++20",
+      "task": "Define a public structural coordinate type with two int members and a constexpr defaulted comparison. Use one coordinate as a C++20 class-type non-type template argument and static_assert its values. Include a rejected non-structural variant as a separate compile experiment. Print: structural value\\n.",
+      "stdout": "structural value\n"
+    },
+    {
+      "name": "39.trailing_return_lookup",
+      "file": "trailing_return_lookup.cpp",
+      "expect": "accept",
+      "standard": "c++20",
+      "task": "Define a template whose trailing return type names a nested dependent type through its function parameter. Instantiate it and static_assert the exact result type. Add a prefix-auto form where the return expression does not depend on a parameter name and compare readability. Print: dependent return\\n.",
+      "stdout": "dependent return\n"
+    },
+    {
+      "name": "39.non_structural_nttp",
+      "file": "non_structural_nttp.cpp",
+      "expect": "reject",
+      "standard": "c++20",
+      "task": "Define a class with a private non-static data member, then attempt to use an object of that class type as a C++20 non-type template argument. The class is not structural and the instantiation must be rejected for that reason.",
+      "diagnostic_regex": "structural|template argument"
+    }
+  ],
+  "15a": [
+    {
+      "name": "15a.rule_zero_traits",
+      "file": "rule_zero_traits.cpp",
+      "expect": "accept",
+      "standard": "c++20",
+      "task": "Compose a Resource value from std::vector<std::byte> and std::unique_ptr<int> without declaring special members. Use static_assert to show it is move-constructible and not copy-constructible. Add a separate copyable value type using std::string and verify the defaulted value semantics. Print: special members checked\\n.",
+      "stdout": "special members checked\n"
+    }
+  ],
+  "40a": [
+    {
+      "name": "40a.auto_brace_deduction",
+      "file": "auto_brace_deduction.cpp",
+      "expect": "accept",
+      "standard": "c++20",
+      "task": "Use static_assert on decltype(auto_value) for auto auto_value{1} and on decltype(list_value) for auto list_value = {1}. Confirm the former is int and the latter is std::initializer_list<int>. Also test auto bad{1,2} as an expected rejection in a separate source. Print: brace deduction checked\\n.",
+      "stdout": "brace deduction checked\n"
+    },
+    {
+      "name": "40a.auto_brace_multiple",
+      "file": "auto_brace_multiple.cpp",
+      "expect": "reject",
+      "standard": "c++20",
+      "task": "Declare auto values{1,2}; direct-list auto deduction with multiple elements must be rejected. Keep auto values = {1,2}; in a separate accepted example to distinguish initializer_list deduction.",
+      "diagnostic_regex": "deduc|initializer.list|direct.list"
+    }
+  ],
+  "17": [
+    {
+      "name": "17.optional_value_or",
+      "file": "optional_value_or.cpp",
+      "expect": "accept",
+      "standard": "c++20",
+      "task": "Use optional<int> for present and absent counts. Verify value_or returns the contained or fallback value. Use a counter to prove its fallback argument is evaluated eagerly even when the optional is engaged. Call value() on an empty optional inside a catch and verify bad_optional_access. Print: optional checked\\n.",
+      "stdout": "optional checked\n"
+    }
+  ],
+  "48": [
+    {
+      "name": "48.shared_lock_contract",
+      "file": "shared_lock_contract.cpp",
+      "expect": "accept",
+      "standard": "c++20",
+      "task": "Include <mutex> and <shared_mutex>. Protect an integer registry with std::shared_mutex. Read it under std::shared_lock and update it under std::unique_lock. Assert the observed values after sequential operations and avoid timing or fairness assumptions. Print: lock modes checked\\n.",
+      "stdout": "lock modes checked\n",
+      "compiler_flags": [
+        "-pthread"
+      ]
+    }
+  ],
+  "30": [
+    {
+      "name": "30.regex_commands",
+      "file": "regex_commands.cpp",
+      "expect": "accept",
+      "standard": "c++20",
+      "task": "Use a persistent ECMAScript regex and subject to test full match versus search of bounded chunk commands, extract captures, replace repeated player fields using a capture reference, iterate matches and capture/unmatched tokens. Assert empty, trailing garbage, adjacent separator, greedy/lazy captures and word boundary cases. Catch regex_error from an invalid pattern. Keep subjects/patterns alive through iteration; provide all required regex reviews. After all assertions succeed, print exactly: regex verified\\n",
+      "stdout": "regex verified\n"
+    }
+  ]
+}

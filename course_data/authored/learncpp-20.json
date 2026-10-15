@@ -1,0 +1,1005 @@
+{
+  "source": "learncpp",
+  "entries": [
+    {
+      "id": "https://www.learncpp.com/cpp-tutorial/function-pointers/",
+      "objectives": [
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/function-pointers/#objective-001",
+          "concept_id": "learncpp.20.1.001",
+          "description": "Read and compare the exact function-pointer type: parameter types and return type must match, nullptr must be checked before an indirect call, and overloads need an explicit target type.",
+          "teaching_stage": "38",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "38.function_callbacks"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "38.function_callbacks"
+          ],
+          "version": "LearnCpp source objectives qualified for the course C++20 server and Linux target.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_SOURCE_LABS.md",
+          "source_evidence": {
+            "toc_title": "20.1 — Function Pointers",
+            "url": "https://www.learncpp.com/cpp-tutorial/function-pointers/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "ca7c458e7b67121732cc9d04ab304fc7341628eba703f640497746be14e88d33",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete numbered article-body extraction and distilled its distinct concepts and quiz objectives into original server-course work."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/function-pointers/#objective-002",
+          "concept_id": "learncpp.20.1.002",
+          "description": "Build a calculator dispatch table as a typed operation-to-function mapping; validate the operator, return a null/error state for unsupported operations, and call only a matching function signature.",
+          "teaching_stage": "43a",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "43a.chapter20_dispatch"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "43a.chapter20_dispatch"
+          ],
+          "version": "LearnCpp source objectives qualified for the course C++20 server and Linux target.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_SOURCE_LABS.md",
+          "source_evidence": {
+            "toc_title": "20.1 — Function Pointers",
+            "url": "https://www.learncpp.com/cpp-tutorial/function-pointers/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "ca7c458e7b67121732cc9d04ab304fc7341628eba703f640497746be14e88d33",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete numbered article-body extraction and distilled its distinct concepts and quiz objectives into original server-course work."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://www.learncpp.com/cpp-tutorial/the-stack-and-the-heap/",
+      "objectives": [
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/the-stack-and-the-heap/#objective-001",
+          "concept_id": "learncpp.20.2.001",
+          "description": "Explain call-stack frames, parameter/local lifetime, push/pop across nested calls, and why an automatic object’s address cannot escape the object lifetime.",
+          "teaching_stage": "18",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "18.stack_lifetime"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "18.stack_lifetime"
+          ],
+          "version": "LearnCpp source objectives qualified for the course C++20 server and Linux target.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_SOURCE_LABS.md",
+          "source_evidence": {
+            "toc_title": "20.2 — The stack and the heap",
+            "url": "https://www.learncpp.com/cpp-tutorial/the-stack-and-the-heap/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "3d936866766c1f669defaab79096cf1708bdc41e2e6f0ddbf897b3512a2f2820",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete numbered article-body extraction and distilled its distinct concepts and quiz objectives into original server-course work."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/the-stack-and-the-heap/#objective-002",
+          "concept_id": "learncpp.20.2.002",
+          "description": "Compare dynamic allocation with automatic storage and RAII ownership; report stack exhaustion and heap-allocation behavior as implementation/environment concerns rather than portable byte-size guarantees.",
+          "teaching_stage": "16",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "16.raw_new_delete"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "16.raw_new_delete"
+          ],
+          "version": "LearnCpp source objectives qualified for the course C++20 server and Linux target.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_SOURCE_LABS.md",
+          "source_evidence": {
+            "toc_title": "20.2 — The stack and the heap",
+            "url": "https://www.learncpp.com/cpp-tutorial/the-stack-and-the-heap/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "3d936866766c1f669defaab79096cf1708bdc41e2e6f0ddbf897b3512a2f2820",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete numbered article-body extraction and distilled its distinct concepts and quiz objectives into original server-course work."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://www.learncpp.com/cpp-tutorial/recursion/",
+      "objectives": [
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/recursion/#objective-001",
+          "concept_id": "learncpp.20.3.001",
+          "description": "Design a recursive function with an explicit base case and a progress measure that guarantees termination for its documented input domain.",
+          "teaching_stage": "43a",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "43a.recursion_trace"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "43a.recursion_trace"
+          ],
+          "version": "LearnCpp source objectives qualified for the course C++20 server and Linux target.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_SOURCE_LABS.md",
+          "source_evidence": {
+            "toc_title": "20.3 — Recursion",
+            "url": "https://www.learncpp.com/cpp-tutorial/recursion/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "6c3d5ebd1421a3687f4ac87cd2a27a346de5757aced2f79cced8af487e18e06e",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete numbered article-body extraction and distilled its distinct concepts and quiz objectives into original server-course work."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/recursion/#objective-002",
+          "concept_id": "learncpp.20.3.002",
+          "description": "Trace recursive calls and returns as stack frames, and bound recursion depth for untrusted server input.",
+          "teaching_stage": "43a",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "43a.recursion_trace"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "43a.recursion_trace"
+          ],
+          "version": "LearnCpp source objectives qualified for the course C++20 server and Linux target.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_SOURCE_LABS.md",
+          "source_evidence": {
+            "toc_title": "20.3 — Recursion",
+            "url": "https://www.learncpp.com/cpp-tutorial/recursion/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "6c3d5ebd1421a3687f4ac87cd2a27a346de5757aced2f79cced8af487e18e06e",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete numbered article-body extraction and distilled its distinct concepts and quiz objectives into original server-course work."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/recursion/#objective-003",
+          "concept_id": "learncpp.20.3.003",
+          "description": "Compare naive recursive Fibonacci with a memoized version; explain repeated subproblems and when iteration is clearer and safer.",
+          "teaching_stage": "43a",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "43a.recursion_trace"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "43a.recursion_trace"
+          ],
+          "version": "LearnCpp source objectives qualified for the course C++20 server and Linux target.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_SOURCE_LABS.md",
+          "source_evidence": {
+            "toc_title": "20.3 — Recursion",
+            "url": "https://www.learncpp.com/cpp-tutorial/recursion/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "6c3d5ebd1421a3687f4ac87cd2a27a346de5757aced2f79cced8af487e18e06e",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete numbered article-body extraction and distilled its distinct concepts and quiz objectives into original server-course work."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/recursion/#objective-004",
+          "concept_id": "learncpp.20.3.004",
+          "description": "Implement recursive digit-sum or binary-output logic with zero, negative-input and signed-representation cases explicitly defined.",
+          "teaching_stage": "43a",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "43a.recursion_trace"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "43a.recursion_trace"
+          ],
+          "version": "LearnCpp source objectives qualified for the course C++20 server and Linux target.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_SOURCE_LABS.md",
+          "source_evidence": {
+            "toc_title": "20.3 — Recursion",
+            "url": "https://www.learncpp.com/cpp-tutorial/recursion/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "6c3d5ebd1421a3687f4ac87cd2a27a346de5757aced2f79cced8af487e18e06e",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete numbered article-body extraction and distilled its distinct concepts and quiz objectives into original server-course work."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://www.learncpp.com/cpp-tutorial/command-line-arguments/",
+      "objectives": [
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/command-line-arguments/#objective-001",
+          "concept_id": "learncpp.20.4.001",
+          "description": "Use argc/argv with bounds checks, treating argv[0] as the program token and later entries as strings whose conversion must be validated.",
+          "teaching_stage": "04",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "04.argv_contract"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "04.argv_contract"
+          ],
+          "version": "LearnCpp source objectives qualified for the course C++20 server and Linux target.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_SOURCE_LABS.md",
+          "source_evidence": {
+            "toc_title": "20.4 — Command line arguments",
+            "url": "https://www.learncpp.com/cpp-tutorial/command-line-arguments/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "e0d5e6a1ca3bf745a893ca71b726340c46021a62edf42bf3750318b353ff15e8",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete numbered article-body extraction and distilled its distinct concepts and quiz objectives into original server-course work."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/command-line-arguments/#objective-002",
+          "concept_id": "learncpp.20.4.002",
+          "description": "Explain that the operating system or shell performs tokenization and quoting before main; do not assume a portable universal quoting/escaping grammar.",
+          "teaching_stage": "04",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "04.argv_contract"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "04.argv_contract"
+          ],
+          "version": "LearnCpp source objectives qualified for the course C++20 server and Linux target.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_SOURCE_LABS.md",
+          "source_evidence": {
+            "toc_title": "20.4 — Command line arguments",
+            "url": "https://www.learncpp.com/cpp-tutorial/command-line-arguments/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "e0d5e6a1ca3bf745a893ca71b726340c46021a62edf42bf3750318b353ff15e8",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete numbered article-body extraction and distilled its distinct concepts and quiz objectives into original server-course work."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://www.learncpp.com/cpp-tutorial/ellipsis-and-why-to-avoid-them/",
+      "objectives": [
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/ellipsis-and-why-to-avoid-them/#objective-001",
+          "concept_id": "learncpp.20.5.001",
+          "description": "Describe the va_list, va_start, va_arg and va_end protocol and why an ellipsis argument list has no compiler-checked arity or runtime type tags.",
+          "teaching_stage": "43a",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "43a.c_ellipsis"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "43a.c_ellipsis"
+          ],
+          "version": "LearnCpp source objectives qualified for the course C++20 server and Linux target.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_SOURCE_LABS.md",
+          "source_evidence": {
+            "toc_title": "20.5 — Ellipsis (and why to avoid them)",
+            "url": "https://www.learncpp.com/cpp-tutorial/ellipsis-and-why-to-avoid-them/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "98fd04277565ae6dbe5f83825b0ef6e153ffbc78c3518b6476880f9cb5182e98",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete numbered article-body extraction and distilled its distinct concepts and quiz objectives into original server-course work."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/ellipsis-and-why-to-avoid-them/#objective-002",
+          "concept_id": "learncpp.20.5.002",
+          "description": "Explain default argument promotions and the undefined behavior caused by requesting a va_arg type incompatible with the promoted actual argument type.",
+          "teaching_stage": "43a",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "43a.c_ellipsis"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "43a.c_ellipsis"
+          ],
+          "version": "LearnCpp source objectives qualified for the course C++20 server and Linux target.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_SOURCE_LABS.md",
+          "source_evidence": {
+            "toc_title": "20.5 — Ellipsis (and why to avoid them)",
+            "url": "https://www.learncpp.com/cpp-tutorial/ellipsis-and-why-to-avoid-them/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "98fd04277565ae6dbe5f83825b0ef6e153ffbc78c3518b6476880f9cb5182e98",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete numbered article-body extraction and distilled its distinct concepts and quiz objectives into original server-course work."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/ellipsis-and-why-to-avoid-them/#objective-003",
+          "concept_id": "learncpp.20.5.003",
+          "description": "Compare count, sentinel and decoder-string conventions for C varargs, then replace the interface with a typed parameter pack or a fixed typed overload.",
+          "teaching_stage": "43a",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "43a.c_ellipsis"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "43a.c_ellipsis"
+          ],
+          "version": "LearnCpp source objectives qualified for the course C++20 server and Linux target.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_SOURCE_LABS.md",
+          "source_evidence": {
+            "toc_title": "20.5 — Ellipsis (and why to avoid them)",
+            "url": "https://www.learncpp.com/cpp-tutorial/ellipsis-and-why-to-avoid-them/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "98fd04277565ae6dbe5f83825b0ef6e153ffbc78c3518b6476880f9cb5182e98",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete numbered article-body extraction and distilled its distinct concepts and quiz objectives into original server-course work."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://www.learncpp.com/cpp-tutorial/introduction-to-lambdas-anonymous-functions/",
+      "objectives": [
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/introduction-to-lambdas-anonymous-functions/#objective-001",
+          "concept_id": "learncpp.20.6.001",
+          "description": "Read a lambda expression as capture clause, parameter list, optional return type and body; create a short local predicate for a standard algorithm.",
+          "teaching_stage": "41",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "41.lambda_algorithms"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "41.lambda_algorithms"
+          ],
+          "version": "LearnCpp source objectives qualified for the course C++20 server and Linux target.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_SOURCE_LABS.md",
+          "source_evidence": {
+            "toc_title": "20.6 — Introduction to lambdas (anonymous functions)",
+            "url": "https://www.learncpp.com/cpp-tutorial/introduction-to-lambdas-anonymous-functions/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "ebad36ace4872aed3cbedf2e03e36bc5a71252fe39b1a4fae41ed8dab990b21c",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete numbered article-body extraction and distilled its distinct concepts and quiz objectives into original server-course work."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/introduction-to-lambdas-anonymous-functions/#objective-002",
+          "concept_id": "learncpp.20.6.002",
+          "description": "Distinguish a lambda closure object from a function pointer; only a captureless lambda can convert to a matching function pointer.",
+          "teaching_stage": "41",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "41.lambda_algorithms"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "41.lambda_algorithms"
+          ],
+          "version": "LearnCpp source objectives qualified for the course C++20 server and Linux target.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_SOURCE_LABS.md",
+          "source_evidence": {
+            "toc_title": "20.6 — Introduction to lambdas (anonymous functions)",
+            "url": "https://www.learncpp.com/cpp-tutorial/introduction-to-lambdas-anonymous-functions/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "ebad36ace4872aed3cbedf2e03e36bc5a71252fe39b1a4fae41ed8dab990b21c",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete numbered article-body extraction and distilled its distinct concepts and quiz objectives into original server-course work."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/introduction-to-lambdas-anonymous-functions/#objective-003",
+          "concept_id": "learncpp.20.6.003",
+          "description": "Compare callable passing through a function template, abbreviated function template, function pointer, and type-erased callable wrapper; state which forms admit captures.",
+          "teaching_stage": "38",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "38.function_callbacks"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "38.function_callbacks"
+          ],
+          "version": "LearnCpp source objectives qualified for the course C++20 server and Linux target.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_SOURCE_LABS.md",
+          "source_evidence": {
+            "toc_title": "20.6 — Introduction to lambdas (anonymous functions)",
+            "url": "https://www.learncpp.com/cpp-tutorial/introduction-to-lambdas-anonymous-functions/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "ebad36ace4872aed3cbedf2e03e36bc5a71252fe39b1a4fae41ed8dab990b21c",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete numbered article-body extraction and distilled its distinct concepts and quiz objectives into original server-course work."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/introduction-to-lambdas-anonymous-functions/#objective-004",
+          "concept_id": "learncpp.20.6.004",
+          "description": "Use a generic lambda and an explicit return type when branches would otherwise deduce incompatible return types; recognize each specialization of a generic lambda as a distinct call-operator specialization.",
+          "teaching_stage": "41",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "41.lambda_algorithms"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "41.lambda_algorithms"
+          ],
+          "version": "LearnCpp source objectives qualified for the course C++20 server and Linux target.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_SOURCE_LABS.md",
+          "source_evidence": {
+            "toc_title": "20.6 — Introduction to lambdas (anonymous functions)",
+            "url": "https://www.learncpp.com/cpp-tutorial/introduction-to-lambdas-anonymous-functions/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "ebad36ace4872aed3cbedf2e03e36bc5a71252fe39b1a4fae41ed8dab990b21c",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete numbered article-body extraction and distilled its distinct concepts and quiz objectives into original server-course work."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/introduction-to-lambdas-anonymous-functions/#objective-005",
+          "concept_id": "learncpp.20.6.005",
+          "description": "Compare a named library function object such as std::greater with an equivalent predicate and keep ordering strict and deterministic.",
+          "teaching_stage": "41",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "41.lambda_algorithms"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "41.lambda_algorithms"
+          ],
+          "version": "LearnCpp source objectives qualified for the course C++20 server and Linux target.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_SOURCE_LABS.md",
+          "source_evidence": {
+            "toc_title": "20.6 — Introduction to lambdas (anonymous functions)",
+            "url": "https://www.learncpp.com/cpp-tutorial/introduction-to-lambdas-anonymous-functions/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "ebad36ace4872aed3cbedf2e03e36bc5a71252fe39b1a4fae41ed8dab990b21c",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete numbered article-body extraction and distilled its distinct concepts and quiz objectives into original server-course work."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://www.learncpp.com/cpp-tutorial/lambda-captures/",
+      "objectives": [
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/lambda-captures/#objective-001",
+          "concept_id": "learncpp.20.7.001",
+          "description": "Distinguish captured copies from references to outer objects; a value capture stores closure state and does not observe later changes to the original.",
+          "teaching_stage": "44",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "44.capture_lifetime"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "44.capture_lifetime"
+          ],
+          "version": "LearnCpp source objectives qualified for the course C++20 server and Linux target.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_SOURCE_LABS.md",
+          "source_evidence": {
+            "toc_title": "20.7 — Lambda captures",
+            "url": "https://www.learncpp.com/cpp-tutorial/lambda-captures/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "4e78922a3a02571307931c9bdb718033c107af2669e774ef1bec9a26e560c52d",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete numbered article-body extraction and distilled its distinct concepts and quiz objectives into original server-course work."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/lambda-captures/#objective-002",
+          "concept_id": "learncpp.20.7.002",
+          "description": "Explain mutable closure state across repeated calls and how copying a stateful closure creates an independent copy of its state.",
+          "teaching_stage": "44",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "44.capture_lifetime"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "44.capture_lifetime"
+          ],
+          "version": "LearnCpp source objectives qualified for the course C++20 server and Linux target.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_SOURCE_LABS.md",
+          "source_evidence": {
+            "toc_title": "20.7 — Lambda captures",
+            "url": "https://www.learncpp.com/cpp-tutorial/lambda-captures/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "4e78922a3a02571307931c9bdb718033c107af2669e774ef1bec9a26e560c52d",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete numbered article-body extraction and distilled its distinct concepts and quiz objectives into original server-course work."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/lambda-captures/#objective-003",
+          "concept_id": "learncpp.20.7.003",
+          "description": "Choose explicit value/reference captures, init-captures, or a default capture policy and ensure every borrowed referent outlives deferred execution.",
+          "teaching_stage": "44",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "44.capture_lifetime"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "44.capture_lifetime"
+          ],
+          "version": "LearnCpp source objectives qualified for the course C++20 server and Linux target.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_SOURCE_LABS.md",
+          "source_evidence": {
+            "toc_title": "20.7 — Lambda captures",
+            "url": "https://www.learncpp.com/cpp-tutorial/lambda-captures/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "4e78922a3a02571307931c9bdb718033c107af2669e774ef1bec9a26e560c52d",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete numbered article-body extraction and distilled its distinct concepts and quiz objectives into original server-course work."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/lambda-captures/#objective-004",
+          "concept_id": "learncpp.20.7.004",
+          "description": "Use std::ref only when a callable must refer to the original closure object; otherwise pass it by reference where lifetime permits and avoid accidental copies.",
+          "teaching_stage": "44",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "44.capture_lifetime"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "44.capture_lifetime"
+          ],
+          "version": "LearnCpp source objectives qualified for the course C++20 server and Linux target.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_SOURCE_LABS.md",
+          "source_evidence": {
+            "toc_title": "20.7 — Lambda captures",
+            "url": "https://www.learncpp.com/cpp-tutorial/lambda-captures/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "4e78922a3a02571307931c9bdb718033c107af2669e774ef1bec9a26e560c52d",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete numbered article-body extraction and distilled its distinct concepts and quiz objectives into original server-course work."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://www.learncpp.com/cpp-tutorial/chapter-20-summary-and-quiz/",
+      "objectives": [
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/chapter-20-summary-and-quiz/#objective-001",
+          "concept_id": "learncpp.20.x.001",
+          "description": "Write function declarations with appropriate value/reference and const contracts for a maximum function, an in/out swap, and an array result interface.",
+          "teaching_stage": "02",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "02.function_interfaces"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "02.function_interfaces"
+          ],
+          "version": "LearnCpp source objectives qualified for the course C++20 server and Linux target.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_SOURCE_LABS.md",
+          "source_evidence": {
+            "toc_title": "20.x — Chapter 20 summary and quiz",
+            "url": "https://www.learncpp.com/cpp-tutorial/chapter-20-summary-and-quiz/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "aa2dfed7cb1e58307ebc681c811f669bda9cf3e8bbf4627bc5dfa130d0b8bb92",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete numbered article-body extraction and distilled its distinct concepts and quiz objectives into original server-course work."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/chapter-20-summary-and-quiz/#objective-002",
+          "concept_id": "learncpp.20.x.002",
+          "description": "Diagnose returning a reference to a local object and repair the API by returning a value or referencing an object with a guaranteed longer lifetime.",
+          "teaching_stage": "18",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "18.quiz_dangling_reference"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "18.quiz_dangling_reference"
+          ],
+          "version": "LearnCpp source objectives qualified for the course C++20 server and Linux target.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_SOURCE_LABS.md",
+          "source_evidence": {
+            "toc_title": "20.x — Chapter 20 summary and quiz",
+            "url": "https://www.learncpp.com/cpp-tutorial/chapter-20-summary-and-quiz/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "aa2dfed7cb1e58307ebc681c811f669bda9cf3e8bbf4627bc5dfa130d0b8bb92",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete numbered article-body extraction and distilled its distinct concepts and quiz objectives into original server-course work."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/chapter-20-summary-and-quiz/#objective-003",
+          "concept_id": "learncpp.20.x.003",
+          "description": "Diagnose duplicate function signatures that differ only by return type; preserve valid overloading only when parameter lists distinguish the overloads.",
+          "teaching_stage": "03",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "03.quiz_overload_collision"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "03.quiz_overload_collision"
+          ],
+          "version": "LearnCpp source objectives qualified for the course C++20 server and Linux target.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_SOURCE_LABS.md",
+          "source_evidence": {
+            "toc_title": "20.x — Chapter 20 summary and quiz",
+            "url": "https://www.learncpp.com/cpp-tutorial/chapter-20-summary-and-quiz/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "aa2dfed7cb1e58307ebc681c811f669bda9cf3e8bbf4627bc5dfa130d0b8bb92",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete numbered article-body extraction and distilled its distinct concepts and quiz objectives into original server-course work."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/chapter-20-summary-and-quiz/#objective-004",
+          "concept_id": "learncpp.20.x.004",
+          "description": "Check division-by-zero and result-domain boundaries; state why return type is not part of overload identity.",
+          "teaching_stage": "17",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "17.quiz_division_boundary"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "17.quiz_division_boundary"
+          ],
+          "version": "LearnCpp source objectives qualified for the course C++20 server and Linux target.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_SOURCE_LABS.md",
+          "source_evidence": {
+            "toc_title": "20.x — Chapter 20 summary and quiz",
+            "url": "https://www.learncpp.com/cpp-tutorial/chapter-20-summary-and-quiz/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "aa2dfed7cb1e58307ebc681c811f669bda9cf3e8bbf4627bc5dfa130d0b8bb92",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete numbered article-body extraction and distilled its distinct concepts and quiz objectives into original server-course work."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/chapter-20-summary-and-quiz/#objective-005",
+          "concept_id": "learncpp.20.x.005",
+          "description": "Diagnose an automatic array that exceeds practical stack limits on a target, and compare bounded automatic storage with RAII-managed dynamic storage.",
+          "teaching_stage": "18",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "18.stack_lifetime"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "18.stack_lifetime"
+          ],
+          "version": "LearnCpp source objectives qualified for the course C++20 server and Linux target.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_SOURCE_LABS.md",
+          "source_evidence": {
+            "toc_title": "20.x — Chapter 20 summary and quiz",
+            "url": "https://www.learncpp.com/cpp-tutorial/chapter-20-summary-and-quiz/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "aa2dfed7cb1e58307ebc681c811f669bda9cf3e8bbf4627bc5dfa130d0b8bb92",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete numbered article-body extraction and distilled its distinct concepts and quiz objectives into original server-course work."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/chapter-20-summary-and-quiz/#objective-006",
+          "concept_id": "learncpp.20.x.006",
+          "description": "Check argc before indexing argv, and parse numeric strings through a checked conversion routine that rejects trailing or malformed input.",
+          "teaching_stage": "04",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "04.argv_contract"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "04.argv_contract"
+          ],
+          "version": "LearnCpp source objectives qualified for the course C++20 server and Linux target.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_SOURCE_LABS.md",
+          "source_evidence": {
+            "toc_title": "20.x — Chapter 20 summary and quiz",
+            "url": "https://www.learncpp.com/cpp-tutorial/chapter-20-summary-and-quiz/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "aa2dfed7cb1e58307ebc681c811f669bda9cf3e8bbf4627bc5dfa130d0b8bb92",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete numbered article-body extraction and distilled its distinct concepts and quiz objectives into original server-course work."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/chapter-20-summary-and-quiz/#objective-007",
+          "concept_id": "learncpp.20.x.007",
+          "description": "Implement iterative binary search over a sorted range with a shrinking interval invariant and safe midpoint calculation.",
+          "teaching_stage": "32",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "32.binary_search"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "32.binary_search"
+          ],
+          "version": "LearnCpp source objectives qualified for the course C++20 server and Linux target.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_SOURCE_LABS.md",
+          "source_evidence": {
+            "toc_title": "20.x — Chapter 20 summary and quiz",
+            "url": "https://www.learncpp.com/cpp-tutorial/chapter-20-summary-and-quiz/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "aa2dfed7cb1e58307ebc681c811f669bda9cf3e8bbf4627bc5dfa130d0b8bb92",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete numbered article-body extraction and distilled its distinct concepts and quiz objectives into original server-course work."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/chapter-20-summary-and-quiz/#objective-008",
+          "concept_id": "learncpp.20.x.008",
+          "description": "Implement recursive binary search with the same sorted-input precondition and explicit not-found base case; compare stack use with the iterative form.",
+          "teaching_stage": "32",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "32.binary_search"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "32.binary_search"
+          ],
+          "version": "LearnCpp source objectives qualified for the course C++20 server and Linux target.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_SOURCE_LABS.md",
+          "source_evidence": {
+            "toc_title": "20.x — Chapter 20 summary and quiz",
+            "url": "https://www.learncpp.com/cpp-tutorial/chapter-20-summary-and-quiz/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "aa2dfed7cb1e58307ebc681c811f669bda9cf3e8bbf4627bc5dfa130d0b8bb92",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete numbered article-body extraction and distilled its distinct concepts and quiz objectives into original server-course work."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

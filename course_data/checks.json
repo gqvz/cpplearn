@@ -1,0 +1,1407 @@
+{
+  "01": [
+    {
+      "name": "01.case1",
+      "input": "",
+      "expected": "host=127.0.0.1 port=25565 players=2"
+    },
+    {
+      "name": "01.case2",
+      "input": "port=25570\nplayers=4",
+      "expected": "host=127.0.0.1 port=25570 players=4"
+    },
+    {
+      "name": "01.case3",
+      "input": "port=0",
+      "expected": "error"
+    }
+  ],
+  "02": [
+    {
+      "name": "02.case1",
+      "input": "undefined encode\nduplicate decode\nundefined encode",
+      "expected": "undefined:encode;duplicate:decode"
+    },
+    {
+      "name": "02.case2",
+      "input": "",
+      "expected": "undefined:-;duplicate:-"
+    },
+    {
+      "name": "02.case3",
+      "input": "duplicate x\nduplicate a",
+      "expected": "undefined:-;duplicate:a,x"
+    }
+  ],
+  "03": [
+    {
+      "name": "03.case1",
+      "input": "local=7 inner=4 outer=2 name=x",
+      "expected": "7"
+    },
+    {
+      "name": "03.case2",
+      "input": "local= inner=4 outer=2 name=x",
+      "expected": ""
+    },
+    {
+      "name": "03.case3",
+      "input": "inner=4 outer=2 name=x",
+      "expected": "4"
+    }
+  ],
+  "04": [
+    {
+      "name": "04.case1",
+      "input": "--port 25570 --players 5",
+      "expected": "host=127.0.0.1 port=25570 players=5"
+    },
+    {
+      "name": "04.case2",
+      "input": "--host localhost",
+      "expected": "host=localhost port=25565 players=2"
+    },
+    {
+      "name": "04.case3",
+      "input": "--port nope",
+      "expected": "error"
+    }
+  ],
+  "05": [
+    {
+      "name": "05.case1",
+      "input": "a,b,a,c,b",
+      "expected": "a,b,c"
+    },
+    {
+      "name": "05.case2",
+      "input": "",
+      "expected": ""
+    },
+    {
+      "name": "05.case3",
+      "input": "vector,string,vector",
+      "expected": "vector,string"
+    }
+  ],
+  "06": [
+    {
+      "name": "06.case1",
+      "input": "pass fail pass",
+      "expected": "passed=2 failed=1"
+    },
+    {
+      "name": "06.case2",
+      "input": "",
+      "expected": "passed=0 failed=0"
+    },
+    {
+      "name": "06.case3",
+      "input": "pass maybe",
+      "expected": "error"
+    }
+  ],
+  "06a": [
+    {
+      "name": "06a.case1",
+      "input": "0 -4 17",
+      "expected": "0,-4,17"
+    },
+    {
+      "name": "06a.case2",
+      "input": "2147483647 -2147483648",
+      "expected": "2147483647,-2147483648"
+    },
+    {
+      "name": "06a.case3",
+      "input": "2147483648",
+      "expected": "error"
+    }
+  ],
+  "06b": [
+    {
+      "name": "06b.case1",
+      "input": "8 10 3 4",
+      "expected": "statements=80% branches=75%"
+    },
+    {
+      "name": "06b.case2",
+      "input": "0 0 0 0",
+      "expected": "statements=100% branches=100%"
+    },
+    {
+      "name": "06b.case3",
+      "input": "3 2 0 1",
+      "expected": "error"
+    },
+    {
+      "name": "06b.max_counts",
+      "input": "18446744073709551615 18446744073709551615 9223372036854775807 18446744073709551615",
+      "expected": "statements=100% branches=50%"
+    }
+  ],
+  "07": [
+    {
+      "name": "07.case1",
+      "input": "0 1 -1",
+      "expected": "00000000,00000001,ffffffff"
+    },
+    {
+      "name": "07.case2",
+      "input": "2147483647 -2147483648",
+      "expected": "7fffffff,80000000"
+    },
+    {
+      "name": "07.case3",
+      "input": "2147483648",
+      "expected": "error"
+    }
+  ],
+  "07a": [
+    {
+      "name": "07a.case1",
+      "input": "-1 0 4 4 9 -2",
+      "expected": "< = >"
+    },
+    {
+      "name": "07a.case2",
+      "input": "9223372036854775807 -9223372036854775808",
+      "expected": ">"
+    },
+    {
+      "name": "07a.case3",
+      "input": "1",
+      "expected": "error"
+    }
+  ],
+  "08": [
+    {
+      "name": "08.case1",
+      "input": "hello",
+      "expected": "bytes=5 scalars=5"
+    },
+    {
+      "name": "08.case2",
+      "input": "snowman: \u2603",
+      "expected": "bytes=12 scalars=10"
+    },
+    {
+      "name": "08.case3",
+      "input": "",
+      "expected": "bytes=0 scalars=0"
+    }
+  ],
+  "09": [
+    {
+      "name": "09.case1",
+      "input": "1,127,128",
+      "expected": "frames=3 bytes=260"
+    },
+    {
+      "name": "09.case2",
+      "input": "",
+      "expected": "frames=0 bytes=0"
+    },
+    {
+      "name": "09.case3",
+      "input": "0",
+      "expected": "error"
+    }
+  ],
+  "10": [
+    {
+      "name": "10.case1",
+      "input": "data retry eof",
+      "expected": "continue continue disconnect"
+    },
+    {
+      "name": "10.case2",
+      "input": "error",
+      "expected": "fatal"
+    },
+    {
+      "name": "10.case3",
+      "input": "",
+      "expected": ""
+    }
+  ],
+  "11": [
+    {
+      "name": "11.case1",
+      "input": "handshake status",
+      "expected": "status"
+    },
+    {
+      "name": "11.case2",
+      "input": "handshake login",
+      "expected": "login"
+    },
+    {
+      "name": "11.case3",
+      "input": "status",
+      "expected": "error"
+    }
+  ],
+  "12": [
+    {
+      "name": "12.case1",
+      "input": "0",
+      "expected": "0"
+    },
+    {
+      "name": "12.case2",
+      "input": "-1",
+      "expected": "-1"
+    },
+    {
+      "name": "12.case3",
+      "input": "9223372036854775808",
+      "expected": "error"
+    }
+  ],
+  "13": [
+    {
+      "name": "13.case1",
+      "input": "1 4 2 8 5",
+      "expected": "2"
+    },
+    {
+      "name": "13.case2",
+      "input": "3 7 1 7 7",
+      "expected": "3,1"
+    },
+    {
+      "name": "13.case3",
+      "input": "1 2",
+      "expected": "error"
+    }
+  ],
+  "14": [
+    {
+      "name": "14.case1",
+      "input": "10 4 6",
+      "expected": "valid"
+    },
+    {
+      "name": "14.case2",
+      "input": "10 10 0",
+      "expected": "valid"
+    },
+    {
+      "name": "14.case3",
+      "input": "10 9 2",
+      "expected": "invalid"
+    }
+  ],
+  "14a": [
+    {
+      "name": "14a.case1",
+      "input": "borrow use invalidate use",
+      "expected": "ok dangling"
+    },
+    {
+      "name": "14a.case2",
+      "input": "use",
+      "expected": "dangling"
+    },
+    {
+      "name": "14a.case3",
+      "input": "borrow borrow use",
+      "expected": "ok"
+    }
+  ],
+  "15": [
+    {
+      "name": "15.case1",
+      "input": "make a move a b",
+      "expected": "b"
+    },
+    {
+      "name": "15.case2",
+      "input": "make a copy a b",
+      "expected": "a,b"
+    },
+    {
+      "name": "15.case3",
+      "input": "make a a",
+      "expected": "error"
+    }
+  ],
+  "15a": [
+    {
+      "name": "15a.case1",
+      "input": "0 1 1 1",
+      "expected": "copy move"
+    },
+    {
+      "name": "15a.case2",
+      "input": "0 0",
+      "expected": "move"
+    },
+    {
+      "name": "15a.case3",
+      "input": "2 1",
+      "expected": "error"
+    }
+  ],
+  "16": [
+    {
+      "name": "16.case1",
+      "input": "strong+ weak+ strong-",
+      "expected": "strong=0 weak=1"
+    },
+    {
+      "name": "16.case2",
+      "input": "strong+ strong-",
+      "expected": "strong=0 weak=0"
+    },
+    {
+      "name": "16.case3",
+      "input": "strong-",
+      "expected": "error"
+    }
+  ],
+  "17": [
+    {
+      "name": "17.case1",
+      "input": "truncated oversized system",
+      "expected": "bad-packet too-large io-error"
+    },
+    {
+      "name": "17.case2",
+      "input": "unsupported",
+      "expected": "unsupported"
+    },
+    {
+      "name": "17.case3",
+      "input": "other",
+      "expected": "error"
+    }
+  ],
+  "18": [
+    {
+      "name": "18.case1",
+      "input": "create use release use",
+      "expected": "ok use-after-release"
+    },
+    {
+      "name": "18.case2",
+      "input": "use",
+      "expected": "use-after-release"
+    },
+    {
+      "name": "18.case3",
+      "input": "create release",
+      "expected": ""
+    }
+  ],
+  "19": [
+    {
+      "name": "19.case1",
+      "input": "-1 0 -16 17",
+      "expected": "-1 15 0 0;-1 0 1 1"
+    },
+    {
+      "name": "19.case2",
+      "input": "0 0",
+      "expected": "0 0 0 0"
+    },
+    {
+      "name": "19.case3",
+      "input": "1",
+      "expected": "error"
+    }
+  ],
+  "20": [
+    {
+      "name": "20.case1",
+      "input": "0 0 0 15 15 15",
+      "expected": "0 4095"
+    },
+    {
+      "name": "20.case2",
+      "input": "1 2 3",
+      "expected": "561"
+    },
+    {
+      "name": "20.case3",
+      "input": "16 0 0",
+      "expected": "error"
+    }
+  ],
+  "20a": [
+    {
+      "name": "20a.case1",
+      "input": "3 4 2",
+      "expected": "reallocations=1"
+    },
+    {
+      "name": "20a.case2",
+      "input": "0 0 3",
+      "expected": "reallocations=3"
+    },
+    {
+      "name": "20a.case3",
+      "input": "5 4 0",
+      "expected": "error"
+    },
+    {
+      "name": "20a.size_overflow",
+      "input": "9223372036854775807 9223372036854775807 1",
+      "expected": "error"
+    }
+  ],
+  "22": [
+    {
+      "name": "22.case1",
+      "input": "1 0 0",
+      "expected": "31"
+    },
+    {
+      "name": "22.case2",
+      "input": "-1 0 0",
+      "expected": "225"
+    },
+    {
+      "name": "22.case3",
+      "input": "1 2 3",
+      "expected": "104"
+    }
+  ],
+  "23": [
+    {
+      "name": "23.case1",
+      "input": "open open close close",
+      "expected": "2"
+    },
+    {
+      "name": "23.case2",
+      "input": "",
+      "expected": "0"
+    },
+    {
+      "name": "23.case3",
+      "input": "close",
+      "expected": "error"
+    }
+  ],
+  "24": [
+    {
+      "name": "24.case1",
+      "input": "0,2,15",
+      "expected": "8005"
+    },
+    {
+      "name": "24.case2",
+      "input": "",
+      "expected": "0000"
+    },
+    {
+      "name": "24.case3",
+      "input": "16",
+      "expected": "error"
+    }
+  ],
+  "25": [
+    {
+      "name": "25.case1",
+      "input": "login join position chunk",
+      "expected": "ready"
+    },
+    {
+      "name": "25.case2",
+      "input": "login join chunk",
+      "expected": "error"
+    },
+    {
+      "name": "25.case3",
+      "input": "login join position",
+      "expected": "error"
+    }
+  ],
+  "26": [
+    {
+      "name": "26.case1",
+      "input": "0 0 1 0",
+      "expected": "added=9 removed=9"
+    },
+    {
+      "name": "26.case2",
+      "input": "0 0 0 0",
+      "expected": "added=0 removed=0"
+    },
+    {
+      "name": "26.case3",
+      "input": "0 0 20 20",
+      "expected": "added=81 removed=81"
+    },
+    {
+      "name": "26.wide_coordinate_delta",
+      "input": "2147483647 0 -2147483648 0",
+      "expected": "added=81 removed=81"
+    }
+  ],
+  "27": [
+    {
+      "name": "27.case1",
+      "input": "10 2",
+      "expected": "12"
+    },
+    {
+      "name": "27.case2",
+      "input": "-2 *",
+      "expected": "-2"
+    },
+    {
+      "name": "27.case3",
+      "input": "2147483647 1",
+      "expected": "error"
+    }
+  ],
+  "28": [
+    {
+      "name": "28.case1",
+      "input": "join 4 join 2 update 4",
+      "expected": "2,4"
+    },
+    {
+      "name": "28.case2",
+      "input": "join 1 leave 1",
+      "expected": ""
+    },
+    {
+      "name": "28.case3",
+      "input": "update 7",
+      "expected": "error"
+    }
+  ],
+  "29": [
+    {
+      "name": "29.case1",
+      "input": "set 0 1 0 stone set 0 1 0 dirt count",
+      "expected": "1"
+    },
+    {
+      "name": "29.case2",
+      "input": "set 0 0 0 air count",
+      "expected": "0"
+    },
+    {
+      "name": "29.case3",
+      "input": "set 1 2 count",
+      "expected": "error"
+    }
+  ],
+  "30": [
+    {
+      "name": "30.case1",
+      "input": "hello\n/help\n /list",
+      "expected": "chat=1 command=2"
+    },
+    {
+      "name": "30.case2",
+      "input": "",
+      "expected": "chat=0 command=0"
+    },
+    {
+      "name": "30.case3",
+      "input": "   \n/seed",
+      "expected": "chat=0 command=1"
+    }
+  ],
+  "31": [
+    {
+      "name": "31.case1",
+      "input": "1 12 44 44",
+      "expected": "valid"
+    },
+    {
+      "name": "31.case2",
+      "input": "2 12 44 44",
+      "expected": "error"
+    },
+    {
+      "name": "31.case3",
+      "input": "1 4 8 7",
+      "expected": "error"
+    }
+  ],
+  "32": [
+    {
+      "name": "32.case1",
+      "input": "1 4 5 4",
+      "expected": "2"
+    },
+    {
+      "name": "32.case2",
+      "input": "5",
+      "expected": "0"
+    },
+    {
+      "name": "32.case3",
+      "input": "1 2 3 x",
+      "expected": "error"
+    }
+  ],
+  "32a": [
+    {
+      "name": "32a.case1",
+      "input": "4 1 4 -2",
+      "expected": "-2 1 4 4"
+    },
+    {
+      "name": "32a.case2",
+      "input": "",
+      "expected": ""
+    },
+    {
+      "name": "32a.case3",
+      "input": "7",
+      "expected": "7"
+    },
+    {
+      "name": "32a.ties",
+      "input": "4 4 4 1 4",
+      "expected": "1 4 4 4 4"
+    }
+  ],
+  "32b": [
+    {
+      "name": "32b.case1",
+      "input": "composition aggregation association dependency",
+      "expected": "owns-part borrows-shared references uses-temporarily"
+    },
+    {
+      "name": "32b.case2",
+      "input": "dependency",
+      "expected": "uses-temporarily"
+    },
+    {
+      "name": "32b.case3",
+      "input": "inheritance",
+      "expected": "error"
+    }
+  ],
+  "33": [
+    {
+      "name": "33.case1",
+      "input": "air,stone,dirt",
+      "expected": "0,1,2"
+    },
+    {
+      "name": "33.case2",
+      "input": "glass",
+      "expected": "3"
+    },
+    {
+      "name": "33.case3",
+      "input": "sand",
+      "expected": "error"
+    }
+  ],
+  "34": [
+    {
+      "name": "34.case1",
+      "input": "subscribe 2 emit unsubscribe 2 emit",
+      "expected": "2;"
+    },
+    {
+      "name": "34.case2",
+      "input": "emit emit",
+      "expected": ";"
+    },
+    {
+      "name": "34.case3",
+      "input": "subscribe 1 subscribe 1",
+      "expected": "error"
+    }
+  ],
+  "35": [
+    {
+      "name": "35.case1",
+      "input": "make stone 1 clone 1 2",
+      "expected": "1,2"
+    },
+    {
+      "name": "35.case2",
+      "input": "make dirt 1 drop 1",
+      "expected": ""
+    },
+    {
+      "name": "35.case3",
+      "input": "clone 9 2",
+      "expected": "error"
+    }
+  ],
+  "36": [
+    {
+      "name": "36.case1",
+      "input": "1 2 3 4",
+      "expected": "4 6"
+    },
+    {
+      "name": "36.case2",
+      "input": "-2 8 2 -3",
+      "expected": "0 5"
+    },
+    {
+      "name": "36.case3",
+      "input": "2147483647 0 1 0",
+      "expected": "error"
+    }
+  ],
+  "36a": [
+    {
+      "name": "36a.case1",
+      "input": "4 3",
+      "expected": "4 5 6"
+    },
+    {
+      "name": "36a.case2",
+      "input": "0 0",
+      "expected": ""
+    },
+    {
+      "name": "36a.case3",
+      "input": "2147483647 1",
+      "expected": "error"
+    }
+  ],
+  "37": [
+    {
+      "name": "37.case1",
+      "input": "1 2 4",
+      "expected": "7"
+    },
+    {
+      "name": "37.case2",
+      "input": "8 8",
+      "expected": "16"
+    },
+    {
+      "name": "37.case3",
+      "input": "3",
+      "expected": "error"
+    }
+  ],
+  "38": [
+    {
+      "name": "38.case1",
+      "input": "save,load,chat",
+      "expected": "save,load,chat"
+    },
+    {
+      "name": "38.case2",
+      "input": "save,save",
+      "expected": "error"
+    },
+    {
+      "name": "38.case3",
+      "input": "",
+      "expected": "error"
+    }
+  ],
+  "39": [
+    {
+      "name": "39.case1",
+      "input": "2 3 4",
+      "expected": "24"
+    },
+    {
+      "name": "39.case2",
+      "input": "18446744073709551615 2",
+      "expected": "overflow"
+    },
+    {
+      "name": "39.case3",
+      "input": "3 0",
+      "expected": "error"
+    }
+  ],
+  "40": [
+    {
+      "name": "40.case1",
+      "input": "4 4",
+      "expected": "complete"
+    },
+    {
+      "name": "40.case2",
+      "input": "3 4",
+      "expected": "truncated"
+    },
+    {
+      "name": "40.case3",
+      "input": "4 -1",
+      "expected": "error"
+    }
+  ],
+  "40a": [
+    {
+      "name": "40a.case1",
+      "input": "int 2",
+      "expected": "accepted"
+    },
+    {
+      "name": "40a.case2",
+      "input": "string 0",
+      "expected": "accepted"
+    },
+    {
+      "name": "40a.case3",
+      "input": "pointer -1",
+      "expected": "rejected"
+    }
+  ],
+  "41": [
+    {
+      "name": "41.case1",
+      "input": "int,string,bytes",
+      "expected": "encode_int,encode_string,encode_bytes"
+    },
+    {
+      "name": "41.case2",
+      "input": "float",
+      "expected": "encode_float"
+    },
+    {
+      "name": "41.case3",
+      "input": "object",
+      "expected": "error"
+    }
+  ],
+  "42": [
+    {
+      "name": "42.case1",
+      "input": "u8 1 u32 4 u16 4",
+      "expected": "yes yes no"
+    },
+    {
+      "name": "42.case2",
+      "input": "u64 8",
+      "expected": "yes"
+    },
+    {
+      "name": "42.case3",
+      "input": "u8 x",
+      "expected": "error"
+    }
+  ],
+  "43": [
+    {
+      "name": "43.case1",
+      "input": "1 2 -4",
+      "expected": "-1"
+    },
+    {
+      "name": "43.case2",
+      "input": "",
+      "expected": "0"
+    },
+    {
+      "name": "43.case3",
+      "input": "2147483648",
+      "expected": "error"
+    }
+  ],
+  "43a": [
+    {
+      "name": "43a.case1",
+      "input": "int double int string",
+      "expected": "int=2 double=1 string=1"
+    },
+    {
+      "name": "43a.case2",
+      "input": "",
+      "expected": "int=0 double=0 string=0"
+    },
+    {
+      "name": "43a.case3",
+      "input": "int bool",
+      "expected": "error"
+    }
+  ],
+  "44": [
+    {
+      "name": "44.case1",
+      "input": "L R L",
+      "expected": "lvalue rvalue lvalue"
+    },
+    {
+      "name": "44.case2",
+      "input": "R",
+      "expected": "rvalue"
+    },
+    {
+      "name": "44.case3",
+      "input": "X",
+      "expected": "error"
+    }
+  ],
+  "45": [
+    {
+      "name": "45.case1",
+      "input": "stone,glass",
+      "expected": "solid,transparent"
+    },
+    {
+      "name": "45.case2",
+      "input": "dirt",
+      "expected": "solid"
+    },
+    {
+      "name": "45.case3",
+      "input": "water",
+      "expected": "error"
+    }
+  ],
+  "46": [
+    {
+      "name": "46.case1",
+      "input": "T | F & F",
+      "expected": "true"
+    },
+    {
+      "name": "46.case2",
+      "input": "!(T & F)",
+      "expected": "true"
+    },
+    {
+      "name": "46.case3",
+      "input": "(T",
+      "expected": "error"
+    }
+  ],
+  "47": [
+    {
+      "name": "47.case1",
+      "input": "start join",
+      "expected": "joined"
+    },
+    {
+      "name": "47.case2",
+      "input": "join",
+      "expected": "error"
+    },
+    {
+      "name": "47.case3",
+      "input": "start",
+      "expected": "error"
+    }
+  ],
+  "48": [
+    {
+      "name": "48.case1",
+      "input": "push push pop",
+      "expected": "1 2 1"
+    },
+    {
+      "name": "48.case2",
+      "input": "push push push",
+      "expected": "error"
+    },
+    {
+      "name": "48.case3",
+      "input": "close push",
+      "expected": "error"
+    }
+  ],
+  "49": [
+    {
+      "name": "49.case1",
+      "input": "5 2 2",
+      "expected": "1 2 0"
+    },
+    {
+      "name": "49.case2",
+      "input": "1",
+      "expected": "0"
+    },
+    {
+      "name": "49.case3",
+      "input": "",
+      "expected": ""
+    }
+  ],
+  "50": [
+    {
+      "name": "50.case1",
+      "input": "1 2 -3 4",
+      "expected": "3 1"
+    },
+    {
+      "name": "50.case2",
+      "input": "2147483647 1",
+      "expected": "error"
+    },
+    {
+      "name": "50.case3",
+      "input": "0 0",
+      "expected": "0"
+    }
+  ],
+  "51": [
+    {
+      "name": "51.case1",
+      "input": "release acquire relaxed relaxed",
+      "expected": "publishes not-guaranteed"
+    },
+    {
+      "name": "51.case2",
+      "input": "seq_cst seq_cst",
+      "expected": "publishes"
+    },
+    {
+      "name": "51.case3",
+      "input": "relaxed acquire",
+      "expected": "not-guaranteed"
+    }
+  ],
+  "52": [
+    {
+      "name": "52.case1",
+      "input": "A>B B>C C>A",
+      "expected": "deadlock"
+    },
+    {
+      "name": "52.case2",
+      "input": "A>B B>C",
+      "expected": "clear"
+    },
+    {
+      "name": "52.case3",
+      "input": "A>A",
+      "expected": "deadlock"
+    }
+  ],
+  "53": [
+    {
+      "name": "53.case1",
+      "input": "100 50",
+      "expected": "2.00"
+    },
+    {
+      "name": "53.case2",
+      "input": "10 20",
+      "expected": "0.50"
+    },
+    {
+      "name": "53.case3",
+      "input": "0 1",
+      "expected": "error"
+    }
+  ],
+  "54": [
+    {
+      "name": "54.case1",
+      "input": "stop_accept close_queue stop_workers join_workers close_sockets",
+      "expected": "clean"
+    },
+    {
+      "name": "54.case2",
+      "input": "stop_accept close_sockets join_workers",
+      "expected": "error"
+    },
+    {
+      "name": "54.case3",
+      "input": "stop_accept stop_workers close_queue join_workers close_sockets",
+      "expected": "error"
+    }
+  ],
+  "55": [
+    {
+      "name": "55.case1",
+      "input": "parse 10 world 20",
+      "expected": "world"
+    },
+    {
+      "name": "55.case2",
+      "input": "save 5 parse 5",
+      "expected": "parse"
+    },
+    {
+      "name": "55.case3",
+      "input": "",
+      "expected": "error"
+    }
+  ],
+  "56": [
+    {
+      "name": "56.case1",
+      "input": "3 16 2 8",
+      "expected": "64"
+    },
+    {
+      "name": "56.case2",
+      "input": "0 999",
+      "expected": "0"
+    },
+    {
+      "name": "56.case3",
+      "input": "18446744073709551615 2",
+      "expected": "overflow"
+    }
+  ],
+  "57": [
+    {
+      "name": "57.case1",
+      "input": "1 2 3 -4 5 1",
+      "expected": "6 2"
+    },
+    {
+      "name": "57.case2",
+      "input": "",
+      "expected": ""
+    },
+    {
+      "name": "57.case3",
+      "input": "9223372036854775807 1 0",
+      "expected": "error"
+    }
+  ],
+  "58": [
+    {
+      "name": "58.case1",
+      "input": "a,b  \na,b",
+      "expected": "same"
+    },
+    {
+      "name": "58.case2",
+      "input": "a\na ",
+      "expected": "same"
+    },
+    {
+      "name": "58.case3",
+      "input": "a\nb",
+      "expected": "different"
+    }
+  ],
+  "59": [
+    {
+      "name": "59.case1",
+      "input": "256 256",
+      "expected": "compressed"
+    },
+    {
+      "name": "59.case2",
+      "input": "256 255",
+      "expected": "raw"
+    },
+    {
+      "name": "59.case3",
+      "input": "0 1",
+      "expected": "compressed"
+    }
+  ],
+  "59a": [
+    {
+      "name": "59a.case1",
+      "input": "10 3 64",
+      "expected": "192"
+    },
+    {
+      "name": "59a.case2",
+      "input": "1 1 4",
+      "expected": "error"
+    },
+    {
+      "name": "59a.case3",
+      "input": "18446744073709551615 18446744073709551614 4",
+      "expected": "error"
+    }
+  ],
+  "60": [
+    {
+      "name": "60.case1",
+      "input": "100 100",
+      "expected": "accept"
+    },
+    {
+      "name": "60.case2",
+      "input": "100 101",
+      "expected": "reject"
+    },
+    {
+      "name": "60.case3",
+      "input": "0 0",
+      "expected": "accept"
+    }
+  ],
+  "61": [
+    {
+      "name": "61.case1",
+      "input": "defined undefined defined",
+      "expected": "defined=2 implementation-defined=0 unspecified=0 undefined=1"
+    },
+    {
+      "name": "61.case2",
+      "input": "implementation-defined unspecified",
+      "expected": "defined=0 implementation-defined=1 unspecified=1 undefined=0"
+    },
+    {
+      "name": "61.case3",
+      "input": "unknown",
+      "expected": "error"
+    }
+  ],
+  "62": [
+    {
+      "name": "62.case1",
+      "input": "set_int read_int set_text read_int",
+      "expected": "ok inactive"
+    },
+    {
+      "name": "62.case2",
+      "input": "read_text",
+      "expected": "inactive"
+    },
+    {
+      "name": "62.case3",
+      "input": "set_text read_text",
+      "expected": "ok"
+    }
+  ],
+  "63": [
+    {
+      "name": "63.case1",
+      "input": "1 -2 3",
+      "expected": "3"
+    },
+    {
+      "name": "63.case2",
+      "input": "",
+      "expected": "0"
+    },
+    {
+      "name": "63.case3",
+      "input": "2 x",
+      "expected": "error"
+    }
+  ],
+  "64": [
+    {
+      "name": "64.case1",
+      "input": "poll epoll",
+      "expected": "poll epoll"
+    },
+    {
+      "name": "64.case2",
+      "input": "openat poll",
+      "expected": "openat poll"
+    },
+    {
+      "name": "64.case3",
+      "input": "io_uring",
+      "expected": "error"
+    }
+  ],
+  "65": [
+    {
+      "name": "65.introductions",
+      "input": "auto 11 concepts 20",
+      "expected": "available available"
+    },
+    {
+      "name": "65.modules_since20",
+      "input": "modules 23",
+      "expected": "available"
+    },
+    {
+      "name": "65.pre_introduction",
+      "input": "auto 98 constexpr 03 concepts 17 modules 20",
+      "expected": "unavailable unavailable unavailable available"
+    },
+    {
+      "name": "65.mixed_history",
+      "input": "auto 23 constexpr 03",
+      "expected": "available unavailable"
+    },
+    {
+      "name": "65.unknown_standard",
+      "input": "auto 15",
+      "expected": "error"
+    },
+    {
+      "name": "65.unknown_feature",
+      "input": "ranges 20",
+      "expected": "error"
+    }
+  ],
+  "65a": [
+    {
+      "name": "65a.case1",
+      "input": "feature implemented algorithm unsupported",
+      "expected": "implemented=1 unsupported=1 analysis=0"
+    },
+    {
+      "name": "65a.case2",
+      "input": "feature analysis",
+      "expected": "implemented=0 unsupported=0 analysis=1"
+    },
+    {
+      "name": "65a.case3",
+      "input": "feature yes",
+      "expected": "error"
+    }
+  ],
+  "65b": [
+    {
+      "name": "65b.case1",
+      "input": "a covered b unresolved",
+      "expected": "covered=1 unresolved=1"
+    },
+    {
+      "name": "65b.case2",
+      "input": "x covered",
+      "expected": "covered=1 unresolved=0"
+    },
+    {
+      "name": "65b.case3",
+      "input": "a maybe",
+      "expected": "error"
+    }
+  ],
+  "66": [
+    {
+      "name": "66.case1",
+      "input": "1 1 1 1",
+      "expected": "complete"
+    },
+    {
+      "name": "66.case2",
+      "input": "1 1 0 1",
+      "expected": "incomplete"
+    },
+    {
+      "name": "66.case3",
+      "input": "1 2 1 1",
+      "expected": "error"
+    }
+  ],
+  "21": [
+    {
+      "name": "21.case1",
+      "input": "put -1 2 7 get -1 2 size",
+      "expected": "7 1"
+    },
+    {
+      "name": "21.case2",
+      "input": "get 0 0 erase 0 0 size",
+      "expected": "missing 0"
+    },
+    {
+      "name": "21.case3",
+      "input": "put 1 1 2 put 1 1 9 get 1 1 size",
+      "expected": "9 1"
+    },
+    {
+      "name": "21.case4",
+      "input": "put 2147483648 0 1",
+      "expected": "error"
+    },
+    {
+      "name": "21.case5",
+      "input": "put 0 0",
+      "expected": "error"
+    }
+  ]
+}

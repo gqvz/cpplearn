@@ -1,0 +1,115 @@
+{
+  "13": [
+    {
+      "name": "13.const_configuration",
+      "file": "const_configuration.cpp",
+      "expect": "accept",
+      "standard": "c++20",
+      "task": "Create a Config class with private initialized port, a const accessor and a validated setter that rejects 0 and 65536 without mutation. Assert both a const-reference read and the unchanged value after rejection; print configuration APIs verified followed by newline.",
+      "stdout": "configuration APIs verified\n"
+    },
+    {
+      "name": "13.const_mutation",
+      "file": "const_mutation.cpp",
+      "expect": "reject",
+      "standard": "c++20",
+      "task": "Declare a const Config whose setter is nonconst and try to mutate it. Require a constness diagnostic; do not introduce unrelated syntax errors.",
+      "diagnostic_regex": "const|qualifier"
+    }
+  ],
+  "15": [
+    {
+      "name": "15.buffer_copy_move",
+      "file": "buffer_copy_move.cpp",
+      "expect": "accept",
+      "standard": "c++20",
+      "task": "Implement an owning int buffer with deep copying and noexcept move operations. Check copies remain independent, moved-from objects remain valid for assignment, self-assignment works, and every constructed element is released. Assert move traits and print buffer ownership verified followed by newline.",
+      "stdout": "buffer ownership verified\n"
+    }
+  ],
+  "33": [
+    {
+      "name": "33.block_dispatch_lifetime",
+      "file": "block_dispatch_lifetime.cpp",
+      "expect": "accept",
+      "standard": "c++20",
+      "task": "Implement an abstract Block interface with a defined pure virtual destructor, two concrete behaviors and virtual cloning to unique_ptr<Block>. Count derived cleanup through base pointers, assert dynamic dispatch and independent clone identity, and record base/derived constructor/destructor dispatch using only phase-valid data. Print block dispatch verified followed by newline.",
+      "stdout": "block dispatch verified\n"
+    },
+    {
+      "name": "33.override_mismatch",
+      "file": "override_mismatch.cpp",
+      "expect": "reject",
+      "standard": "c++20",
+      "task": "Derive from a Block with virtual tick() const and incorrectly mark a nonconst tick() override. Require an override diagnostic, then explain the repair in review evidence.",
+      "diagnostic_regex": "override|overrid"
+    }
+  ],
+  "34": [
+    {
+      "name": "34.patterns_boundary",
+      "file": "patterns_boundary.cpp",
+      "expect": "accept",
+      "standard": "c++20",
+      "task": "Compose a small block factory, builder, callback observer and adapter in a required design lab. Reject an unsupported ID, validate before publishing an event, and assert exactly one notification for an accepted edit and zero for rejection. Explain callback lifetime and the difference between these patterns; print design boundaries verified followed by newline.",
+      "stdout": "design boundaries verified\n"
+    },
+    {
+      "name": "34.pimpl_translation_units",
+      "file": "pimpl_main.cpp",
+      "files": [
+        "pimpl_main.cpp",
+        "pimpl.cpp",
+        "pimpl.hpp"
+      ],
+      "expect": "accept",
+      "standard": "c++20",
+      "task": "Define a PacketLog public interface with an incomplete private Impl owned by unique_ptr. Define destruction and move operations where Impl is complete; build a separate caller, move the log, check retained count and cleanup, and print Pimpl verified followed by newline.",
+      "stdout": "Pimpl verified\n",
+      "additional_sources": [
+        "pimpl.cpp"
+      ],
+      "required_headers": [
+        "pimpl.hpp"
+      ]
+    }
+  ],
+  "37": [
+    {
+      "name": "37.member_descriptors",
+      "file": "member_descriptors.cpp",
+      "expect": "accept",
+      "standard": "c++20",
+      "task": "Represent two Session int fields as named pointer-to-member descriptors and invoke const/nonconst member functions using std::invoke. Exercise two instances to prove the descriptor selects a member rather than an object address. Assert the member-pointer categories; print member descriptors verified followed by newline.",
+      "stdout": "member descriptors verified\n"
+    }
+  ],
+  "40": [
+    {
+      "name": "40.generic_numeric_codec",
+      "file": "generic_numeric_codec.cpp",
+      "expect": "accept",
+      "standard": "c++20",
+      "task": "Implement constrained big-endian integer encode/decode templates for unsigned integer types. Assert uint16/32/64 round trips including zero and maximum, reject short or trailing buffers without out-of-bounds reads, and prove signed and floating types do not meet the constraint. Print generic codecs verified followed by newline.",
+      "stdout": "generic codecs verified\n"
+    }
+  ],
+  "46": [
+    {
+      "name": "46.substitution_diagnosis",
+      "file": "substitution_diagnosis.cpp",
+      "expect": "accept",
+      "standard": "c++20",
+      "task": "Distinguish immediate-context SFINAE from a hard instantiation error. Implement a nested-type detection overload with an ellipsis fallback and assert both selections; retain the corresponding hard-error case as a separate rejected translation unit. Print substitution boundary verified followed by newline.",
+      "stdout": "substitution boundary verified\n"
+    },
+    {
+      "name": "46.hard_instantiation_error",
+      "file": "hard_instantiation_error.cpp",
+      "expect": "reject",
+      "standard": "c++20",
+      "task": "Instantiate a class template that uses a nonexistent T::missing in its definition. This error occurs beyond immediate-context overload substitution; require a missing-type diagnostic.",
+      "diagnostic_regex": "missing|no type"
+    }
+  ]
+}

@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#171b19">
+  <meta name="description" content="A local C++ course workspace for building a Minecraft Java server.">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <title>Blocksmith · C++ server course</title>
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/vendor/highlight.css">
+  <script defer src="/vendor/marked.js"></script>
+  <script defer src="/vendor/purify.js"></script>
+  <script defer src="/vendor/highlight.js"></script>
+  <script defer src="/app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to lesson</a>
+  <div class="app-shell">
+    <header class="topbar">
+      <button class="icon-button mobile-menu-button" id="mobile-menu-button" type="button" aria-label="Open course navigation" aria-expanded="false" aria-controls="course-sidebar">
+        <span class="menu-glyph" aria-hidden="true"></span>
+      </button>
+      <a class="brand" href="#/stage/01/lesson" aria-label="Blocksmith course home">
+        <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+        <span class="brand-word">blocksmith<span class="brand-period">.</span></span>
+      </a>
+      <span class="topbar-divider" aria-hidden="true"></span>
+      <div class="course-name" id="course-name">C++ server course</div>
+      <div class="topbar-spacer"></div>
+      <button class="global-search-trigger" id="global-search-trigger" type="button" aria-label="Search the course">
+        <span class="search-icon" aria-hidden="true"></span><span>Search stages</span><kbd>/</kbd>
+      </button>
+      <button class="audit-link" id="audit-link" type="button">
+        <span class="audit-dot" aria-hidden="true"></span> Source audit
+      </button>
+    </header>
+
+    <div class="workspace">
+      <div class="drawer-scrim" id="drawer-scrim" hidden></div>
+      <aside class="course-sidebar" id="course-sidebar" aria-label="Course navigation">
+        <div class="sidebar-head">
+          <div class="eyebrow">Learning path</div>
+          <div class="sidebar-title-row"><h1>Course stages</h1><span class="stage-total" id="stage-total">80</span></div>
+          <label class="sidebar-search">
+            <span class="search-icon" aria-hidden="true"></span>
+            <input id="stage-search" type="search" placeholder="Find a stage or topic" autocomplete="off" aria-label="Search stages and topics">
+            <kbd>⌘ K</kbd>
+          </label>
+          <div class="path-progress" aria-label="Current validation progress">
+            <div class="path-progress-line"><span id="path-progress-label">Loading progress…</span><span id="path-progress-count">—</span></div>
+            <div class="progress-track" aria-hidden="true"><span id="path-progress-bar"></span></div>
+          </div>
+        </div>
+        <nav class="stage-tree" id="stage-tree" aria-label="Stages">
+          <div class="loading-state small"><span class="spinner" aria-hidden="true"></span> Loading course…</div>
+        </nav>
+        <div class="sidebar-footer">
+          <span class="local-indicator" aria-hidden="true"></span>
+          <span>Local workspace</span>
+          <button class="text-button" id="refresh-data" type="button">Refresh</button>
+        </div>
+      </aside>
+
+      <main class="main-column" id="main-content" tabindex="-1">
+        <div class="mobile-stage-context" id="mobile-stage-context"></div>
+        <section class="content-view" id="stage-view" aria-live="polite">
+          <div class="loading-page"><span class="spinner" aria-hidden="true"></span><p>Loading your course…</p></div>
+        </section>
+        <section class="content-view audit-view" id="audit-view" hidden></section>
+      </main>
+
+      <aside class="context-panel" aria-label="Stage checks and evidence">
+        <div class="context-head">
+          <div><div class="eyebrow">Stage workspace</div><h2 id="context-stage-title">—</h2></div>
+          <span class="context-stage-id" id="context-stage-id">—</span>
+        </div>
+        <div class="build-setting">
+          <label for="build-dir">Build directory</label>
+          <select id="build-dir" disabled><option>Loading…</option></select>
+          <div class="field-note" id="build-dir-note">The course keeps generated files in a separate build folder.</div>
+        </div>
+        <div class="run-actions">
+          <button class="button button-primary run-button" id="run-stage" type="button" disabled>
+            <span class="play-glyph" aria-hidden="true"></span><span>Test this stage</span>
+          </button>
+          <button class="button button-secondary" id="run-through" type="button" disabled>Test through stage</button>
+        </div>
+        <div class="job-status" id="job-status" role="status" aria-live="polite" hidden></div>
+        <button class="button button-secondary cancel-job" id="cancel-job" type="button" hidden>Cancel running job</button>
+        <div class="check-summary-heading"><h3>Validation</h3><span id="validation-freshness" class="freshness-label">Current status</span></div>
+        <div class="check-list" id="check-list"><div class="loading-state small">Waiting for course status</div></div>
+        <details class="tool-actions">
+          <summary>Course tools <span class="chevron" aria-hidden="true"></span></summary>
+          <div class="tool-buttons">
+            <button class="button button-secondary" id="run-doctor" type="button">Run doctor</button>
+            <button class="button button-secondary" id="run-modernization" type="button">Check C++23 support</button>
+            <button class="button button-secondary" id="run-audit" type="button">Run source audit</button>
+          </div>
+          <details class="document-index" id="document-index" hidden>
+            <summary>Browse course documents</summary>
+            <label class="document-filter-label" for="document-filter">Search files</label>
+            <input class="filter-input" id="document-filter" type="search" placeholder="Search docs and protocol data">
+            <div class="document-index-list" id="document-index-list"></div>
+          </details>
+        </details>
+        <section class="job-output-section" id="job-output-section" hidden>
+          <div class="output-heading"><h3>Run output</h3><button class="text-button" id="clear-output" type="button">Clear</button></div>
+          <div class="job-result-summary" id="job-result-summary"></div>
+          <details class="output-details" open>
+            <summary>Console output</summary>
+            <pre id="job-console"><code></code></pre>
+          </details>
+          <div class="job-cases" id="job-cases"></div>
+        </section>
+        <div class="project-location" id="project-location" hidden>
+          <div class="eyebrow">Open in your IDE</div>
+          <p>Keep C++ editing in CLion. Copy a project or learner file path from the lesson.</p>
+          <button class="text-button" id="copy-project-path" type="button">Copy project path</button>
+        </div>
+      </aside>
+    </div>
+  </div>
+
+  <dialog class="search-dialog" id="search-dialog" aria-labelledby="search-dialog-title">
+    <div class="search-dialog-head"><h2 id="search-dialog-title">Search the course</h2><button class="icon-button" id="close-search" type="button" aria-label="Close search">×</button></div>
+    <label class="dialog-search"><span class="search-icon" aria-hidden="true"></span><input id="global-search" type="search" placeholder="Stage, concept, or reading title" autocomplete="off"><kbd>Esc</kbd></label>
+    <div class="search-results" id="search-results"><p class="muted">Search by stage number, topic, or lesson title.</p></div>
+    <div class="search-dialog-foot"><span>Use ↑ ↓ to move · Enter to open</span><span>Esc to close</span></div>
+  </dialog>
+
+  <div class="toast-region" id="toast-region" aria-live="polite" aria-atomic="true"></div>
+</body>
+</html>

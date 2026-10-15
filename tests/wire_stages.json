@@ -1,0 +1,45 @@
+{
+  "script": "tests/wire.py",
+  "supported_stages": [
+    "07",
+    "08",
+    "09",
+    "10",
+    "11",
+    "12",
+    "25",
+    "26",
+    "27",
+    "28",
+    "29",
+    "30",
+    "31",
+    "59",
+    "60"
+  ],
+  "requires_loopback_sockets": true,
+  "status_values": [
+    "passed",
+    "failed",
+    "unsupported",
+    "missing"
+  ],
+  "exit_code": "zero only when status is passed",
+  "contracts": {
+    "07": "VarInt exchange",
+    "08": "protocol strings",
+    "09": "fragmented and coalesced packet framing",
+    "10": "loopback TCP acceptance",
+    "11": "handshake state transition",
+    "12": "status response and ping/pong",
+    "25": "offline login success; compression is optional until stage59",
+    "26": "clipped 9x9 chunk stream with edge unload/reload on movement and negative-coordinate flooring",
+    "27": "single-client movement input and rejection of non-finite positions",
+    "28": "mutual two-client visibility, movement replication, and statistics snapshot",
+    "59": "compressed login packet and compressed chunk stream",
+    "60": "reject malformed overlong frame VarInt, connection churn, and slow-reader responsiveness",
+    "29": "creative item placement, authoritative break, and unsupported-item rejection",
+    "30": "two-client cap, JSON-safe multiline chat, peer block updates, statistics, and commands",
+    "31": "save acknowledgement and edit survival across graceful restart"
+  }
+}

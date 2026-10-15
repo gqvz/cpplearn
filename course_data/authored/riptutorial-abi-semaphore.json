@@ -1,0 +1,474 @@
+{
+  "source": "riptutorial",
+  "entries": [
+    {
+      "source": "riptutorial",
+      "id": "chapter-061",
+      "title": "Linkage specifications",
+      "chapter": 61,
+      "printed_page": 348,
+      "pdf_page": 391,
+      "objectives": [
+        {
+          "id": "chapter-061/section-001",
+          "description": "Explain how language linkage supports mixed-language declarations while ABI layout remains platform dependent.",
+          "teaching_stage": "64",
+          "application_stages": [
+            "54"
+          ],
+          "prerequisites": [
+            "05",
+            "17"
+          ],
+          "exercises": [
+            "64.linkage"
+          ],
+          "checks": [
+            "64.c_abi_static",
+            "64.c_abi_shared"
+          ],
+          "review_evidence": [
+            "64.linkage"
+          ],
+          "version": "C++20 production; C11 ABI caller; C++11 condition-variable historical companion.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "source_evidence": {
+            "toc_title": "Introduction",
+            "toc_depth": 1,
+            "printed_page": 348,
+            "pdf_page": 391,
+            "body_page_sha256": "3613e6a74b25d4531399c865a5e085bc210645c0c2cc525dc38da658acf37b6a",
+            "body_page_available": true,
+            "mapping_method": "source-section keyword match"
+          },
+          "teaching_evidence": "docs/ABI_AND_SEMAPHORE_LABS.md",
+          "body_review": {
+            "pdf_pages": [
+              391,
+              392
+            ],
+            "reviewed_at": "2026-10-07",
+            "method": "Read full chapter body; reconcile against C++20 N4861."
+          }
+        },
+        {
+          "id": "chapter-061/section-002",
+          "description": "Distinguish single-declaration and braced linkage syntax, namespace-scope requirements and nested C/C++ linkage.",
+          "teaching_stage": "64",
+          "application_stages": [
+            "54"
+          ],
+          "prerequisites": [
+            "05",
+            "17"
+          ],
+          "exercises": [
+            "64.linkage"
+          ],
+          "checks": [
+            "64.c_abi_static",
+            "64.c_abi_shared"
+          ],
+          "review_evidence": [
+            "64.linkage"
+          ],
+          "version": "C++20 production; C11 ABI caller; C++11 condition-variable historical companion.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "source_evidence": {
+            "toc_title": "Syntax",
+            "toc_depth": 1,
+            "printed_page": 348,
+            "pdf_page": 391,
+            "body_page_sha256": "3613e6a74b25d4531399c865a5e085bc210645c0c2cc525dc38da658acf37b6a",
+            "body_page_available": true,
+            "mapping_method": "source-section keyword match"
+          },
+          "teaching_evidence": "docs/ABI_AND_SEMAPHORE_LABS.md",
+          "body_review": {
+            "pdf_pages": [
+              391,
+              392
+            ],
+            "reviewed_at": "2026-10-07",
+            "method": "Read full chapter body; reconcile against C++20 N4861."
+          }
+        },
+        {
+          "id": "chapter-061/section-003",
+          "description": "Qualify supported C/C++ linkage, conditional implementation support and C++ class member linkage.",
+          "teaching_stage": "64",
+          "application_stages": [
+            "54"
+          ],
+          "prerequisites": [
+            "05",
+            "17"
+          ],
+          "exercises": [
+            "64.linkage"
+          ],
+          "checks": [
+            "64.c_abi_static",
+            "64.c_abi_shared"
+          ],
+          "review_evidence": [
+            "64.linkage"
+          ],
+          "version": "C++20 production; C11 ABI caller; C++11 condition-variable historical companion.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "source_evidence": {
+            "toc_title": "Remarks",
+            "toc_depth": 1,
+            "printed_page": 348,
+            "pdf_page": 391,
+            "body_page_sha256": "3613e6a74b25d4531399c865a5e085bc210645c0c2cc525dc38da658acf37b6a",
+            "body_page_available": true,
+            "mapping_method": "source-section keyword match"
+          },
+          "teaching_evidence": "docs/ABI_AND_SEMAPHORE_LABS.md",
+          "body_review": {
+            "pdf_pages": [
+              391,
+              392
+            ],
+            "reviewed_at": "2026-10-07",
+            "method": "Read full chapter body; reconcile against C++20 N4861."
+          }
+        },
+        {
+          "id": "chapter-061/section-004",
+          "description": "Apply the chapter examples through dual-language library and signal-safety investigations.",
+          "teaching_stage": "64",
+          "application_stages": [
+            "54"
+          ],
+          "prerequisites": [
+            "05",
+            "17"
+          ],
+          "exercises": [
+            "64.linkage",
+            "64.signals"
+          ],
+          "checks": [
+            "64.c_abi_static",
+            "64.c_abi_shared"
+          ],
+          "review_evidence": [
+            "64.linkage",
+            "64.signals"
+          ],
+          "version": "C++20 production; C11 ABI caller; C++11 condition-variable historical companion.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "source_evidence": {
+            "toc_title": "Examples",
+            "toc_depth": 1,
+            "printed_page": 348,
+            "pdf_page": 391,
+            "body_page_sha256": "3613e6a74b25d4531399c865a5e085bc210645c0c2cc525dc38da658acf37b6a",
+            "body_page_available": true,
+            "mapping_method": "source-section keyword match"
+          },
+          "teaching_evidence": "docs/ABI_AND_SEMAPHORE_LABS.md",
+          "body_review": {
+            "pdf_pages": [
+              391,
+              392
+            ],
+            "reviewed_at": "2026-10-07",
+            "method": "Read full chapter body; reconcile against C++20 N4861."
+          }
+        },
+        {
+          "id": "chapter-061/section-005",
+          "description": "Audit Linux signal handler type and signal-safe work; defer resource cleanup to the event loop.",
+          "teaching_stage": "64",
+          "application_stages": [
+            "54"
+          ],
+          "prerequisites": [
+            "05",
+            "17"
+          ],
+          "exercises": [
+            "64.signals"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "64.signals"
+          ],
+          "version": "C++20 production; C11 ABI caller; C++11 condition-variable historical companion.",
+          "duplicates": [],
+          "correction": "The platform handler API determines the callback contract; direct kernel invocation and a universal calling-convention/crash claim are not portable C++ rules.",
+          "authoring_state": "reviewed",
+          "source_evidence": {
+            "toc_title": "Signal handler for Unix-like operating system",
+            "toc_depth": 2,
+            "printed_page": 348,
+            "pdf_page": 391,
+            "body_page_sha256": "3613e6a74b25d4531399c865a5e085bc210645c0c2cc525dc38da658acf37b6a",
+            "body_page_available": true,
+            "mapping_method": "source-section keyword match"
+          },
+          "teaching_evidence": "docs/ABI_AND_SEMAPHORE_LABS.md",
+          "body_review": {
+            "pdf_pages": [
+              391,
+              392
+            ],
+            "reviewed_at": "2026-10-07",
+            "method": "Read full chapter body; reconcile against C++20 N4861."
+          }
+        },
+        {
+          "id": "chapter-061/section-006",
+          "description": "Build one C-compatible header with conditional C linkage and link C callers to C++ static/shared implementations.",
+          "teaching_stage": "64",
+          "application_stages": [
+            "54"
+          ],
+          "prerequisites": [
+            "05",
+            "17"
+          ],
+          "exercises": [
+            "64.linkage"
+          ],
+          "checks": [
+            "64.c_abi_static",
+            "64.c_abi_shared"
+          ],
+          "review_evidence": [
+            "64.linkage"
+          ],
+          "version": "C++20 production; C11 ABI caller; C++11 condition-variable historical companion.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "source_evidence": {
+            "toc_title": "Making a C library header compatible with C++",
+            "toc_depth": 2,
+            "printed_page": 348,
+            "pdf_page": 391,
+            "body_page_sha256": "3613e6a74b25d4531399c865a5e085bc210645c0c2cc525dc38da658acf37b6a",
+            "body_page_available": true,
+            "mapping_method": "source-section keyword match"
+          },
+          "teaching_evidence": "docs/ABI_AND_SEMAPHORE_LABS.md",
+          "body_review": {
+            "pdf_pages": [
+              391,
+              392
+            ],
+            "reviewed_at": "2026-10-07",
+            "method": "Read full chapter body; reconcile against C++20 N4861."
+          }
+        }
+      ]
+    },
+    {
+      "source": "riptutorial",
+      "id": "chapter-098",
+      "title": "Semaphore",
+      "chapter": 98,
+      "printed_page": 540,
+      "pdf_page": 583,
+      "objectives": [
+        {
+          "id": "chapter-098/section-001",
+          "description": "Qualify historical absence of standard semaphores and identify C++20 counting/binary semaphore alternatives.",
+          "teaching_stage": "52",
+          "application_stages": [
+            "48",
+            "49",
+            "54"
+          ],
+          "prerequisites": [
+            "47",
+            "48",
+            "50"
+          ],
+          "exercises": [
+            "52.permits"
+          ],
+          "checks": [
+            "52.semaphore"
+          ],
+          "review_evidence": [
+            "52.permits"
+          ],
+          "version": "C++20 production; C11 ABI caller; C++11 condition-variable historical companion.",
+          "duplicates": [],
+          "correction": "C++20 provides standard counting/binary semaphores; the snapshot predates them. Infinite demonstration loops do not demonstrate graceful shutdown or fairness.",
+          "authoring_state": "reviewed",
+          "source_evidence": {
+            "toc_title": "Introduction",
+            "toc_depth": 1,
+            "printed_page": 540,
+            "pdf_page": 583,
+            "body_page_sha256": "1107b61c90d13e6ea90aeb1efad9d44e47d1c6de7e56ee413a613f46ebaf2c3a",
+            "body_page_available": true,
+            "mapping_method": "source-section keyword match"
+          },
+          "teaching_evidence": "docs/ABI_AND_SEMAPHORE_LABS.md",
+          "body_review": {
+            "pdf_pages": [
+              583,
+              584
+            ],
+            "reviewed_at": "2026-10-07",
+            "method": "Read full chapter body; reconcile against C++20 N4861."
+          }
+        },
+        {
+          "id": "chapter-098/section-002",
+          "description": "Apply finite semaphore workers, permit tracking and close policy rather than infinite example loops.",
+          "teaching_stage": "52",
+          "application_stages": [
+            "48",
+            "49",
+            "54"
+          ],
+          "prerequisites": [
+            "47",
+            "48",
+            "50"
+          ],
+          "exercises": [
+            "52.permits",
+            "52.legacy_semaphore"
+          ],
+          "checks": [
+            "52.semaphore"
+          ],
+          "review_evidence": [
+            "52.permits",
+            "52.legacy_semaphore"
+          ],
+          "version": "C++20 production; C11 ABI caller; C++11 condition-variable historical companion.",
+          "duplicates": [],
+          "correction": "C++20 provides standard counting/binary semaphores; the snapshot predates them. Infinite demonstration loops do not demonstrate graceful shutdown or fairness.",
+          "authoring_state": "reviewed",
+          "source_evidence": {
+            "toc_title": "Examples",
+            "toc_depth": 1,
+            "printed_page": 540,
+            "pdf_page": 583,
+            "body_page_sha256": "1107b61c90d13e6ea90aeb1efad9d44e47d1c6de7e56ee413a613f46ebaf2c3a",
+            "body_page_available": true,
+            "mapping_method": "source-section keyword match"
+          },
+          "teaching_evidence": "docs/ABI_AND_SEMAPHORE_LABS.md",
+          "body_review": {
+            "pdf_pages": [
+              583,
+              584
+            ],
+            "reviewed_at": "2026-10-07",
+            "method": "Read full chapter body; reconcile against C++20 N4861."
+          }
+        },
+        {
+          "id": "chapter-098/section-003",
+          "description": "Implement C++11 condition-variable permit counting with mutex-protected predicate and spurious-wakeup handling.",
+          "teaching_stage": "52",
+          "application_stages": [
+            "48",
+            "49",
+            "54"
+          ],
+          "prerequisites": [
+            "47",
+            "48",
+            "50"
+          ],
+          "exercises": [
+            "52.legacy_semaphore"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "52.legacy_semaphore"
+          ],
+          "version": "C++20 production; C11 ABI caller; C++11 condition-variable historical companion.",
+          "duplicates": [],
+          "correction": "C++20 provides standard counting/binary semaphores; the snapshot predates them. Infinite demonstration loops do not demonstrate graceful shutdown or fairness.",
+          "authoring_state": "reviewed",
+          "source_evidence": {
+            "toc_title": "Semaphore C++ 11",
+            "toc_depth": 2,
+            "printed_page": 540,
+            "pdf_page": 583,
+            "body_page_sha256": "1107b61c90d13e6ea90aeb1efad9d44e47d1c6de7e56ee413a613f46ebaf2c3a",
+            "body_page_available": true,
+            "mapping_method": "source-section keyword match"
+          },
+          "teaching_evidence": "docs/ABI_AND_SEMAPHORE_LABS.md",
+          "body_review": {
+            "pdf_pages": [
+              583,
+              584
+            ],
+            "reviewed_at": "2026-10-07",
+            "method": "Read full chapter body; reconcile against C++20 N4861."
+          }
+        },
+        {
+          "id": "chapter-098/section-004",
+          "description": "Exercise finite concurrent lease acquisition, RAII permit return, exception handling and shutdown; distinguish scheduling from fairness.",
+          "teaching_stage": "52",
+          "application_stages": [
+            "48",
+            "49",
+            "54"
+          ],
+          "prerequisites": [
+            "47",
+            "48",
+            "50"
+          ],
+          "exercises": [
+            "52.permits",
+            "52.deadlock"
+          ],
+          "checks": [
+            "52.semaphore"
+          ],
+          "review_evidence": [
+            "52.permits",
+            "52.deadlock"
+          ],
+          "version": "C++20 production; C11 ABI caller; C++11 condition-variable historical companion.",
+          "duplicates": [],
+          "correction": "C++20 provides standard counting/binary semaphores; the snapshot predates them. Infinite demonstration loops do not demonstrate graceful shutdown or fairness.",
+          "authoring_state": "reviewed",
+          "source_evidence": {
+            "toc_title": "Semaphore class in action",
+            "toc_depth": 2,
+            "printed_page": 540,
+            "pdf_page": 583,
+            "body_page_sha256": "1107b61c90d13e6ea90aeb1efad9d44e47d1c6de7e56ee413a613f46ebaf2c3a",
+            "body_page_available": true,
+            "mapping_method": "source-section keyword match"
+          },
+          "teaching_evidence": "docs/ABI_AND_SEMAPHORE_LABS.md",
+          "body_review": {
+            "pdf_pages": [
+              583,
+              584
+            ],
+            "reviewed_at": "2026-10-07",
+            "method": "Read full chapter body; reconcile against C++20 N4861."
+          }
+        }
+      ]
+    }
+  ]
+}

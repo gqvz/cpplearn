@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "minecraft": "Java 1.12.2",
+  "protocol": 340,
+  "repository": "PrismarineJS/minecraft-data",
+  "commit": "886d159e4dc349d6b9204df2d17e1ea29e7b546e",
+  "retrieved_at": "2026-10-07",
+  "files_sha256": {
+    "protocol.json": "2dad4c918f6bd4492bfa8159b4db6ffbbf8f088b628258f03d437b0c0b760af9",
+    "version.json": "a6e9bcb426134c7d044f6e59cb5ba6f1c188f877582ad231fb54a22e7ae4e0c3",
+    "NOTICE.md": "7868bd7cbf7904c35ce19ec90a4c4608b4c3e91614927f6d9d4a0a34d5dbe964"
+  },
+  "hash_basis": "exact UTF-8 content returned by GitHub file fetch for frozen commit",
+  "source_url": "https://github.com/PrismarineJS/minecraft-data/tree/886d159e4dc349d6b9204df2d17e1ea29e7b546e/data/pc/1.12.2",
+  "license": "MIT",
+  "upstream_blob_sha": {
+    "protocol.json": "71a9c02fa238b9b6e00dd7d2784a15f6df1982d7",
+    "version.json": "455361e37a54b63805d5e44f583f0a572157575f"
+  },
+  "license_notice": "NOTICE.md"
+}

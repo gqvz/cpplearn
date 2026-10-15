@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "language": "C++20",
+  "platform": "Linux",
+  "python_minimum": "3.10",
+  "cmake_minimum": "3.20",
+  "dependencies": {
+    "zlib": {
+      "version": "1.3.2",
+      "required": true,
+      "provider": "preinstalled system package",
+      "cmake_exact": true,
+      "source_url": "https://codeload.github.com/madler/zlib/tar.gz/refs/tags/v1.3.2",
+      "source_sha256": "b99a0b86c0ba9360ec7e78c4f1e43b1cbdf1e6936c8fa0f6835c0cd694a495a1",
+      "retrieved_at": "2026-10-07",
+      "release_url": "https://github.com/madler/zlib/releases/tag/v1.3.2",
+      "license": "Zlib"
+    },
+    "GoogleTest": {
+      "version": "1.18.0",
+      "required": false,
+      "purpose": "required comparison investigation when supported",
+      "cmake_exact": true,
+      "source_url": "https://codeload.github.com/google/googletest/tar.gz/refs/tags/v1.18.0",
+      "source_sha256": "6e3191c1455468b3fc35a417fb565c1c5071aee1b7e7f85e30cf48a98d37d8b5",
+      "retrieved_at": "2026-10-07",
+      "release_url": "https://github.com/google/googletest/releases/tag/v1.18.0",
+      "license": "BSD-3-Clause"
+    },
+    "Catch2": {
+      "version": "3.8.1",
+      "required": false,
+      "purpose": "required comparison investigation when supported",
+      "cmake_exact": true,
+      "source_url": "https://codeload.github.com/catchorg/Catch2/tar.gz/refs/tags/v3.8.1",
+      "source_sha256": "18b3f70ac80fccc340d8c6ff0f339b2ae64944782f8d2fca2bd705cf47cadb79",
+      "retrieved_at": "2026-10-07",
+      "release_url": "https://github.com/catchorg/Catch2/releases/tag/v3.8.1",
+      "license": "BSL-1.0"
+    },
+    "JSON": {
+      "version": null,
+      "provider": "no external JSON dependency in learner scaffold"
+    }
+  },
+  "network_after_setup": false,
+  "note": "Exact upstream source archives are hash-pinned; tools/setup_dependencies.py can retain them and build an isolated prefix before offline stage execution. Protocol data hashes are recorded separately."
+}

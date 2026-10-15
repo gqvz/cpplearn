@@ -1,0 +1,29 @@
+build/
+build-*/
+reports/
+benchmark.json
+.blocksmith/
+__pycache__/
+*.pyc
+dist/
+world/
+sources/cache/
+
+# local / tooling
+tmp/
+cmake-build-*/
+.idea/
+.claude/
+.autocp
+.aws/
+.codex/
+.agents/
+.DS_Store
+*.log
+.venv/
+node_modules/
+
+# graphify: keep graph outputs, drop cache and scratch state
+graphify-out/cache/
+graphify-out/.graphify_*
+graphify-out/manifest.json

@@ -1,0 +1,353 @@
+{
+  "schema_version": 1,
+  "source": "riptutorial",
+  "scope": "pending ISO C++ standard-history objectives in RIP Tutorial chapter 124, sections 3 and 5–31, after excluding objectives already assigned in course_data/concept_reconciliation.json",
+  "source_snapshot_sha256": "b62982a77e4efef0762608eadf5b68446d1b812a027b4fe5dd4186eaad3de044",
+  "master_crosswalk_snapshot_sha256": "4f453ec07f4ce928780f42139d1fbbaed9830aee9914a4ee5704f61ce2028cc5",
+  "decision_policy": "Keep integrated version maps, language/library surveys, historical comparisons, and generic toolchain probes unique when no single LearnCpp B objective has equivalent scope. Link their specific constituent concepts through related_concept_ids; reserve shared decisions for exact objective-level equivalence.",
+  "pending_count": 28,
+  "authored_count": 28,
+  "rows": [
+    {
+      "source_objective_id": "chapter-124/section-003",
+      "decision": "unique",
+      "concept_id": "unique.rip.cxx-standard-history.examples-and-source-era-claims",
+      "label": "Examples and source-era claim checking",
+      "rationale": "This objective asks the learner to read the chapter map, understand its scope, and verify a source-era claim against C++20. LearnCpp B.1–B.4 objectives teach individual language/library features, not this editorial source-reconciliation task, so the objective remains unique.",
+      "related_concept_ids": [
+        "shared.standard-version-and-support-evidence",
+        "shared.undefined-behavior-and-valid-execution"
+      ]
+    },
+    {
+      "source_objective_id": "chapter-124/section-005",
+      "decision": "unique",
+      "concept_id": "unique.rip.cxx-standard-history.cxx11-feature-map",
+      "label": "C++11 feature map",
+      "rationale": "This objective synthesizes move semantics, lambdas, constexpr, threading, and library additions into a version map. The matching LearnCpp objectives teach those features separately; no single one is equivalent to this multi-topic inventory.",
+      "related_concept_ids": [
+        "shared.standard-version-and-support-evidence",
+        "shared.copy-move-special-members",
+        "shared.lambda-closure-capture",
+        "shared.compile-time-constant-evaluation"
+      ]
+    },
+    {
+      "source_objective_id": "chapter-124/section-006",
+      "decision": "unique",
+      "concept_id": "unique.rip.cxx-standard-history.language-library-extension-boundary",
+      "label": "Language and library extension boundary",
+      "rationale": "This objective classifies C++11 changes by whether compiler language support or standard-library support is required. Feature lessons in LearnCpp B.1 explain individual facilities, not this language-versus-library support classification.",
+      "related_concept_ids": [
+        "shared.standard-version-and-support-evidence",
+        "shared.compiler-linker-diagnostic-phases"
+      ]
+    },
+    {
+      "source_objective_id": "chapter-124/section-007",
+      "decision": "unique",
+      "concept_id": "unique.rip.cxx-standard-history.cxx11-general-feature-survey",
+      "label": "C++11 general feature survey",
+      "rationale": "This objective compares initializer lists, range-for, nullptr, and scoped enums and asks for a server implication for each. Those topics map to separate LearnCpp objectives and concepts, so merging this integrated survey into any one would overstate equivalence.",
+      "related_concept_ids": [
+        "shared.container-generic-invariants",
+        "shared.range-for-iteration-policy",
+        "shared.pointer-borrowing-validity",
+        "shared.enumeration-types-and-conversions"
+      ]
+    },
+    {
+      "source_objective_id": "chapter-124/section-008",
+      "decision": "unique",
+      "concept_id": "unique.rip.cxx-standard-history.cxx11-class-change-survey",
+      "label": "C++11 class and initialization changes",
+      "rationale": "This objective combines special-member changes with initialization changes and asks learners to distinguish language wording from library functionality. LearnCpp B.1 has separate objectives for special members and construction, not this combined version-level classification.",
+      "related_concept_ids": [
+        "shared.copy-move-special-members",
+        "shared.member-base-initialization-order",
+        "shared.class-types-invariants-access"
+      ]
+    },
+    {
+      "source_objective_id": "chapter-124/section-009",
+      "decision": "unique",
+      "concept_id": "unique.rip.cxx-standard-history.enum-and-nullptr-comparison",
+      "label": "Enum and null pointer type comparison",
+      "rationale": "This objective compares enum class, nullptr, and fixed-underlying enums with older alternatives. LearnCpp treats enum safety and null pointer values in separate lessons; the combined comparison is unique.",
+      "related_concept_ids": [
+        "shared.enumeration-types-and-conversions",
+        "shared.pointer-borrowing-validity",
+        "shared.standard-version-and-support-evidence"
+      ]
+    },
+    {
+      "source_objective_id": "chapter-124/section-010",
+      "decision": "unique",
+      "concept_id": "unique.rip.cxx-standard-history.cxx11-template-feature-survey",
+      "label": "C++11 template feature survey",
+      "rationale": "This objective integrates variadic templates, type traits, and alias templates in a codec example. LearnCpp has distinct template objectives for these pieces, so this synthesis cannot be assigned to one narrow shared concept.",
+      "related_concept_ids": [
+        "shared.templates-parameterization",
+        "shared.templates-aliases",
+        "shared.templates-packs-metaprogramming"
+      ]
+    },
+    {
+      "source_objective_id": "chapter-124/section-011",
+      "decision": "unique",
+      "concept_id": "unique.rip.cxx-standard-history.cxx11-concurrency-overview",
+      "label": "C++11 concurrency overview",
+      "rationale": "This objective requires a thread or mutex example and an explanation of synchronization and lifetime preconditions. The LearnCpp B feature inventory does not teach this concurrent invariant as a focused equivalent objective.",
+      "related_concept_ids": [
+        "shared.static-storage-duration",
+        "shared.raii-resource-ownership",
+        "shared.standard-version-and-support-evidence"
+      ]
+    },
+    {
+      "source_objective_id": "chapter-124/section-012",
+      "decision": "unique",
+      "concept_id": "unique.rip.cxx-standard-history.cxx11-miscellaneous-language-survey",
+      "label": "C++11 miscellaneous language survey",
+      "rationale": "This objective groups noexcept, override, and Unicode literal forms and asks learners to note encoding limitations. LearnCpp B.1 covers these in separate objectives, and the combination is a version-level synthesis.",
+      "related_concept_ids": [
+        "shared.exception-propagation",
+        "shared.virtual-dispatch-override",
+        "shared.fundamental-type-domains",
+        "shared.standard-version-and-support-evidence"
+      ]
+    },
+    {
+      "source_objective_id": "chapter-124/section-013",
+      "decision": "unique",
+      "concept_id": "unique.rip.cxx-standard-history.cxx11-library-extension-survey",
+      "label": "C++11 library extension survey",
+      "rationale": "This objective inventories additions across containers, smart pointers, tuples, and concurrency. Each area has separate LearnCpp material; none is a direct counterpart for the cross-library inventory.",
+      "related_concept_ids": [
+        "shared.container-generic-invariants",
+        "shared.raii-resource-ownership",
+        "shared.pair-tuple-and-structured-results",
+        "shared.standard-version-and-support-evidence"
+      ]
+    },
+    {
+      "source_objective_id": "chapter-124/section-014",
+      "decision": "unique",
+      "concept_id": "unique.rip.cxx-standard-history.library-support-evidence",
+      "label": "Library support evidence",
+      "rationale": "This objective separates library-wide additions from a single container or algorithm and asks for standard feature-test or support evidence. LearnCpp feature lessons focus on individual facilities rather than this support-evidence task.",
+      "related_concept_ids": [
+        "shared.standard-version-and-support-evidence",
+        "shared.compiler-linker-diagnostic-phases"
+      ]
+    },
+    {
+      "source_objective_id": "chapter-124/section-015",
+      "decision": "unique",
+      "concept_id": "unique.rip.cxx-standard-history.cxx11-container-algorithm-survey",
+      "label": "C++11 container and algorithm survey",
+      "rationale": "This objective compares several container and algorithm additions and selects one for a bounded workload. LearnCpp teaches container and algorithm operations individually; this selection and version survey is integrated source-specific evidence.",
+      "related_concept_ids": [
+        "shared.container-generic-invariants",
+        "shared.standard-algorithms",
+        "shared.sorting-ordering"
+      ]
+    },
+    {
+      "source_objective_id": "chapter-124/section-016",
+      "decision": "unique",
+      "concept_id": "unique.rip.cxx-standard-history.cxx11-concurrency-primitives-survey",
+      "label": "C++11 concurrency primitives survey",
+      "rationale": "This objective compares synchronization primitives by the invariant they protect and rejects an unsupported fairness assumption. No LearnCpp B objective teaches this concurrency-specific comparison; the relevant shared families are supporting context only.",
+      "related_concept_ids": [
+        "shared.static-storage-duration",
+        "shared.raii-resource-ownership",
+        "shared.standard-version-and-support-evidence"
+      ]
+    },
+    {
+      "source_objective_id": "chapter-124/section-017",
+      "decision": "unique",
+      "concept_id": "unique.rip.cxx-standard-history.cxx14-feature-map",
+      "label": "C++14 feature map",
+      "rationale": "This objective maps generic lambdas, variable templates, make_unique, and relaxed constexpr as one C++14 overview. LearnCpp B.2 treats these facilities in separate objectives, so the source-level feature map remains unique.",
+      "related_concept_ids": [
+        "shared.standard-version-and-support-evidence",
+        "shared.lambda-closure-capture",
+        "shared.templates-parameterization",
+        "shared.raii-resource-ownership",
+        "shared.compile-time-constant-evaluation"
+      ]
+    },
+    {
+      "source_objective_id": "chapter-124/section-018",
+      "decision": "unique",
+      "concept_id": "unique.rip.cxx-standard-history.language-mode-acceptance-probe",
+      "label": "Language-mode acceptance probe",
+      "rationale": "This objective asks for the same source feature to be compiled in C++11 and C++14 modes with diagnostics retained. LearnCpp B.2 explains individual C++14 features but does not require this comparative compiler-mode investigation.",
+      "related_concept_ids": [
+        "shared.standard-version-and-support-evidence",
+        "shared.compiler-linker-diagnostic-phases"
+      ]
+    },
+    {
+      "source_objective_id": "chapter-124/section-019",
+      "decision": "unique",
+      "concept_id": "unique.rip.cxx-standard-history.library-mode-support-probe",
+      "label": "Library support probe",
+      "rationale": "This objective tests a C++14 library extension and distinguishes library availability from language mode. LearnCpp B.2 objectives exercise individual facilities, not the toolchain-support boundary.",
+      "related_concept_ids": [
+        "shared.standard-version-and-support-evidence",
+        "shared.compiler-linker-diagnostic-phases"
+      ]
+    },
+    {
+      "source_objective_id": "chapter-124/section-020",
+      "decision": "unique",
+      "concept_id": "unique.rip.cxx-standard-history.deprecated-removed-facility-audit",
+      "label": "Deprecated and removed facility audit",
+      "rationale": "This objective audits multiple source-era deprecation/removal claims and verifies the version for each. LearnCpp B.1/B.3 discuss specific facilities such as auto_ptr, not the broader historical claim-audit task.",
+      "related_concept_ids": [
+        "shared.standard-version-and-support-evidence",
+        "shared.raii-resource-ownership",
+        "shared.reserved-keywords-and-identifiers"
+      ]
+    },
+    {
+      "source_objective_id": "chapter-124/section-021",
+      "decision": "unique",
+      "concept_id": "unique.rip.cxx-standard-history.cxx17-feature-map",
+      "label": "C++17 feature map",
+      "rationale": "This objective integrates structured bindings, if constexpr, filesystem, optional, variant, and string_view with language/library distinctions. LearnCpp B.3 presents these as separate focused objectives, so this overview remains unique.",
+      "related_concept_ids": [
+        "shared.standard-version-and-support-evidence",
+        "shared.pair-tuple-and-structured-results",
+        "shared.compile-time-constant-evaluation",
+        "shared.file-streams",
+        "shared.optional-value-state",
+        "shared.string-view-borrow"
+      ]
+    },
+    {
+      "source_objective_id": "chapter-124/section-022",
+      "decision": "unique",
+      "concept_id": "unique.rip.cxx-standard-history.cxx17-language-extension-survey",
+      "label": "C++17 language extension survey",
+      "rationale": "This objective classifies C++17 language additions and requires compile/run experiments for selected items. LearnCpp B.3 explains individual features but does not replace this cross-feature language-change investigation.",
+      "related_concept_ids": [
+        "shared.standard-version-and-support-evidence",
+        "shared.compile-time-constant-evaluation",
+        "shared.templates-packs-metaprogramming",
+        "shared.inline-definition-odr",
+        "shared.namespace-organization-and-qualification"
+      ]
+    },
+    {
+      "source_objective_id": "chapter-124/section-023",
+      "decision": "unique",
+      "concept_id": "unique.rip.cxx-standard-history.cxx17-library-extension-survey",
+      "label": "C++17 library extension survey",
+      "rationale": "This objective classifies C++17 library additions and distinguishes standardized interfaces from implementation availability. LearnCpp B.3 feature objectives do not cover the survey-level availability comparison as one objective.",
+      "related_concept_ids": [
+        "shared.standard-version-and-support-evidence",
+        "shared.optional-value-state",
+        "shared.string-view-borrow",
+        "shared.file-streams",
+        "shared.container-generic-invariants"
+      ]
+    },
+    {
+      "source_objective_id": "chapter-124/section-024",
+      "decision": "unique",
+      "concept_id": "unique.rip.cxx-standard-history.cxx03-correction-history",
+      "label": "C++03 correction history",
+      "rationale": "This objective contrasts C++03 defect corrections with C++98 and avoids treating defect reports as a wholly new revision. LearnCpp B begins with C++11, so there is no matching historical comparison objective.",
+      "related_concept_ids": [
+        "shared.standard-version-and-support-evidence",
+        "shared.undefined-behavior-and-valid-execution"
+      ]
+    },
+    {
+      "source_objective_id": "chapter-124/section-025",
+      "decision": "unique",
+      "concept_id": "unique.rip.cxx-standard-history.cxx03-source-compatibility-change",
+      "label": "C++03 source compatibility change",
+      "rationale": "This objective reviews one C++03 language change and determines whether it changed source compatibility or clarified behavior. LearnCpp B has no C++03 lesson, and its modern feature exercises do not test this historical distinction.",
+      "related_concept_ids": [
+        "shared.standard-version-and-support-evidence",
+        "shared.compiler-linker-diagnostic-phases"
+      ]
+    },
+    {
+      "source_objective_id": "chapter-124/section-026",
+      "decision": "unique",
+      "concept_id": "unique.rip.cxx-standard-history.cxx98-standardization-milestone",
+      "label": "C++98 standardization milestone",
+      "rationale": "This objective explains the first C++ standardization milestone and identifies a facility it introduced. LearnCpp B covers later revisions, so no objective is a direct counterpart for the C++98 milestone.",
+      "related_concept_ids": [
+        "shared.standard-version-and-support-evidence",
+        "shared.translation-unit-headers-and-odr"
+      ]
+    },
+    {
+      "source_objective_id": "chapter-124/section-027",
+      "decision": "unique",
+      "concept_id": "unique.rip.cxx-standard-history.cpp98-versus-c90-language-comparison",
+      "label": "C++98 versus C89/C90 language comparison",
+      "rationale": "This objective compares selected C++98 features against C89/C90 while warning against assuming identical semantics. LearnCpp B does not cover this C/C++ historical comparison.",
+      "related_concept_ids": [
+        "shared.standard-version-and-support-evidence",
+        "shared.fundamental-type-domains",
+        "shared.function-declaration-call-and-return"
+      ]
+    },
+    {
+      "source_objective_id": "chapter-124/section-028",
+      "decision": "unique",
+      "concept_id": "unique.rip.cxx-standard-history.cxx98-library-extension-survey",
+      "label": "C++98 library extension survey",
+      "rationale": "This objective identifies C++98 library additions and compares their public surface with C without inferring implementation internals. LearnCpp B focuses on later standards, so this historical library comparison remains unique.",
+      "related_concept_ids": [
+        "shared.standard-version-and-support-evidence",
+        "shared.container-generic-invariants",
+        "shared.file-streams"
+      ]
+    },
+    {
+      "source_objective_id": "chapter-124/section-029",
+      "decision": "unique",
+      "concept_id": "unique.rip.cxx-standard-history.cxx20-feature-map",
+      "label": "C++20 feature map",
+      "rationale": "This objective synthesizes concepts, ranges, modules, coroutines, calendar/time-zone support, and library additions while marking availability. LearnCpp B.4 treats these features in separate objectives; this version-level feature map is not equivalent to one feature lesson.",
+      "related_concept_ids": [
+        "shared.standard-version-and-support-evidence",
+        "shared.templates-constraints-detection",
+        "shared.iterators",
+        "shared.translation-unit-headers-and-odr",
+        "shared.performance-measurement-method"
+      ]
+    },
+    {
+      "source_objective_id": "chapter-124/section-030",
+      "decision": "unique",
+      "concept_id": "unique.rip.cxx-standard-history.cxx20-language-feature-probe",
+      "label": "C++20 language feature probe",
+      "rationale": "This objective requires a compiler support probe and preserved accepted/rejected evidence for a C++20 language feature. LearnCpp B.4 has feature-specific capability probes, but not this reusable standard-mode evidence procedure as the same objective.",
+      "related_concept_ids": [
+        "shared.standard-version-and-support-evidence",
+        "shared.compiler-linker-diagnostic-phases"
+      ]
+    },
+    {
+      "source_objective_id": "chapter-124/section-031",
+      "decision": "unique",
+      "concept_id": "unique.rip.cxx-standard-history.cxx20-library-feature-probe",
+      "label": "C++20 library feature probe",
+      "rationale": "This objective separately probes a C++20 library feature and classifies missing support as unsupported rather than a language failure. LearnCpp B.4 discusses particular library facilities, not this library-versus-language diagnostic protocol.",
+      "related_concept_ids": [
+        "shared.standard-version-and-support-evidence",
+        "shared.compiler-linker-diagnostic-phases"
+      ]
+    }
+  ]
+}

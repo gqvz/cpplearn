@@ -1,0 +1,2654 @@
+{
+  "source": "learncpp",
+  "entries": [
+    {
+      "id": "https://www.learncpp.com/cpp-tutorial/a1-static-and-dynamic-libraries/",
+      "objectives": [
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/a1-static-and-dynamic-libraries/#objective-001",
+          "concept_id": "learncpp.A.a1-static-and-dynamic-libraries.001",
+          "description": "Compare static archives and shared objects by link-time inclusion, runtime loading, update/deployment model, and process dependencies; use Linux .a/.so terminology correctly.",
+          "teaching_stage": "59a",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "59a.static-link"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "59a.static-link.evidence"
+          ],
+          "version": "LearnCpp source objective qualified for the course C++20 Linux target; historical instructions are reinterpreted for the current build and language mode.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_APPENDICES_LABS.md",
+          "source_evidence": {
+            "toc_title": "A.1 — Static and dynamic libraries",
+            "url": "https://www.learncpp.com/cpp-tutorial/a1-static-and-dynamic-libraries/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "95ae6050d0e9f328c20017dbec20b8b57d0bb97bd7ce47e5995f25ae16b4fe8d",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction; mapped each substantive objective to original server-related work and explicitly qualified historical/version-specific claims."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/a1-static-and-dynamic-libraries/#objective-002",
+          "concept_id": "learncpp.A.a1-static-and-dynamic-libraries.002",
+          "description": "Trace a library through public headers, compile include paths, link inputs, and runtime loader search; separate each failure class with one reproducible target.",
+          "teaching_stage": "59a",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "59a.server"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "59a.review"
+          ],
+          "version": "LearnCpp source objective qualified for the course C++20 Linux target; historical instructions are reinterpreted for the current build and language mode.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_APPENDICES_LABS.md",
+          "source_evidence": {
+            "toc_title": "A.1 — Static and dynamic libraries",
+            "url": "https://www.learncpp.com/cpp-tutorial/a1-static-and-dynamic-libraries/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "95ae6050d0e9f328c20017dbec20b8b57d0bb97bd7ce47e5995f25ae16b4fe8d",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction; mapped each substantive objective to original server-related work and explicitly qualified historical/version-specific claims."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/a1-static-and-dynamic-libraries/#objective-003",
+          "concept_id": "learncpp.A.a1-static-and-dynamic-libraries.003",
+          "description": "Build and inspect both static and shared codec libraries, then compare their exported symbols and runtime dependency requirements.",
+          "teaching_stage": "59a",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "59a.shared-link"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "59a.shared-link.evidence"
+          ],
+          "version": "LearnCpp source objective qualified for the course C++20 Linux target; historical instructions are reinterpreted for the current build and language mode.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_APPENDICES_LABS.md",
+          "source_evidence": {
+            "toc_title": "A.1 — Static and dynamic libraries",
+            "url": "https://www.learncpp.com/cpp-tutorial/a1-static-and-dynamic-libraries/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "95ae6050d0e9f328c20017dbec20b8b57d0bb97bd7ce47e5995f25ae16b4fe8d",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction; mapped each substantive objective to original server-related work and explicitly qualified historical/version-specific claims."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://www.learncpp.com/cpp-tutorial/a2-using-libraries-with-visual-studio-2005-express/",
+      "objectives": [
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/a2-using-libraries-with-visual-studio-2005-express/#objective-001",
+          "concept_id": "learncpp.A.a2-using-libraries-with-visual-studio-2005-express.001",
+          "description": "Translate the legacy Visual Studio instructions into the Linux CMake target: map include directories, library directories, linker inputs, and runtime dependencies, and identify obsolete IDE-specific steps.",
+          "teaching_stage": "59a",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "59a.lcA2_ide_to_cmake"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "59a.lcA2_ide_to_cmake.evidence"
+          ],
+          "version": "LearnCpp source objective qualified for the course C++20 Linux target; historical instructions are reinterpreted for the current build and language mode.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_APPENDICES_LABS.md",
+          "source_evidence": {
+            "toc_title": "A.2 — Using libraries with Visual Studio",
+            "url": "https://www.learncpp.com/cpp-tutorial/a2-using-libraries-with-visual-studio-2005-express/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "aa85b07acdc12cba153de449c8016ee239eb6a37d626e7f455e8195a17afadef",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction; mapped each substantive objective to original server-related work and explicitly qualified historical/version-specific claims."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://www.learncpp.com/cpp-tutorial/a3-using-libraries-with-codeblocks/",
+      "objectives": [
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/a3-using-libraries-with-codeblocks/#objective-001",
+          "concept_id": "learncpp.A.a3-using-libraries-with-codeblocks.001",
+          "description": "Translate the legacy Code::Blocks instructions into the course CMake target and classify each setting as compile include path, link search path/input, or runtime loader configuration.",
+          "teaching_stage": "59a",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "59a.lcA3_ide_to_cmake"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "59a.lcA3_ide_to_cmake.evidence"
+          ],
+          "version": "LearnCpp source objective qualified for the course C++20 Linux target; historical instructions are reinterpreted for the current build and language mode.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_APPENDICES_LABS.md",
+          "source_evidence": {
+            "toc_title": "A.3 — Using libraries with Code::Blocks",
+            "url": "https://www.learncpp.com/cpp-tutorial/a3-using-libraries-with-codeblocks/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "058603e21955963c68c380fe67ef3d9f4dd0e3c5162e4b70f57079cadd2bdba6",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction; mapped each substantive objective to original server-related work and explicitly qualified historical/version-specific claims."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://www.learncpp.com/cpp-tutorial/cpp-faq/",
+      "objectives": [
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/cpp-faq/#objective-001",
+          "concept_id": "learncpp.A.cpp-faq.001",
+          "description": "Avoid a namespace-wide using directive in a public API: qualify standard names or use a narrow declaration, then compile a deliberate name-collision case.",
+          "teaching_stage": "01",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "01.lcA4_namespace_directive"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "01.lcA4_namespace_directive.evidence"
+          ],
+          "version": "LearnCpp source objective qualified for the course C++20 Linux target; historical instructions are reinterpreted for the current build and language mode.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_APPENDICES_LABS.md",
+          "source_evidence": {
+            "toc_title": "A.4 — C++ FAQ",
+            "url": "https://www.learncpp.com/cpp-tutorial/cpp-faq/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "b8c71dfc77762c7358bad33297abbbbe2aa319ec16e91104758a42324fa7c5f2",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction; mapped each substantive objective to original server-related work and explicitly qualified historical/version-specific claims."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/cpp-faq/#objective-002",
+          "concept_id": "learncpp.A.cpp-faq.002",
+          "description": "Do not rely on transitive includes; include the header that declares each used standard type and compile a header consumer in isolation.",
+          "teaching_stage": "05",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "05.lcA4_transitive_include"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "05.lcA4_transitive_include.evidence"
+          ],
+          "version": "LearnCpp source objective qualified for the course C++20 Linux target; historical instructions are reinterpreted for the current build and language mode.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_APPENDICES_LABS.md",
+          "source_evidence": {
+            "toc_title": "A.4 — C++ FAQ",
+            "url": "https://www.learncpp.com/cpp-tutorial/cpp-faq/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "b8c71dfc77762c7358bad33297abbbbe2aa319ec16e91104758a42324fa7c5f2",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction; mapped each substantive objective to original server-related work and explicitly qualified historical/version-specific claims."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/cpp-faq/#objective-003",
+          "concept_id": "learncpp.A.cpp-faq.003",
+          "description": "A program that appears to work after undefined behavior has no stable correctness evidence; classify the cause and repair it before trusting outputs.",
+          "teaching_stage": "61",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "61.ub_taxonomy"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "61.ub_taxonomy"
+          ],
+          "version": "LearnCpp source objective qualified for the course C++20 Linux target; historical instructions are reinterpreted for the current build and language mode.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_APPENDICES_LABS.md",
+          "source_evidence": {
+            "toc_title": "A.4 — C++ FAQ",
+            "url": "https://www.learncpp.com/cpp-tutorial/cpp-faq/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "b8c71dfc77762c7358bad33297abbbbe2aa319ec16e91104758a42324fa7c5f2",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction; mapped each substantive objective to original server-related work and explicitly qualified historical/version-specific claims."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/cpp-faq/#objective-004",
+          "concept_id": "learncpp.A.cpp-faq.004",
+          "description": "Do not infer a required output from an undefined operation; replace the claim with a standards-grounded classification and a defined test.",
+          "teaching_stage": "61",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "61.ub_taxonomy"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "61.ub_taxonomy"
+          ],
+          "version": "LearnCpp source objective qualified for the course C++20 Linux target; historical instructions are reinterpreted for the current build and language mode.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_APPENDICES_LABS.md",
+          "source_evidence": {
+            "toc_title": "A.4 — C++ FAQ",
+            "url": "https://www.learncpp.com/cpp-tutorial/cpp-faq/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "b8c71dfc77762c7358bad33297abbbbe2aa319ec16e91104758a42324fa7c5f2",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction; mapped each substantive objective to original server-related work and explicitly qualified historical/version-specific claims."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/cpp-faq/#objective-005",
+          "concept_id": "learncpp.A.cpp-faq.005",
+          "description": "Reduce a surprising compile failure to a minimal translation unit, locate the first diagnostic, and distinguish a language error from a stale build or missing declaration.",
+          "teaching_stage": "06",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "06.lcA4_compile_diagnosis"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "06.lcA4_compile_diagnosis.evidence"
+          ],
+          "version": "LearnCpp source objective qualified for the course C++20 Linux target; historical instructions are reinterpreted for the current build and language mode.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_APPENDICES_LABS.md",
+          "source_evidence": {
+            "toc_title": "A.4 — C++ FAQ",
+            "url": "https://www.learncpp.com/cpp-tutorial/cpp-faq/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "b8c71dfc77762c7358bad33297abbbbe2aa319ec16e91104758a42324fa7c5f2",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction; mapped each substantive objective to original server-related work and explicitly qualified historical/version-specific claims."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/cpp-faq/#objective-006",
+          "concept_id": "learncpp.A.cpp-faq.006",
+          "description": "Make a module implementation include its own public header first so missing dependencies and declaration mismatches fail in the implementation translation unit.",
+          "teaching_stage": "05",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "05.lcA4_self_include"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "05.lcA4_self_include.evidence"
+          ],
+          "version": "LearnCpp source objective qualified for the course C++20 Linux target; historical instructions are reinterpreted for the current build and language mode.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_APPENDICES_LABS.md",
+          "source_evidence": {
+            "toc_title": "A.4 — C++ FAQ",
+            "url": "https://www.learncpp.com/cpp-tutorial/cpp-faq/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "b8c71dfc77762c7358bad33297abbbbe2aa319ec16e91104758a42324fa7c5f2",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction; mapped each substantive objective to original server-related work and explicitly qualified historical/version-specific claims."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/cpp-faq/#objective-007",
+          "concept_id": "learncpp.A.cpp-faq.007",
+          "description": "Keep declarations in headers and definitions in one source file; demonstrate why including a .cpp file can create duplicate definitions and unusual build coupling.",
+          "teaching_stage": "02",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "02.lcA4_cpp_include"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "02.lcA4_cpp_include.evidence"
+          ],
+          "version": "LearnCpp source objective qualified for the course C++20 Linux target; historical instructions are reinterpreted for the current build and language mode.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_APPENDICES_LABS.md",
+          "source_evidence": {
+            "toc_title": "A.4 — C++ FAQ",
+            "url": "https://www.learncpp.com/cpp-tutorial/cpp-faq/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "b8c71dfc77762c7358bad33297abbbbe2aa319ec16e91104758a42324fa7c5f2",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction; mapped each substantive objective to original server-related work and explicitly qualified historical/version-specific claims."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/cpp-faq/#objective-008",
+          "concept_id": "learncpp.A.cpp-faq.008",
+          "description": "Explain the special implicit success return at the end of main and contrast it with another non-void function, which still needs a valid return path.",
+          "teaching_stage": "01",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "01.lcA4_main_return"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "01.lcA4_main_return.evidence"
+          ],
+          "version": "LearnCpp source objective qualified for the course C++20 Linux target; historical instructions are reinterpreted for the current build and language mode.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_APPENDICES_LABS.md",
+          "source_evidence": {
+            "toc_title": "A.4 — C++ FAQ",
+            "url": "https://www.learncpp.com/cpp-tutorial/cpp-faq/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "b8c71dfc77762c7358bad33297abbbbe2aa319ec16e91104758a42324fa7c5f2",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction; mapped each substantive objective to original server-related work and explicitly qualified historical/version-specific claims."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/cpp-faq/#objective-009",
+          "concept_id": "learncpp.A.cpp-faq.009",
+          "description": "When a class template argument is missing, compare an explicit template argument with class template argument deduction and a deduction guide; verify the deduced type.",
+          "teaching_stage": "40a",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "40a.lc13_14.ctad-guides"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "40a.lc13_14.ctad-guides.evidence"
+          ],
+          "version": "LearnCpp source objective qualified for the course C++20 Linux target; historical instructions are reinterpreted for the current build and language mode.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_APPENDICES_LABS.md",
+          "source_evidence": {
+            "toc_title": "A.4 — C++ FAQ",
+            "url": "https://www.learncpp.com/cpp-tutorial/cpp-faq/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "b8c71dfc77762c7358bad33297abbbbe2aa319ec16e91104758a42324fa7c5f2",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction; mapped each substantive objective to original server-related work and explicitly qualified historical/version-specific claims."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/cpp-faq/#objective-010",
+          "concept_id": "learncpp.A.cpp-faq.010",
+          "description": "Top-level const on a by-value parameter constrains only the local copy and is not part of the caller-facing function type; avoid redundant const by-value returns.",
+          "teaching_stage": "13",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "13.lcA4_const_value_parameters"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "13.lcA4_const_value_parameters.evidence"
+          ],
+          "version": "LearnCpp source objective qualified for the course C++20 Linux target; historical instructions are reinterpreted for the current build and language mode.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_APPENDICES_LABS.md",
+          "source_evidence": {
+            "toc_title": "A.4 — C++ FAQ",
+            "url": "https://www.learncpp.com/cpp-tutorial/cpp-faq/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "b8c71dfc77762c7358bad33297abbbbe2aa319ec16e91104758a42324fa7c5f2",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction; mapped each substantive objective to original server-related work and explicitly qualified historical/version-specific claims."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/cpp-faq/#objective-011",
+          "concept_id": "learncpp.A.cpp-faq.011",
+          "description": "Use constexpr when a value must participate in compile-time checking; distinguish that requirement from ordinary runtime validation.",
+          "teaching_stage": "39",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "39.static_assert_contract"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "39.static_assert_contract"
+          ],
+          "version": "LearnCpp source objective qualified for the course C++20 Linux target; historical instructions are reinterpreted for the current build and language mode.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_APPENDICES_LABS.md",
+          "source_evidence": {
+            "toc_title": "A.4 — C++ FAQ",
+            "url": "https://www.learncpp.com/cpp-tutorial/cpp-faq/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "b8c71dfc77762c7358bad33297abbbbe2aa319ec16e91104758a42324fa7c5f2",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction; mapped each substantive objective to original server-related work and explicitly qualified historical/version-specific claims."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/cpp-faq/#objective-012",
+          "concept_id": "learncpp.A.cpp-faq.012",
+          "description": "An eligible constexpr function may execute at runtime when no constant expression is required; compare it with consteval and required constant-expression contexts.",
+          "teaching_stage": "39",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "39.lcA4_constexpr_eligible"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "39.lcA4_constexpr_eligible.evidence"
+          ],
+          "version": "LearnCpp source objective qualified for the course C++20 Linux target; historical instructions are reinterpreted for the current build and language mode.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_APPENDICES_LABS.md",
+          "source_evidence": {
+            "toc_title": "A.4 — C++ FAQ",
+            "url": "https://www.learncpp.com/cpp-tutorial/cpp-faq/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "b8c71dfc77762c7358bad33297abbbbe2aa319ec16e91104758a42324fa7c5f2",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction; mapped each substantive objective to original server-related work and explicitly qualified historical/version-specific claims."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/cpp-faq/#objective-013",
+          "concept_id": "learncpp.A.cpp-faq.013",
+          "description": "Sequence state-changing reads as separate statements instead of relying on argument evaluation order; name the C++ version when describing the sequencing guarantee.",
+          "teaching_stage": "07a",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "07a.lcA4_input_sequence"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "07a.lcA4_input_sequence.evidence"
+          ],
+          "version": "LearnCpp source objective qualified for the course C++20 Linux target; historical instructions are reinterpreted for the current build and language mode.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_APPENDICES_LABS.md",
+          "source_evidence": {
+            "toc_title": "A.4 — C++ FAQ",
+            "url": "https://www.learncpp.com/cpp-tutorial/cpp-faq/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "b8c71dfc77762c7358bad33297abbbbe2aa319ec16e91104758a42324fa7c5f2",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction; mapped each substantive objective to original server-related work and explicitly qualified historical/version-specific claims."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/cpp-faq/#objective-014",
+          "concept_id": "learncpp.A.cpp-faq.014",
+          "description": "Turn an unanswered language question into a minimal probe plus a standards/reference lookup, then select additional practice from an unresolved source objective.",
+          "teaching_stage": "65b",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "65b.lcA4_practice_path"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "65b.lcA4_practice_path.evidence"
+          ],
+          "version": "LearnCpp source objective qualified for the course C++20 Linux target; historical instructions are reinterpreted for the current build and language mode.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_APPENDICES_LABS.md",
+          "source_evidence": {
+            "toc_title": "A.4 — C++ FAQ",
+            "url": "https://www.learncpp.com/cpp-tutorial/cpp-faq/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "b8c71dfc77762c7358bad33297abbbbe2aa319ec16e91104758a42324fa7c5f2",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction; mapped each substantive objective to original server-related work and explicitly qualified historical/version-specific claims."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://www.learncpp.com/cpp-tutorial/constexpr-functions/",
+      "objectives": [
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/constexpr-functions/#objective-001",
+          "concept_id": "learncpp.F.constexpr-functions.001",
+          "description": "A constexpr function is eligible for constant-expression evaluation only when its definition and arguments satisfy the rules; compare a normal helper call that is rejected in a required constant-expression initializer.",
+          "teaching_stage": "39",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "39.consteval.01"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "39.consteval.01.evidence"
+          ],
+          "version": "LearnCpp source objective qualified for the course C++20 Linux target; historical instructions are reinterpreted for the current build and language mode.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_APPENDICES_LABS.md",
+          "source_evidence": {
+            "toc_title": "F.1 — Constexpr functions",
+            "url": "https://www.learncpp.com/cpp-tutorial/constexpr-functions/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "7d5e4ffc1e7d03ba00555c7d288c8622b504501943e30bd9857f8543f6ca71a2",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction; mapped each substantive objective to original server-related work and explicitly qualified historical/version-specific claims."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://www.learncpp.com/cpp-tutorial/constexpr-functions-part-2/",
+      "objectives": [
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/constexpr-functions-part-2/#objective-001",
+          "concept_id": "learncpp.F.constexpr-functions-part-2.001",
+          "description": "Compile-time execution is guaranteed only in a context that requires a constant expression; an eligible constexpr call initializing an ordinary variable may execute at runtime.",
+          "teaching_stage": "39",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "39.consteval.03"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "39.consteval.03.evidence"
+          ],
+          "version": "LearnCpp source objective qualified for the course C++20 Linux target; historical instructions are reinterpreted for the current build and language mode.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_APPENDICES_LABS.md",
+          "source_evidence": {
+            "toc_title": "F.2 — Constexpr functions (part 2)",
+            "url": "https://www.learncpp.com/cpp-tutorial/constexpr-functions-part-2/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "c026bca65df4acc0b3d313395add070953dcb5681c9d7936e76766813f569d66",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction; mapped each substantive objective to original server-related work and explicitly qualified historical/version-specific claims."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/constexpr-functions-part-2/#objective-002",
+          "concept_id": "learncpp.F.constexpr-functions-part-2.002",
+          "description": "A function may compile for runtime use while failing in a required constant-expression context; test both calls and record the constexpr-specific diagnostic.",
+          "teaching_stage": "39",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "39.consteval.01"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "39.consteval.01.evidence"
+          ],
+          "version": "LearnCpp source objective qualified for the course C++20 Linux target; historical instructions are reinterpreted for the current build and language mode.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_APPENDICES_LABS.md",
+          "source_evidence": {
+            "toc_title": "F.2 — Constexpr functions (part 2)",
+            "url": "https://www.learncpp.com/cpp-tutorial/constexpr-functions-part-2/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "c026bca65df4acc0b3d313395add070953dcb5681c9d7936e76766813f569d66",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction; mapped each substantive objective to original server-related work and explicitly qualified historical/version-specific claims."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://www.learncpp.com/cpp-tutorial/constexpr-functions-part-4/",
+      "objectives": [
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/constexpr-functions-part-4/#objective-001",
+          "concept_id": "learncpp.F.constexpr-functions-part-4.001",
+          "description": "During constant evaluation, constexpr/consteval functions may mutate ordinary local variables and parameters as part of the evaluation; verify the final result with static_assert.",
+          "teaching_stage": "39",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "39.consteval.02"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "39.consteval.02.evidence"
+          ],
+          "version": "LearnCpp source objective qualified for the course C++20 Linux target; historical instructions are reinterpreted for the current build and language mode.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_APPENDICES_LABS.md",
+          "source_evidence": {
+            "toc_title": "F.4 — Constexpr functions (part 4)",
+            "url": "https://www.learncpp.com/cpp-tutorial/constexpr-functions-part-4/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "215a660af6845d438ea1c0c01735ef88b20df2f490a4db3d7c537d05d5ec6567",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction; mapped each substantive objective to original server-related work and explicitly qualified historical/version-specific claims."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/constexpr-functions-part-4/#objective-002",
+          "concept_id": "learncpp.F.constexpr-functions-part-4.002",
+          "description": "Trace constexpr calls from an immediate function using parameter/local values that are known during evaluation; separate this rule from declaring those local variables constexpr.",
+          "teaching_stage": "39",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "39.consteval.04"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "39.consteval.04.evidence"
+          ],
+          "version": "LearnCpp source objective qualified for the course C++20 Linux target; historical instructions are reinterpreted for the current build and language mode.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_APPENDICES_LABS.md",
+          "source_evidence": {
+            "toc_title": "F.4 — Constexpr functions (part 4)",
+            "url": "https://www.learncpp.com/cpp-tutorial/constexpr-functions-part-4/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "215a660af6845d438ea1c0c01735ef88b20df2f490a4db3d7c537d05d5ec6567",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction; mapped each substantive objective to original server-related work and explicitly qualified historical/version-specific claims."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://www.learncpp.com/cpp-tutorial/chapter-f-summary-and-quiz/",
+      "objectives": [
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/chapter-f-summary-and-quiz/#objective-001",
+          "concept_id": "learncpp.F.chapter-f-summary-and-quiz.001",
+          "description": "Distinguish constexpr permission from consteval requirement and show one required compile-time call plus a runtime-eligible constexpr call.",
+          "teaching_stage": "39",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "39.consteval.01"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "39.consteval.01.evidence"
+          ],
+          "version": "LearnCpp source objective qualified for the course C++20 Linux target; historical instructions are reinterpreted for the current build and language mode.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_APPENDICES_LABS.md",
+          "source_evidence": {
+            "toc_title": "F.X — Chapter F summary and quiz",
+            "url": "https://www.learncpp.com/cpp-tutorial/chapter-f-summary-and-quiz/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "d9b3934fc698b7c8f59f41139f83d1aaedcac1916be2c71758e905157b8ee310",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction; mapped each substantive objective to original server-related work and explicitly qualified historical/version-specific claims."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/chapter-f-summary-and-quiz/#objective-002",
+          "concept_id": "learncpp.F.chapter-f-summary-and-quiz.002",
+          "description": "Repair a server calculation by making only its constant inputs/operations compile-time where required; preserve runtime input and avoid marking it constexpr by assumption.",
+          "teaching_stage": "39",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "39.consteval.03"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "39.consteval.03.evidence"
+          ],
+          "version": "LearnCpp source objective qualified for the course C++20 Linux target; historical instructions are reinterpreted for the current build and language mode.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_APPENDICES_LABS.md",
+          "source_evidence": {
+            "toc_title": "F.X — Chapter F summary and quiz",
+            "url": "https://www.learncpp.com/cpp-tutorial/chapter-f-summary-and-quiz/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "d9b3934fc698b7c8f59f41139f83d1aaedcac1916be2c71758e905157b8ee310",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction; mapped each substantive objective to original server-related work and explicitly qualified historical/version-specific claims."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://www.learncpp.com/cpp-tutorial/appendix-c-the-end/",
+      "objectives": [
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/appendix-c-the-end/#objective-001",
+          "concept_id": "learncpp.C.appendix-c-the-end.001",
+          "description": "Choose a concrete next study direction from data structures/algorithms, standard-library facilities, concurrency, or platform tooling; cite one reference and specify a small server-related experiment.",
+          "teaching_stage": "65b",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "65b.lcC1_next_steps"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "65b.lcC1_next_steps.evidence"
+          ],
+          "version": "LearnCpp source objective qualified for the course C++20 Linux target; historical instructions are reinterpreted for the current build and language mode.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_APPENDICES_LABS.md",
+          "source_evidence": {
+            "toc_title": "C.1 — The end?",
+            "url": "https://www.learncpp.com/cpp-tutorial/appendix-c-the-end/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "d1a2a67155397718542857112a4959c749907952fdb71880bd4db29ee928078f",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction; mapped each substantive objective to original server-related work and explicitly qualified historical/version-specific claims."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/appendix-c-the-end/#objective-002",
+          "concept_id": "learncpp.C.appendix-c-the-end.002",
+          "description": "Use the finished course ledger to identify one mapped and one pending objective, then write a deliberate practice plan that uses an original exercise and a primary reference.",
+          "teaching_stage": "65b",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "65b.lcA4_practice_path"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "65b.lcA4_practice_path.evidence"
+          ],
+          "version": "LearnCpp source objective qualified for the course C++20 Linux target; historical instructions are reinterpreted for the current build and language mode.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_APPENDICES_LABS.md",
+          "source_evidence": {
+            "toc_title": "C.1 — The end?",
+            "url": "https://www.learncpp.com/cpp-tutorial/appendix-c-the-end/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "d1a2a67155397718542857112a4959c749907952fdb71880bd4db29ee928078f",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction; mapped each substantive objective to original server-related work and explicitly qualified historical/version-specific claims."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c11/",
+      "objectives": [
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c11/#objective-001",
+          "concept_id": "learncpp.B.introduction-to-c11.001",
+          "description": "Use auto for local types when it preserves the intended value/reference/const category; test a copy and borrowed form on a server range.",
+          "teaching_stage": "07a",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "lc10_8.objective.01"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "lc10_8.objective.01.evidence"
+          ],
+          "version": "LearnCpp source objective qualified for the course C++20 Linux target; historical instructions are reinterpreted for the current build and language mode.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_APPENDICES_LABS.md",
+          "source_evidence": {
+            "toc_title": "B.1 — Introduction to C++11",
+            "url": "https://www.learncpp.com/cpp-tutorial/introduction-to-c11/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "1ad17b355ba2a060ee43f2618bc506aa1a277dc3e17f0a71f3099e4b634eb0e1",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction; mapped each substantive objective to original server-related work and explicitly qualified historical/version-specific claims."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c11/#objective-002",
+          "concept_id": "learncpp.B.introduction-to-c11.002",
+          "description": "Treat char16_t and char32_t as distinct code-unit types, not automatically as UTF-8 wire bytes; inspect literal types and define conversion at a boundary.",
+          "teaching_stage": "08",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "08.lcB1_unicode_literal_types"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "08.lcB1_unicode_literal_types.evidence"
+          ],
+          "version": "LearnCpp source objective qualified for the course C++20 Linux target; historical instructions are reinterpreted for the current build and language mode.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_APPENDICES_LABS.md",
+          "source_evidence": {
+            "toc_title": "B.1 — Introduction to C++11",
+            "url": "https://www.learncpp.com/cpp-tutorial/introduction-to-c11/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "1ad17b355ba2a060ee43f2618bc506aa1a277dc3e17f0a71f3099e4b634eb0e1",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction; mapped each substantive objective to original server-related work and explicitly qualified historical/version-specific claims."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c11/#objective-003",
+          "concept_id": "learncpp.B.introduction-to-c11.003",
+          "description": "Use constexpr/static_assert to make a protocol invariant compile-time checkable while retaining runtime checks for configuration input.",
+          "teaching_stage": "39",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "lc11_1.objective.01"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "lc11_1.objective.01.evidence"
+          ],
+          "version": "LearnCpp source objective qualified for the course C++20 Linux target; historical instructions are reinterpreted for the current build and language mode.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_APPENDICES_LABS.md",
+          "source_evidence": {
+            "toc_title": "B.1 — Introduction to C++11",
+            "url": "https://www.learncpp.com/cpp-tutorial/introduction-to-c11/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "1ad17b355ba2a060ee43f2618bc506aa1a277dc3e17f0a71f3099e4b634eb0e1",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction; mapped each substantive objective to original server-related work and explicitly qualified historical/version-specific claims."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c11/#objective-004",
+          "concept_id": "learncpp.B.introduction-to-c11.004",
+          "description": "Use decltype when an exact expression-derived type is needed; compare decltype(name) with decltype((name)) and auto deduction.",
+          "teaching_stage": "39",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "rip036.s001"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "rip036.s001.evidence"
+          ],
+          "version": "LearnCpp source objective qualified for the course C++20 Linux target; historical instructions are reinterpreted for the current build and language mode.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_APPENDICES_LABS.md",
+          "source_evidence": {
+            "toc_title": "B.1 — Introduction to C++11",
+            "url": "https://www.learncpp.com/cpp-tutorial/introduction-to-c11/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "1ad17b355ba2a060ee43f2618bc506aa1a277dc3e17f0a71f3099e4b634eb0e1",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction; mapped each substantive objective to original server-related work and explicitly qualified historical/version-specific claims."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c11/#objective-005",
+          "concept_id": "learncpp.B.introduction-to-c11.005",
+          "description": "Use defaulted special members when their memberwise behavior is correct and deleted functions to prohibit invalid copies; test the resulting type traits/call diagnostics.",
+          "teaching_stage": "15a",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "15a.copy_assignment"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "15a.copy_assignment"
+          ],
+          "version": "LearnCpp source objective qualified for the course C++20 Linux target; historical instructions are reinterpreted for the current build and language mode.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_APPENDICES_LABS.md",
+          "source_evidence": {
+            "toc_title": "B.1 — Introduction to C++11",
+            "url": "https://www.learncpp.com/cpp-tutorial/introduction-to-c11/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "1ad17b355ba2a060ee43f2618bc506aa1a277dc3e17f0a71f3099e4b634eb0e1",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction; mapped each substantive objective to original server-related work and explicitly qualified historical/version-specific claims."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c11/#objective-006",
+          "concept_id": "learncpp.B.introduction-to-c11.006",
+          "description": "Delegate constructor setup to one canonical constructor so validated defaults are initialized consistently.",
+          "teaching_stage": "13",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "13.lc14_12.delegating-constructors"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "13.lc14_12.delegating-constructors.evidence"
+          ],
+          "version": "LearnCpp source objective qualified for the course C++20 Linux target; historical instructions are reinterpreted for the current build and language mode.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_APPENDICES_LABS.md",
+          "source_evidence": {
+            "toc_title": "B.1 — Introduction to C++11",
+            "url": "https://www.learncpp.com/cpp-tutorial/introduction-to-c11/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "1ad17b355ba2a060ee43f2618bc506aa1a277dc3e17f0a71f3099e4b634eb0e1",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction; mapped each substantive objective to original server-related work and explicitly qualified historical/version-specific claims."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c11/#objective-007",
+          "concept_id": "learncpp.B.introduction-to-c11.007",
+          "description": "Use scoped enums for state IDs that should not implicitly become integers; make conversions explicit at the wire boundary.",
+          "teaching_stage": "13",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "13.lc13_6.scoped-enums"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "13.lc13_6.scoped-enums.evidence"
+          ],
+          "version": "LearnCpp source objective qualified for the course C++20 Linux target; historical instructions are reinterpreted for the current build and language mode.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_APPENDICES_LABS.md",
+          "source_evidence": {
+            "toc_title": "B.1 — Introduction to C++11",
+            "url": "https://www.learncpp.com/cpp-tutorial/introduction-to-c11/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "1ad17b355ba2a060ee43f2618bc506aa1a277dc3e17f0a71f3099e4b634eb0e1",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction; mapped each substantive objective to original server-related work and explicitly qualified historical/version-specific claims."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c11/#objective-008",
+          "concept_id": "learncpp.B.introduction-to-c11.008",
+          "description": "Use extern template declarations only with a matching explicit instantiation and linkable definition; inspect compile/link boundaries across translation units.",
+          "teaching_stage": "40a",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "40a.lcB1_extern_templates"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "40a.lcB1_extern_templates.evidence"
+          ],
+          "version": "LearnCpp source objective qualified for the course C++20 Linux target; historical instructions are reinterpreted for the current build and language mode.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_APPENDICES_LABS.md",
+          "source_evidence": {
+            "toc_title": "B.1 — Introduction to C++11",
+            "url": "https://www.learncpp.com/cpp-tutorial/introduction-to-c11/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "1ad17b355ba2a060ee43f2618bc506aa1a277dc3e17f0a71f3099e4b634eb0e1",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction; mapped each substantive objective to original server-related work and explicitly qualified historical/version-specific claims."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c11/#objective-009",
+          "concept_id": "learncpp.B.introduction-to-c11.009",
+          "description": "Use lambda expressions for short behavior-local callbacks and choose capture modes that preserve ownership/lifetime across deferred execution.",
+          "teaching_stage": "41",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "41.lambda_algorithms"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "41.lambda_algorithms"
+          ],
+          "version": "LearnCpp source objective qualified for the course C++20 Linux target; historical instructions are reinterpreted for the current build and language mode.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_APPENDICES_LABS.md",
+          "source_evidence": {
+            "toc_title": "B.1 — Introduction to C++11",
+            "url": "https://www.learncpp.com/cpp-tutorial/introduction-to-c11/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "1ad17b355ba2a060ee43f2618bc506aa1a277dc3e17f0a71f3099e4b634eb0e1",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction; mapped each substantive objective to original server-related work and explicitly qualified historical/version-specific claims."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c11/#objective-010",
+          "concept_id": "learncpp.B.introduction-to-c11.010",
+          "description": "Compare long long with fixed-width integer types and avoid using its host object size as a protocol width.",
+          "teaching_stage": "07a",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "07a.lcB1_long_long"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "07a.lcB1_long_long.evidence"
+          ],
+          "version": "LearnCpp source objective qualified for the course C++20 Linux target; historical instructions are reinterpreted for the current build and language mode.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_APPENDICES_LABS.md",
+          "source_evidence": {
+            "toc_title": "B.1 — Introduction to C++11",
+            "url": "https://www.learncpp.com/cpp-tutorial/introduction-to-c11/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "1ad17b355ba2a060ee43f2618bc506aa1a277dc3e17f0a71f3099e4b634eb0e1",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction; mapped each substantive objective to original server-related work and explicitly qualified historical/version-specific claims."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c11/#objective-011",
+          "concept_id": "learncpp.B.introduction-to-c11.011",
+          "description": "Move construction and assignment transfer resources when the source may be consumed; test moved-from validity and copy/move selection.",
+          "teaching_stage": "15a",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "15a.copy_assignment"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "15a.copy_assignment"
+          ],
+          "version": "LearnCpp source objective qualified for the course C++20 Linux target; historical instructions are reinterpreted for the current build and language mode.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_APPENDICES_LABS.md",
+          "source_evidence": {
+            "toc_title": "B.1 — Introduction to C++11",
+            "url": "https://www.learncpp.com/cpp-tutorial/introduction-to-c11/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "1ad17b355ba2a060ee43f2618bc506aa1a277dc3e17f0a71f3099e4b634eb0e1",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction; mapped each substantive objective to original server-related work and explicitly qualified historical/version-specific claims."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c11/#objective-012",
+          "concept_id": "learncpp.B.introduction-to-c11.012",
+          "description": "Treat noexcept as a truthful operation contract; test its effect on relocation rather than claiming every move is nonthrowing.",
+          "teaching_stage": "15a",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "15a.lab"
+          ],
+          "checks": [
+            "15a.lab"
+          ],
+          "review_evidence": [
+            "15a.review"
+          ],
+          "version": "LearnCpp source objective qualified for the course C++20 Linux target; historical instructions are reinterpreted for the current build and language mode.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_APPENDICES_LABS.md",
+          "source_evidence": {
+            "toc_title": "B.1 — Introduction to C++11",
+            "url": "https://www.learncpp.com/cpp-tutorial/introduction-to-c11/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "1ad17b355ba2a060ee43f2618bc506aa1a277dc3e17f0a71f3099e4b634eb0e1",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction; mapped each substantive objective to original server-related work and explicitly qualified historical/version-specific claims."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c11/#objective-013",
+          "concept_id": "learncpp.B.introduction-to-c11.013",
+          "description": "Use nullptr for a null pointer value and distinguish it from integer zero in overload resolution and pointer APIs.",
+          "teaching_stage": "14a",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "14a.lc12_x.quiz-in-out-and-lifetime"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "14a.lc12_x.quiz-in-out-and-lifetime.evidence"
+          ],
+          "version": "LearnCpp source objective qualified for the course C++20 Linux target; historical instructions are reinterpreted for the current build and language mode.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_APPENDICES_LABS.md",
+          "source_evidence": {
+            "toc_title": "B.1 — Introduction to C++11",
+            "url": "https://www.learncpp.com/cpp-tutorial/introduction-to-c11/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "1ad17b355ba2a060ee43f2618bc506aa1a277dc3e17f0a71f3099e4b634eb0e1",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction; mapped each substantive objective to original server-related work and explicitly qualified historical/version-specific claims."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c11/#objective-014",
+          "concept_id": "learncpp.B.introduction-to-c11.014",
+          "description": "Use override to verify intended virtual replacement and final only to deliberately close further override/inheritance.",
+          "teaching_stage": "33",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "33.virtual_overrides"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "33.virtual_overrides"
+          ],
+          "version": "LearnCpp source objective qualified for the course C++20 Linux target; historical instructions are reinterpreted for the current build and language mode.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_APPENDICES_LABS.md",
+          "source_evidence": {
+            "toc_title": "B.1 — Introduction to C++11",
+            "url": "https://www.learncpp.com/cpp-tutorial/introduction-to-c11/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "1ad17b355ba2a060ee43f2618bc506aa1a277dc3e17f0a71f3099e4b634eb0e1",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction; mapped each substantive objective to original server-related work and explicitly qualified historical/version-specific claims."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c11/#objective-015",
+          "concept_id": "learncpp.B.introduction-to-c11.015",
+          "description": "Use range-for when the range contract is clear; choose references for mutation/avoiding copies and preserve iterator invalidation rules.",
+          "teaching_stage": "20a",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "20a.lc16_8.range-for"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "20a.lc16_8.range-for.evidence"
+          ],
+          "version": "LearnCpp source objective qualified for the course C++20 Linux target; historical instructions are reinterpreted for the current build and language mode.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_APPENDICES_LABS.md",
+          "source_evidence": {
+            "toc_title": "B.1 — Introduction to C++11",
+            "url": "https://www.learncpp.com/cpp-tutorial/introduction-to-c11/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "1ad17b355ba2a060ee43f2618bc506aa1a277dc3e17f0a71f3099e4b634eb0e1",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction; mapped each substantive objective to original server-related work and explicitly qualified historical/version-specific claims."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c11/#objective-016",
+          "concept_id": "learncpp.B.introduction-to-c11.016",
+          "description": "Rvalue references enable overloads for consumable expressions; keep expression category separate from the type/name of a named reference variable.",
+          "teaching_stage": "15a",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "15a.lc16_5.return-vector-move"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "15a.lc16_5.return-vector-move.evidence"
+          ],
+          "version": "LearnCpp source objective qualified for the course C++20 Linux target; historical instructions are reinterpreted for the current build and language mode.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_APPENDICES_LABS.md",
+          "source_evidence": {
+            "toc_title": "B.1 — Introduction to C++11",
+            "url": "https://www.learncpp.com/cpp-tutorial/introduction-to-c11/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "1ad17b355ba2a060ee43f2618bc506aa1a277dc3e17f0a71f3099e4b634eb0e1",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction; mapped each substantive objective to original server-related work and explicitly qualified historical/version-specific claims."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c11/#objective-017",
+          "concept_id": "learncpp.B.introduction-to-c11.017",
+          "description": "Use static_assert for constraints that must be rejected during translation and keep runtime validation for packet/config values.",
+          "teaching_stage": "39",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "39.static_assert_contract"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "39.static_assert_contract"
+          ],
+          "version": "LearnCpp source objective qualified for the course C++20 Linux target; historical instructions are reinterpreted for the current build and language mode.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_APPENDICES_LABS.md",
+          "source_evidence": {
+            "toc_title": "B.1 — Introduction to C++11",
+            "url": "https://www.learncpp.com/cpp-tutorial/introduction-to-c11/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "1ad17b355ba2a060ee43f2618bc506aa1a277dc3e17f0a71f3099e4b634eb0e1",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction; mapped each substantive objective to original server-related work and explicitly qualified historical/version-specific claims."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c11/#objective-018",
+          "concept_id": "learncpp.B.introduction-to-c11.018",
+          "description": "Use initializer_list construction only when list semantics and const backing elements match the API; compare brace forms with size/value construction.",
+          "teaching_stage": "20a",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "20a.lc16_2.vector-init-list-vs-size"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "20a.lc16_2.vector-init-list-vs-size.evidence"
+          ],
+          "version": "LearnCpp source objective qualified for the course C++20 Linux target; historical instructions are reinterpreted for the current build and language mode.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_APPENDICES_LABS.md",
+          "source_evidence": {
+            "toc_title": "B.1 — Introduction to C++11",
+            "url": "https://www.learncpp.com/cpp-tutorial/introduction-to-c11/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "1ad17b355ba2a060ee43f2618bc506aa1a277dc3e17f0a71f3099e4b634eb0e1",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction; mapped each substantive objective to original server-related work and explicitly qualified historical/version-specific claims."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c11/#objective-019",
+          "concept_id": "learncpp.B.introduction-to-c11.019",
+          "description": "Use trailing return syntax when the return type depends on parameter expressions; compare it with an equivalent deduced or alias-based interface.",
+          "teaching_stage": "39",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "rip008.s006"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "rip008.s006.evidence"
+          ],
+          "version": "LearnCpp source objective qualified for the course C++20 Linux target; historical instructions are reinterpreted for the current build and language mode.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_APPENDICES_LABS.md",
+          "source_evidence": {
+            "toc_title": "B.1 — Introduction to C++11",
+            "url": "https://www.learncpp.com/cpp-tutorial/introduction-to-c11/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "1ad17b355ba2a060ee43f2618bc506aa1a277dc3e17f0a71f3099e4b634eb0e1",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction; mapped each substantive objective to original server-related work and explicitly qualified historical/version-specific claims."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c11/#objective-020",
+          "concept_id": "learncpp.B.introduction-to-c11.020",
+          "description": "Use aliases to name long server-facing types and alias templates to transform a type family; test that the alias does not create a new type.",
+          "teaching_stage": "40a",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "40a.aliases_templates"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "40a.aliases_templates"
+          ],
+          "version": "LearnCpp source objective qualified for the course C++20 Linux target; historical instructions are reinterpreted for the current build and language mode.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_APPENDICES_LABS.md",
+          "source_evidence": {
+            "toc_title": "B.1 — Introduction to C++11",
+            "url": "https://www.learncpp.com/cpp-tutorial/introduction-to-c11/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "1ad17b355ba2a060ee43f2618bc506aa1a277dc3e17f0a71f3099e4b634eb0e1",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction; mapped each substantive objective to original server-related work and explicitly qualified historical/version-specific claims."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c11/#objective-021",
+          "concept_id": "learncpp.B.introduction-to-c11.021",
+          "description": "Use uniform/list initialization to make aggregate intent visible and reject narrowing when required; do not assume all brace forms select the same constructor.",
+          "teaching_stage": "20a",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "20a.lc17_4.array-aggregate-braces"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "20a.lc17_4.array-aggregate-braces.evidence"
+          ],
+          "version": "LearnCpp source objective qualified for the course C++20 Linux target; historical instructions are reinterpreted for the current build and language mode.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_APPENDICES_LABS.md",
+          "source_evidence": {
+            "toc_title": "B.1 — Introduction to C++11",
+            "url": "https://www.learncpp.com/cpp-tutorial/introduction-to-c11/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "1ad17b355ba2a060ee43f2618bc506aa1a277dc3e17f0a71f3099e4b634eb0e1",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction; mapped each substantive objective to original server-related work and explicitly qualified historical/version-specific claims."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c11/#objective-022",
+          "concept_id": "learncpp.B.introduction-to-c11.022",
+          "description": "A user-defined literal can attach a checked domain meaning to a literal suffix; compare a bounded literal parser with an explicit named constructor.",
+          "teaching_stage": "63",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "63.lcB1_user_literals"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "63.lcB1_user_literals.evidence"
+          ],
+          "version": "LearnCpp source objective qualified for the course C++20 Linux target; historical instructions are reinterpreted for the current build and language mode.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_APPENDICES_LABS.md",
+          "source_evidence": {
+            "toc_title": "B.1 — Introduction to C++11",
+            "url": "https://www.learncpp.com/cpp-tutorial/introduction-to-c11/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "1ad17b355ba2a060ee43f2618bc506aa1a277dc3e17f0a71f3099e4b634eb0e1",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction; mapped each substantive objective to original server-related work and explicitly qualified historical/version-specific claims."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c11/#objective-023",
+          "concept_id": "learncpp.B.introduction-to-c11.023",
+          "description": "Use typed parameter packs for a compile-time list of arguments and compare them with C-style ellipsis, which cannot preserve argument types.",
+          "teaching_stage": "43a",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "43a.c_ellipsis"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "43a.c_ellipsis"
+          ],
+          "version": "LearnCpp source objective qualified for the course C++20 Linux target; historical instructions are reinterpreted for the current build and language mode.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_APPENDICES_LABS.md",
+          "source_evidence": {
+            "toc_title": "B.1 — Introduction to C++11",
+            "url": "https://www.learncpp.com/cpp-tutorial/introduction-to-c11/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "1ad17b355ba2a060ee43f2618bc506aa1a277dc3e17f0a71f3099e4b634eb0e1",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction; mapped each substantive objective to original server-related work and explicitly qualified historical/version-specific claims."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c11/#objective-024",
+          "concept_id": "learncpp.B.introduction-to-c11.024",
+          "description": "C++11 permits adjacent template closing brackets without an intervening space; verify the source-mode compatibility change with a nested server type.",
+          "teaching_stage": "40a",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "40a.lcB1_nested_closers"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "40a.lcB1_nested_closers.evidence"
+          ],
+          "version": "LearnCpp source objective qualified for the course C++20 Linux target; historical instructions are reinterpreted for the current build and language mode.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_APPENDICES_LABS.md",
+          "source_evidence": {
+            "toc_title": "B.1 — Introduction to C++11",
+            "url": "https://www.learncpp.com/cpp-tutorial/introduction-to-c11/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "1ad17b355ba2a060ee43f2618bc506aa1a277dc3e17f0a71f3099e4b634eb0e1",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction; mapped each substantive objective to original server-related work and explicitly qualified historical/version-specific claims."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c11/#objective-025",
+          "concept_id": "learncpp.B.introduction-to-c11.025",
+          "description": "Use thread_local for per-thread state, not for synchronization of shared world/player data; verify distinct worker instances.",
+          "teaching_stage": "47",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "47.lcB1_thread_local"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "47.lcB1_thread_local.evidence"
+          ],
+          "version": "LearnCpp source objective qualified for the course C++20 Linux target; historical instructions are reinterpreted for the current build and language mode.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_APPENDICES_LABS.md",
+          "source_evidence": {
+            "toc_title": "B.1 — Introduction to C++11",
+            "url": "https://www.learncpp.com/cpp-tutorial/introduction-to-c11/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "1ad17b355ba2a060ee43f2618bc506aa1a277dc3e17f0a71f3099e4b634eb0e1",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction; mapped each substantive objective to original server-related work and explicitly qualified historical/version-specific claims."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c11/#objective-026",
+          "concept_id": "learncpp.B.introduction-to-c11.026",
+          "description": "Choose hash-based lookup for registry membership only after specifying hash/equality and iteration-order requirements.",
+          "teaching_stage": "21",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "21.unordered_registry"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "21.unordered_registry"
+          ],
+          "version": "LearnCpp source objective qualified for the course C++20 Linux target; historical instructions are reinterpreted for the current build and language mode.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_APPENDICES_LABS.md",
+          "source_evidence": {
+            "toc_title": "B.1 — Introduction to C++11",
+            "url": "https://www.learncpp.com/cpp-tutorial/introduction-to-c11/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "1ad17b355ba2a060ee43f2618bc506aa1a277dc3e17f0a71f3099e4b634eb0e1",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction; mapped each substantive objective to original server-related work and explicitly qualified historical/version-specific claims."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c11/#objective-027",
+          "concept_id": "learncpp.B.introduction-to-c11.027",
+          "description": "Use a seeded random engine/distribution for reproducible procedural generation and distinguish deterministic test seeds from production entropy policy.",
+          "teaching_stage": "22",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "22.server"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "22.review"
+          ],
+          "version": "LearnCpp source objective qualified for the course C++20 Linux target; historical instructions are reinterpreted for the current build and language mode.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_APPENDICES_LABS.md",
+          "source_evidence": {
+            "toc_title": "B.1 — Introduction to C++11",
+            "url": "https://www.learncpp.com/cpp-tutorial/introduction-to-c11/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "1ad17b355ba2a060ee43f2618bc506aa1a277dc3e17f0a71f3099e4b634eb0e1",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction; mapped each substantive objective to original server-related work and explicitly qualified historical/version-specific claims."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c11/#objective-028",
+          "concept_id": "learncpp.B.introduction-to-c11.028",
+          "description": "Use reference_wrapper when a standard container must store references; document referent lifetime and distinguish it from ownership.",
+          "teaching_stage": "20a",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "20a.lc17_5.reference-wrapper"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "20a.lc17_5.reference-wrapper.evidence"
+          ],
+          "version": "LearnCpp source objective qualified for the course C++20 Linux target; historical instructions are reinterpreted for the current build and language mode.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_APPENDICES_LABS.md",
+          "source_evidence": {
+            "toc_title": "B.1 — Introduction to C++11",
+            "url": "https://www.learncpp.com/cpp-tutorial/introduction-to-c11/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "1ad17b355ba2a060ee43f2618bc506aa1a277dc3e17f0a71f3099e4b634eb0e1",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction; mapped each substantive objective to original server-related work and explicitly qualified historical/version-specific claims."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c11/#objective-029",
+          "concept_id": "learncpp.B.introduction-to-c11.029",
+          "description": "Use regex only for a bounded text grammar when its complexity and failure behavior fit; keep packet framing and binary validation in explicit codecs.",
+          "teaching_stage": "30",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "30.regex_match_search"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "30.regex_match_search"
+          ],
+          "version": "LearnCpp source objective qualified for the course C++20 Linux target; historical instructions are reinterpreted for the current build and language mode.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_APPENDICES_LABS.md",
+          "source_evidence": {
+            "toc_title": "B.1 — Introduction to C++11",
+            "url": "https://www.learncpp.com/cpp-tutorial/introduction-to-c11/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "1ad17b355ba2a060ee43f2618bc506aa1a277dc3e17f0a71f3099e4b634eb0e1",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction; mapped each substantive objective to original server-related work and explicitly qualified historical/version-specific claims."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c11/#objective-030",
+          "concept_id": "learncpp.B.introduction-to-c11.030",
+          "description": "Treat auto_ptr as a removed historical facility and use a move-only unique owner in current C++20 code.",
+          "teaching_stage": "16",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "16.smart_historical"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "16.smart_historical"
+          ],
+          "version": "LearnCpp source objective qualified for the course C++20 Linux target; historical instructions are reinterpreted for the current build and language mode.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_APPENDICES_LABS.md",
+          "source_evidence": {
+            "toc_title": "B.1 — Introduction to C++11",
+            "url": "https://www.learncpp.com/cpp-tutorial/introduction-to-c11/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "1ad17b355ba2a060ee43f2618bc506aa1a277dc3e17f0a71f3099e4b634eb0e1",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction; mapped each substantive objective to original server-related work and explicitly qualified historical/version-specific claims."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c11/#objective-031",
+          "concept_id": "learncpp.B.introduction-to-c11.031",
+          "description": "Use tuple for a fixed heterogeneous result only when a named result struct would not improve the protocol/domain contract.",
+          "teaching_stage": "19",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "19.results_tuple"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "19.results_tuple"
+          ],
+          "version": "LearnCpp source objective qualified for the course C++20 Linux target; historical instructions are reinterpreted for the current build and language mode.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_APPENDICES_LABS.md",
+          "source_evidence": {
+            "toc_title": "B.1 — Introduction to C++11",
+            "url": "https://www.learncpp.com/cpp-tutorial/introduction-to-c11/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "1ad17b355ba2a060ee43f2618bc506aa1a277dc3e17f0a71f3099e4b634eb0e1",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction; mapped each substantive objective to original server-related work and explicitly qualified historical/version-specific claims."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c11/#objective-032",
+          "concept_id": "learncpp.B.introduction-to-c11.032",
+          "description": "Use unique_ptr for exclusive dynamic ownership and make transfer explicit; prefer value containers for ordinary sequences.",
+          "teaching_stage": "16",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "16.smart_unique"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "16.smart_unique"
+          ],
+          "version": "LearnCpp source objective qualified for the course C++20 Linux target; historical instructions are reinterpreted for the current build and language mode.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_APPENDICES_LABS.md",
+          "source_evidence": {
+            "toc_title": "B.1 — Introduction to C++11",
+            "url": "https://www.learncpp.com/cpp-tutorial/introduction-to-c11/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "1ad17b355ba2a060ee43f2618bc506aa1a277dc3e17f0a71f3099e4b634eb0e1",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction; mapped each substantive objective to original server-related work and explicitly qualified historical/version-specific claims."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c20/",
+      "objectives": [
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c20/#objective-001",
+          "concept_id": "learncpp.B.introduction-to-c20.001",
+          "description": "Use abbreviated function templates to keep a small generic interface concise, while adding a concept when the accepted operation set must be constrained.",
+          "teaching_stage": "40a",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "40a.lcB4_concepts"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "40a.lcB4_concepts.evidence"
+          ],
+          "version": "LearnCpp source objective qualified for the course C++20 Linux target; historical instructions are reinterpreted for the current build and language mode.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_APPENDICES_LABS.md",
+          "source_evidence": {
+            "toc_title": "B.4 — Introduction to C++20",
+            "url": "https://www.learncpp.com/cpp-tutorial/introduction-to-c20/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "a079f5999537e2af61d71f08a1282604a2443202e718f926d3aa8aac8f807b7b",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction; mapped each substantive objective to original server-related work and explicitly qualified historical/version-specific claims."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c20/#objective-002",
+          "concept_id": "learncpp.B.introduction-to-c20.002",
+          "description": "Probe chrono calendar/time-zone support independently from core language mode and record library/compiler capability.",
+          "teaching_stage": "65b",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "65b.lcB4_chrono_timezones"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "65b.lcB4_chrono_timezones.evidence"
+          ],
+          "version": "LearnCpp source objective qualified for the course C++20 Linux target; historical instructions are reinterpreted for the current build and language mode.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_APPENDICES_LABS.md",
+          "source_evidence": {
+            "toc_title": "B.4 — Introduction to C++20",
+            "url": "https://www.learncpp.com/cpp-tutorial/introduction-to-c20/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "a079f5999537e2af61d71f08a1282604a2443202e718f926d3aa8aac8f807b7b",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction; mapped each substantive objective to original server-related work and explicitly qualified historical/version-specific claims."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c20/#objective-003",
+          "concept_id": "learncpp.B.introduction-to-c20.003",
+          "description": "Use concepts to state template requirements and verify both accepted and rejected codec types.",
+          "teaching_stage": "40a",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "40a.lcB4_concepts"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "40a.lcB4_concepts.evidence"
+          ],
+          "version": "LearnCpp source objective qualified for the course C++20 Linux target; historical instructions are reinterpreted for the current build and language mode.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_APPENDICES_LABS.md",
+          "source_evidence": {
+            "toc_title": "B.4 — Introduction to C++20",
+            "url": "https://www.learncpp.com/cpp-tutorial/introduction-to-c20/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "a079f5999537e2af61d71f08a1282604a2443202e718f926d3aa8aac8f807b7b",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction; mapped each substantive objective to original server-related work and explicitly qualified historical/version-specific claims."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c20/#objective-004",
+          "concept_id": "learncpp.B.introduction-to-c20.004",
+          "description": "Test constexpr dynamic_cast/typeid support in the selected C++20 implementation and distinguish specification from toolchain status.",
+          "teaching_stage": "35",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "35.lcB4_constexpr_rtti"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "35.lcB4_constexpr_rtti.evidence"
+          ],
+          "version": "LearnCpp source objective qualified for the course C++20 Linux target; historical instructions are reinterpreted for the current build and language mode.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_APPENDICES_LABS.md",
+          "source_evidence": {
+            "toc_title": "B.4 — Introduction to C++20",
+            "url": "https://www.learncpp.com/cpp-tutorial/introduction-to-c20/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "a079f5999537e2af61d71f08a1282604a2443202e718f926d3aa8aac8f807b7b",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction; mapped each substantive objective to original server-related work and explicitly qualified historical/version-specific claims."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c20/#objective-005",
+          "concept_id": "learncpp.B.introduction-to-c20.005",
+          "description": "Probe constexpr virtual calls only in a valid constant-evaluation context and report implementation constraints separately.",
+          "teaching_stage": "65b",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "65b.lcB4_constexpr_virtual"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "65b.lcB4_constexpr_virtual.evidence"
+          ],
+          "version": "LearnCpp source objective qualified for the course C++20 Linux target; historical instructions are reinterpreted for the current build and language mode.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_APPENDICES_LABS.md",
+          "source_evidence": {
+            "toc_title": "B.4 — Introduction to C++20",
+            "url": "https://www.learncpp.com/cpp-tutorial/introduction-to-c20/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "a079f5999537e2af61d71f08a1282604a2443202e718f926d3aa8aac8f807b7b",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction; mapped each substantive objective to original server-related work and explicitly qualified historical/version-specific claims."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c20/#objective-006",
+          "concept_id": "learncpp.B.introduction-to-c20.006",
+          "description": "Test constexpr try/catch against the applicable published standard and a later mode; do not accept a vendor extension as C++20 behavior.",
+          "teaching_stage": "65b",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "65b.lcB4_constexpr_try"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "65b.lcB4_constexpr_try.evidence"
+          ],
+          "version": "LearnCpp source objective qualified for the course C++20 Linux target; historical instructions are reinterpreted for the current build and language mode.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_APPENDICES_LABS.md",
+          "source_evidence": {
+            "toc_title": "B.4 — Introduction to C++20",
+            "url": "https://www.learncpp.com/cpp-tutorial/introduction-to-c20/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "a079f5999537e2af61d71f08a1282604a2443202e718f926d3aa8aac8f807b7b",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction; mapped each substantive objective to original server-related work and explicitly qualified historical/version-specific claims."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c20/#objective-007",
+          "concept_id": "learncpp.B.introduction-to-c20.007",
+          "description": "Use constinit to assert static initialization for shared compile-time server metadata; reject an initializer that requires dynamic initialization.",
+          "teaching_stage": "65b",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "65b.lcB4_constinit"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "65b.lcB4_constinit.evidence"
+          ],
+          "version": "LearnCpp source objective qualified for the course C++20 Linux target; historical instructions are reinterpreted for the current build and language mode.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_APPENDICES_LABS.md",
+          "source_evidence": {
+            "toc_title": "B.4 — Introduction to C++20",
+            "url": "https://www.learncpp.com/cpp-tutorial/introduction-to-c20/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "a079f5999537e2af61d71f08a1282604a2443202e718f926d3aa8aac8f807b7b",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction; mapped each substantive objective to original server-related work and explicitly qualified historical/version-specific claims."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c20/#objective-008",
+          "concept_id": "learncpp.B.introduction-to-c20.008",
+          "description": "Treat coroutines as an optional runtime abstraction with compiler, library, and build-system prerequisites; report unsupported capability without marking it passed.",
+          "teaching_stage": "65b",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "65b.lcB4_coroutines"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "65b.lcB4_coroutines.evidence"
+          ],
+          "version": "LearnCpp source objective qualified for the course C++20 Linux target; historical instructions are reinterpreted for the current build and language mode.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_APPENDICES_LABS.md",
+          "source_evidence": {
+            "toc_title": "B.4 — Introduction to C++20",
+            "url": "https://www.learncpp.com/cpp-tutorial/introduction-to-c20/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "a079f5999537e2af61d71f08a1282604a2443202e718f926d3aa8aac8f807b7b",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction; mapped each substantive objective to original server-related work and explicitly qualified historical/version-specific claims."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c20/#objective-009",
+          "concept_id": "learncpp.B.introduction-to-c20.009",
+          "description": "Use designated initialization for aggregate configuration with declaration-order designators; compare with constructors and ordinary aggregate braces.",
+          "teaching_stage": "65b",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "65b.lcB4_designated_initializers"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "65b.lcB4_designated_initializers.evidence"
+          ],
+          "version": "LearnCpp source objective qualified for the course C++20 Linux target; historical instructions are reinterpreted for the current build and language mode.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_APPENDICES_LABS.md",
+          "source_evidence": {
+            "toc_title": "B.4 — Introduction to C++20",
+            "url": "https://www.learncpp.com/cpp-tutorial/introduction-to-c20/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "a079f5999537e2af61d71f08a1282604a2443202e718f926d3aa8aac8f807b7b",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction; mapped each substantive objective to original server-related work and explicitly qualified historical/version-specific claims."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c20/#objective-010",
+          "concept_id": "learncpp.B.introduction-to-c20.010",
+          "description": "Use consteval for immediate helper calls that must be compile-time, and include a rejected runtime-input case.",
+          "teaching_stage": "39",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "39.consteval.02"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "39.consteval.02.evidence"
+          ],
+          "version": "LearnCpp source objective qualified for the course C++20 Linux target; historical instructions are reinterpreted for the current build and language mode.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_APPENDICES_LABS.md",
+          "source_evidence": {
+            "toc_title": "B.4 — Introduction to C++20",
+            "url": "https://www.learncpp.com/cpp-tutorial/introduction-to-c20/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "a079f5999537e2af61d71f08a1282604a2443202e718f926d3aa8aac8f807b7b",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction; mapped each substantive objective to original server-related work and explicitly qualified historical/version-specific claims."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c20/#objective-011",
+          "concept_id": "learncpp.B.introduction-to-c20.011",
+          "description": "Probe a module interface/import pair and document toolchain/build-cache support; retain header-based builds as the course target.",
+          "teaching_stage": "65b",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "65b.lcB4_modules"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "65b.lcB4_modules.evidence"
+          ],
+          "version": "LearnCpp source objective qualified for the course C++20 Linux target; historical instructions are reinterpreted for the current build and language mode.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_APPENDICES_LABS.md",
+          "source_evidence": {
+            "toc_title": "B.4 — Introduction to C++20",
+            "url": "https://www.learncpp.com/cpp-tutorial/introduction-to-c20/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "a079f5999537e2af61d71f08a1282604a2443202e718f926d3aa8aac8f807b7b",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction; mapped each substantive objective to original server-related work and explicitly qualified historical/version-specific claims."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c20/#objective-012",
+          "concept_id": "learncpp.B.introduction-to-c20.012",
+          "description": "Use ranges views for lazy filtering/transform only while the source range lifetime is valid; compare with the eager algorithm result.",
+          "teaching_stage": "65b",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "65b.lcB4_ranges"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "65b.lcB4_ranges.evidence"
+          ],
+          "version": "LearnCpp source objective qualified for the course C++20 Linux target; historical instructions are reinterpreted for the current build and language mode.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_APPENDICES_LABS.md",
+          "source_evidence": {
+            "toc_title": "B.4 — Introduction to C++20",
+            "url": "https://www.learncpp.com/cpp-tutorial/introduction-to-c20/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "a079f5999537e2af61d71f08a1282604a2443202e718f926d3aa8aac8f807b7b",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction; mapped each substantive objective to original server-related work and explicitly qualified historical/version-specific claims."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c20/#objective-013",
+          "concept_id": "learncpp.B.introduction-to-c20.013",
+          "description": "Use std::erase/erase_if to express removal intent and verify its result against container-specific iterator rules.",
+          "teaching_stage": "65b",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "65b.lcB4_std_erase"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "65b.lcB4_std_erase.evidence"
+          ],
+          "version": "LearnCpp source objective qualified for the course C++20 Linux target; historical instructions are reinterpreted for the current build and language mode.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_APPENDICES_LABS.md",
+          "source_evidence": {
+            "toc_title": "B.4 — Introduction to C++20",
+            "url": "https://www.learncpp.com/cpp-tutorial/introduction-to-c20/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "a079f5999537e2af61d71f08a1282604a2443202e718f926d3aa8aac8f807b7b",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction; mapped each substantive objective to original server-related work and explicitly qualified historical/version-specific claims."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c20/#objective-014",
+          "concept_id": "learncpp.B.introduction-to-c20.014",
+          "description": "Probe make_shared array ownership and destruction under the selected library; compare with vector where sequence mutation is needed.",
+          "teaching_stage": "65b",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "65b.lcB4_shared_ptr_arrays"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "65b.lcB4_shared_ptr_arrays.evidence"
+          ],
+          "version": "LearnCpp source objective qualified for the course C++20 Linux target; historical instructions are reinterpreted for the current build and language mode.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_APPENDICES_LABS.md",
+          "source_evidence": {
+            "toc_title": "B.4 — Introduction to C++20",
+            "url": "https://www.learncpp.com/cpp-tutorial/introduction-to-c20/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "a079f5999537e2af61d71f08a1282604a2443202e718f926d3aa8aac8f807b7b",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction; mapped each substantive objective to original server-related work and explicitly qualified historical/version-specific claims."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c20/#objective-015",
+          "concept_id": "learncpp.B.introduction-to-c20.015",
+          "description": "Use map::contains for membership without insertion and compare its semantics with find.",
+          "teaching_stage": "65b",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "65b.lcB4_map_contains"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "65b.lcB4_map_contains.evidence"
+          ],
+          "version": "LearnCpp source objective qualified for the course C++20 Linux target; historical instructions are reinterpreted for the current build and language mode.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_APPENDICES_LABS.md",
+          "source_evidence": {
+            "toc_title": "B.4 — Introduction to C++20",
+            "url": "https://www.learncpp.com/cpp-tutorial/introduction-to-c20/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "a079f5999537e2af61d71f08a1282604a2443202e718f926d3aa8aac8f807b7b",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction; mapped each substantive objective to original server-related work and explicitly qualified historical/version-specific claims."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c20/#objective-016",
+          "concept_id": "learncpp.B.introduction-to-c20.016",
+          "description": "Use span as a bounded borrowed view into packet storage and state the owner/lifetime precondition.",
+          "teaching_stage": "14a",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "14a.server"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "14a.review"
+          ],
+          "version": "LearnCpp source objective qualified for the course C++20 Linux target; historical instructions are reinterpreted for the current build and language mode.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_APPENDICES_LABS.md",
+          "source_evidence": {
+            "toc_title": "B.4 — Introduction to C++20",
+            "url": "https://www.learncpp.com/cpp-tutorial/introduction-to-c20/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "a079f5999537e2af61d71f08a1282604a2443202e718f926d3aa8aac8f807b7b",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction; mapped each substantive objective to original server-related work and explicitly qualified historical/version-specific claims."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c20/#objective-017",
+          "concept_id": "learncpp.B.introduction-to-c20.017",
+          "description": "Probe std::format support and format only human-readable diagnostics; do not substitute formatted text for binary serialization.",
+          "teaching_stage": "65b",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "65b.lcB4_format"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "65b.lcB4_format.evidence"
+          ],
+          "version": "LearnCpp source objective qualified for the course C++20 Linux target; historical instructions are reinterpreted for the current build and language mode.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_APPENDICES_LABS.md",
+          "source_evidence": {
+            "toc_title": "B.4 — Introduction to C++20",
+            "url": "https://www.learncpp.com/cpp-tutorial/introduction-to-c20/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "a079f5999537e2af61d71f08a1282604a2443202e718f926d3aa8aac8f807b7b",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction; mapped each substantive objective to original server-related work and explicitly qualified historical/version-specific claims."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c20/#objective-018",
+          "concept_id": "learncpp.B.introduction-to-c20.018",
+          "description": "Use a structural string literal template argument only when compile-time identity is appropriate; test C++20 structural restrictions.",
+          "teaching_stage": "40a",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "40a.lcB4_string_nttp"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "40a.lcB4_string_nttp.evidence"
+          ],
+          "version": "LearnCpp source objective qualified for the course C++20 Linux target; historical instructions are reinterpreted for the current build and language mode.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_APPENDICES_LABS.md",
+          "source_evidence": {
+            "toc_title": "B.4 — Introduction to C++20",
+            "url": "https://www.learncpp.com/cpp-tutorial/introduction-to-c20/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "a079f5999537e2af61d71f08a1282604a2443202e718f926d3aa8aac8f807b7b",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction; mapped each substantive objective to original server-related work and explicitly qualified historical/version-specific claims."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c20/#objective-019",
+          "concept_id": "learncpp.B.introduction-to-c20.019",
+          "description": "Use three-way comparison to define a consistent coordinate ordering and inspect the inferred comparison category.",
+          "teaching_stage": "36a",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "36a.comparison_operators"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "36a.comparison_operators"
+          ],
+          "version": "LearnCpp source objective qualified for the course C++20 Linux target; historical instructions are reinterpreted for the current build and language mode.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_APPENDICES_LABS.md",
+          "source_evidence": {
+            "toc_title": "B.4 — Introduction to C++20",
+            "url": "https://www.learncpp.com/cpp-tutorial/introduction-to-c20/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "a079f5999537e2af61d71f08a1282604a2443202e718f926d3aa8aac8f807b7b",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction; mapped each substantive objective to original server-related work and explicitly qualified historical/version-specific claims."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c20/#objective-020",
+          "concept_id": "learncpp.B.introduction-to-c20.020",
+          "description": "Use scoped enums for state identity and explicit conversion at packet boundaries.",
+          "teaching_stage": "13",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "13.lc13_6.scoped-enums"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "13.lc13_6.scoped-enums.evidence"
+          ],
+          "version": "LearnCpp source objective qualified for the course C++20 Linux target; historical instructions are reinterpreted for the current build and language mode.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_APPENDICES_LABS.md",
+          "source_evidence": {
+            "toc_title": "B.4 — Introduction to C++20",
+            "url": "https://www.learncpp.com/cpp-tutorial/introduction-to-c20/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "a079f5999537e2af61d71f08a1282604a2443202e718f926d3aa8aac8f807b7b",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction; mapped each substantive objective to original server-related work and explicitly qualified historical/version-specific claims."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c20/#objective-021",
+          "concept_id": "learncpp.B.introduction-to-c20.021",
+          "description": "Use views as non-owning adaptors over stable ranges and prove the source owner outlives evaluation.",
+          "teaching_stage": "65b",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "65b.lcB4_views"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "65b.lcB4_views.evidence"
+          ],
+          "version": "LearnCpp source objective qualified for the course C++20 Linux target; historical instructions are reinterpreted for the current build and language mode.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_APPENDICES_LABS.md",
+          "source_evidence": {
+            "toc_title": "B.4 — Introduction to C++20",
+            "url": "https://www.learncpp.com/cpp-tutorial/introduction-to-c20/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "a079f5999537e2af61d71f08a1282604a2443202e718f926d3aa8aac8f807b7b",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction; mapped each substantive objective to original server-related work and explicitly qualified historical/version-specific claims."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

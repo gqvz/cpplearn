@@ -1,0 +1,1784 @@
+{
+  "source": "learncpp",
+  "entries": [
+    {
+      "id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c23/",
+      "objectives": [
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c23/#objective-001",
+          "concept_id": "learncpp.constexpr cmath/cstdlib",
+          "description": "Distinguish the C++23 constexpr mathematical facilities in <cmath> and <cstdlib> from facilities still unavailable in constant evaluation on the course toolchain.",
+          "teaching_stage": "65a",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "65a.feature.constexpr-math"
+          ],
+          "checks": [
+            "65a.constexpr-math"
+          ],
+          "review_evidence": [
+            "65a.feature.constexpr-math.evidence"
+          ],
+          "version": "C++23 overview; feature support is implementation-dependent",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "source_evidence": {
+            "toc_title": "B.5 \u2014 Introduction to C++23",
+            "body_complete": true,
+            "content_sha256": "749279b13bdaa16b1e0e6b216fe3a6342a4be1aa9316254877749134fa449f88",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before next/back navigation, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read complete extracted lesson body; distilled each highlighted item into an original, feature-specific objective."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c23/#objective-002",
+          "concept_id": "learncpp.constexpr unique_ptr",
+          "description": "Explain the C++23 constexpr support added for std::unique_ptr and identify the lifetime and allocation constraints that still apply.",
+          "teaching_stage": "65a",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "65a.feature.constexpr-unique-ptr"
+          ],
+          "checks": [
+            "65a.constexpr-unique-ptr"
+          ],
+          "review_evidence": [
+            "65a.feature.constexpr-unique-ptr.evidence"
+          ],
+          "version": "C++23 overview; feature support is implementation-dependent",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "source_evidence": {
+            "toc_title": "B.5 \u2014 Introduction to C++23",
+            "body_complete": true,
+            "content_sha256": "749279b13bdaa16b1e0e6b216fe3a6342a4be1aa9316254877749134fa449f88",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before next/back navigation, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read complete extracted lesson body; distilled each highlighted item into an original, feature-specific objective."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c23/#objective-003",
+          "concept_id": "learncpp.explicit object parameter",
+          "description": "Recognize the explicit object parameter (deducing this) feature and compare its use with ordinary member overloads.",
+          "teaching_stage": "65a",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "65a.feature.explicit-object"
+          ],
+          "checks": [
+            "65a.explicit-object"
+          ],
+          "review_evidence": [
+            "65a.feature.explicit-object.evidence"
+          ],
+          "version": "C++23 overview; feature support is implementation-dependent",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "source_evidence": {
+            "toc_title": "B.5 \u2014 Introduction to C++23",
+            "body_complete": true,
+            "content_sha256": "749279b13bdaa16b1e0e6b216fe3a6342a4be1aa9316254877749134fa449f88",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before next/back navigation, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read complete extracted lesson body; distilled each highlighted item into an original, feature-specific objective."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c23/#objective-004",
+          "concept_id": "learncpp.stdfloat fixed-width floating types",
+          "description": "Identify the fixed-width floating-point aliases in <stdfloat> and record when the implementation provides them.",
+          "teaching_stage": "65a",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "65a.feature.fixed-floats"
+          ],
+          "checks": [
+            "65a.fixed-floats"
+          ],
+          "review_evidence": [
+            "65a.feature.fixed-floats.evidence"
+          ],
+          "version": "C++23 overview; feature support is implementation-dependent",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "source_evidence": {
+            "toc_title": "B.5 \u2014 Introduction to C++23",
+            "body_complete": true,
+            "content_sha256": "749279b13bdaa16b1e0e6b216fe3a6342a4be1aa9316254877749134fa449f88",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before next/back navigation, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read complete extracted lesson body; distilled each highlighted item into an original, feature-specific objective."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c23/#objective-005",
+          "concept_id": "learncpp.print and println",
+          "description": "Use std::print/std::println for formatted output when the standard library supports them; identify the fallback path.",
+          "teaching_stage": "65a",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "65a.feature.print"
+          ],
+          "checks": [
+            "65a.print"
+          ],
+          "review_evidence": [
+            "65a.feature.print.evidence"
+          ],
+          "version": "C++23 overview; feature support is implementation-dependent",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "source_evidence": {
+            "toc_title": "B.5 \u2014 Introduction to C++23",
+            "body_complete": true,
+            "content_sha256": "749279b13bdaa16b1e0e6b216fe3a6342a4be1aa9316254877749134fa449f88",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before next/back navigation, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read complete extracted lesson body; distilled each highlighted item into an original, feature-specific objective."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c23/#objective-006",
+          "concept_id": "learncpp.size suffixes",
+          "description": "Explain the C++23 size_t literal suffix and its signed counterpart, and classify their type and portability.",
+          "teaching_stage": "65a",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "65a.feature.size-suffix"
+          ],
+          "checks": [
+            "65a.size-suffix"
+          ],
+          "review_evidence": [
+            "65a.feature.size-suffix.evidence"
+          ],
+          "version": "C++23 overview; feature support is implementation-dependent",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "source_evidence": {
+            "toc_title": "B.5 \u2014 Introduction to C++23",
+            "body_complete": true,
+            "content_sha256": "749279b13bdaa16b1e0e6b216fe3a6342a4be1aa9316254877749134fa449f88",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before next/back navigation, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read complete extracted lesson body; distilled each highlighted item into an original, feature-specific objective."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c23/#objective-007",
+          "concept_id": "learncpp.multidimensional subscript",
+          "description": "Recognize multidimensional operator[] as a C++23 language change and test the compiler separately from library support.",
+          "teaching_stage": "65a",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "65a.feature.multidimensional-subscript"
+          ],
+          "checks": [
+            "65a.multidimensional-subscript"
+          ],
+          "review_evidence": [
+            "65a.feature.multidimensional-subscript.evidence"
+          ],
+          "version": "C++23 overview; feature support is implementation-dependent",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "source_evidence": {
+            "toc_title": "B.5 \u2014 Introduction to C++23",
+            "body_complete": true,
+            "content_sha256": "749279b13bdaa16b1e0e6b216fe3a6342a4be1aa9316254877749134fa449f88",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before next/back navigation, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read complete extracted lesson body; distilled each highlighted item into an original, feature-specific objective."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c23/#objective-008",
+          "concept_id": "learncpp.mdspan",
+          "description": "Describe std::mdspan as a non-owning multidimensional view and distinguish it from owning storage.",
+          "teaching_stage": "65a",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "65a.feature.mdspan"
+          ],
+          "checks": [
+            "65a.mdspan"
+          ],
+          "review_evidence": [
+            "65a.feature.mdspan.evidence"
+          ],
+          "version": "C++23 overview; feature support is implementation-dependent",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "source_evidence": {
+            "toc_title": "B.5 \u2014 Introduction to C++23",
+            "body_complete": true,
+            "content_sha256": "749279b13bdaa16b1e0e6b216fe3a6342a4be1aa9316254877749134fa449f88",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before next/back navigation, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read complete extracted lesson body; distilled each highlighted item into an original, feature-specific objective."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c23/#objective-009",
+          "concept_id": "learncpp.elifdef elifndef",
+          "description": "Recognize #elifdef and #elifndef as conditional-preprocessor conveniences and record implementation support.",
+          "teaching_stage": "65a",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "65a.feature.elifdef"
+          ],
+          "checks": [
+            "65a.elifdef"
+          ],
+          "review_evidence": [
+            "65a.feature.elifdef.evidence"
+          ],
+          "version": "C++23 overview; feature support is implementation-dependent",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "source_evidence": {
+            "toc_title": "B.5 \u2014 Introduction to C++23",
+            "body_complete": true,
+            "content_sha256": "749279b13bdaa16b1e0e6b216fe3a6342a4be1aa9316254877749134fa449f88",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before next/back navigation, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read complete extracted lesson body; distilled each highlighted item into an original, feature-specific objective."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c23/#objective-010",
+          "concept_id": "learncpp.warning directive",
+          "description": "Explain the diagnostic intent of #warning and qualify its portability/toolchain status.",
+          "teaching_stage": "65a",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "65a.feature.warning"
+          ],
+          "checks": [
+            "65a.warning"
+          ],
+          "review_evidence": [
+            "65a.feature.warning.evidence"
+          ],
+          "version": "C++23 overview; feature support is implementation-dependent",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "source_evidence": {
+            "toc_title": "B.5 \u2014 Introduction to C++23",
+            "body_complete": true,
+            "content_sha256": "749279b13bdaa16b1e0e6b216fe3a6342a4be1aa9316254877749134fa449f88",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before next/back navigation, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read complete extracted lesson body; distilled each highlighted item into an original, feature-specific objective."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c23/#objective-011",
+          "concept_id": "learncpp.stacktrace",
+          "description": "Identify the stacktrace library facility and record the compiler/library implementation status.",
+          "teaching_stage": "65a",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "65a.feature.stacktrace"
+          ],
+          "checks": [
+            "65a.stacktrace"
+          ],
+          "review_evidence": [
+            "65a.feature.stacktrace.evidence"
+          ],
+          "version": "C++23 overview; feature support is implementation-dependent",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "source_evidence": {
+            "toc_title": "B.5 \u2014 Introduction to C++23",
+            "body_complete": true,
+            "content_sha256": "749279b13bdaa16b1e0e6b216fe3a6342a4be1aa9316254877749134fa449f88",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before next/back navigation, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read complete extracted lesson body; distilled each highlighted item into an original, feature-specific objective."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c23/#objective-012",
+          "concept_id": "learncpp.standard library modules",
+          "description": "Distinguish the std and std.compat standard library modules from textual header inclusion.",
+          "teaching_stage": "65a",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "65a.feature.standard-modules"
+          ],
+          "checks": [
+            "65a.standard-modules"
+          ],
+          "review_evidence": [
+            "65a.feature.standard-modules.evidence"
+          ],
+          "version": "C++23 overview; feature support is implementation-dependent",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "source_evidence": {
+            "toc_title": "B.5 \u2014 Introduction to C++23",
+            "body_complete": true,
+            "content_sha256": "749279b13bdaa16b1e0e6b216fe3a6342a4be1aa9316254877749134fa449f88",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before next/back navigation, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read complete extracted lesson body; distilled each highlighted item into an original, feature-specific objective."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c23/#objective-013",
+          "concept_id": "learncpp.static call and subscript operators",
+          "description": "Recognize static operator() and operator[] as C++23 changes and state their class-interface constraints.",
+          "teaching_stage": "65a",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "65a.feature.static-call-subscript"
+          ],
+          "checks": [
+            "65a.static-call-subscript"
+          ],
+          "review_evidence": [
+            "65a.feature.static-call-subscript.evidence"
+          ],
+          "version": "C++23 overview; feature support is implementation-dependent",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "source_evidence": {
+            "toc_title": "B.5 \u2014 Introduction to C++23",
+            "body_complete": true,
+            "content_sha256": "749279b13bdaa16b1e0e6b216fe3a6342a4be1aa9316254877749134fa449f88",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before next/back navigation, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read complete extracted lesson body; distilled each highlighted item into an original, feature-specific objective."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c23/#objective-014",
+          "concept_id": "learncpp.constexpr bitset",
+          "description": "Identify the expanded constexpr support for std::bitset and verify constant-evaluation behavior.",
+          "teaching_stage": "65a",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "65a.feature.constexpr-bitset"
+          ],
+          "checks": [
+            "65a.constexpr-bitset"
+          ],
+          "review_evidence": [
+            "65a.feature.constexpr-bitset.evidence"
+          ],
+          "version": "C++23 overview; feature support is implementation-dependent",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "source_evidence": {
+            "toc_title": "B.5 \u2014 Introduction to C++23",
+            "body_complete": true,
+            "content_sha256": "749279b13bdaa16b1e0e6b216fe3a6342a4be1aa9316254877749134fa449f88",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before next/back navigation, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read complete extracted lesson body; distilled each highlighted item into an original, feature-specific objective."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c23/#objective-015",
+          "concept_id": "learncpp.expected",
+          "description": "Describe std::expected as a value-or-error result type and compare it with exception-based error propagation.",
+          "teaching_stage": "65a",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "65a.feature.expected"
+          ],
+          "checks": [
+            "65a.expected"
+          ],
+          "review_evidence": [
+            "65a.feature.expected.evidence"
+          ],
+          "version": "C++23 overview; feature support is implementation-dependent",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "source_evidence": {
+            "toc_title": "B.5 \u2014 Introduction to C++23",
+            "body_complete": true,
+            "content_sha256": "749279b13bdaa16b1e0e6b216fe3a6342a4be1aa9316254877749134fa449f88",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before next/back navigation, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read complete extracted lesson body; distilled each highlighted item into an original, feature-specific objective."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c23/#objective-016",
+          "concept_id": "learncpp.range prefix suffix contains",
+          "description": "Identify the C++23 range starts_with, ends_with, and contains algorithms and their range preconditions.",
+          "teaching_stage": "65a",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "65a.feature.ranges-search"
+          ],
+          "checks": [
+            "65a.ranges-search"
+          ],
+          "review_evidence": [
+            "65a.feature.ranges-search.evidence"
+          ],
+          "version": "C++23 overview; feature support is implementation-dependent",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "source_evidence": {
+            "toc_title": "B.5 \u2014 Introduction to C++23",
+            "body_complete": true,
+            "content_sha256": "749279b13bdaa16b1e0e6b216fe3a6342a4be1aa9316254877749134fa449f88",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before next/back navigation, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read complete extracted lesson body; distilled each highlighted item into an original, feature-specific objective."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c23/#objective-017",
+          "concept_id": "learncpp.string contains",
+          "description": "Use string/string_view contains when available and compare it with find-based checks.",
+          "teaching_stage": "65a",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "65a.feature.string-contains"
+          ],
+          "checks": [
+            "65a.string-contains"
+          ],
+          "review_evidence": [
+            "65a.feature.string-contains.evidence"
+          ],
+          "version": "C++23 overview; feature support is implementation-dependent",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "source_evidence": {
+            "toc_title": "B.5 \u2014 Introduction to C++23",
+            "body_complete": true,
+            "content_sha256": "749279b13bdaa16b1e0e6b216fe3a6342a4be1aa9316254877749134fa449f88",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before next/back navigation, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read complete extracted lesson body; distilled each highlighted item into an original, feature-specific objective."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c23/#objective-018",
+          "concept_id": "learncpp.to_underlying",
+          "description": "Use std::to_underlying for enum-to-underlying conversion while preserving the enum\u2019s declared underlying type.",
+          "teaching_stage": "65a",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "65a.feature.to-underlying"
+          ],
+          "checks": [
+            "65a.to-underlying"
+          ],
+          "review_evidence": [
+            "65a.feature.to-underlying.evidence"
+          ],
+          "version": "C++23 overview; feature support is implementation-dependent",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "source_evidence": {
+            "toc_title": "B.5 \u2014 Introduction to C++23",
+            "body_complete": true,
+            "content_sha256": "749279b13bdaa16b1e0e6b216fe3a6342a4be1aa9316254877749134fa449f88",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before next/back navigation, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read complete extracted lesson body; distilled each highlighted item into an original, feature-specific objective."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c23/#objective-019",
+          "concept_id": "learncpp.unreachable",
+          "description": "Explain the precondition on std::unreachable and why reaching it violates the caller\u2019s contract.",
+          "teaching_stage": "65a",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "65a.feature.unreachable"
+          ],
+          "checks": [
+            "65a.unreachable"
+          ],
+          "review_evidence": [
+            "65a.feature.unreachable.evidence"
+          ],
+          "version": "C++23 overview; feature support is implementation-dependent",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "source_evidence": {
+            "toc_title": "B.5 \u2014 Introduction to C++23",
+            "body_complete": true,
+            "content_sha256": "749279b13bdaa16b1e0e6b216fe3a6342a4be1aa9316254877749134fa449f88",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before next/back navigation, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read complete extracted lesson body; distilled each highlighted item into an original, feature-specific objective."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c23/#objective-020",
+          "concept_id": "learncpp.unknown pointer constant expression",
+          "description": "Recognize the C++23 rules for unknown pointers/references in constant expressions and test accepted/rejected cases.",
+          "teaching_stage": "65a",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "65a.feature.unknown-reference-constexpr"
+          ],
+          "checks": [
+            "65a.unknown-reference-constexpr"
+          ],
+          "review_evidence": [
+            "65a.feature.unknown-reference-constexpr.evidence"
+          ],
+          "version": "C++23 overview; feature support is implementation-dependent",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "source_evidence": {
+            "toc_title": "B.5 \u2014 Introduction to C++23",
+            "body_complete": true,
+            "content_sha256": "749279b13bdaa16b1e0e6b216fe3a6342a4be1aa9316254877749134fa449f88",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before next/back navigation, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read complete extracted lesson body; distilled each highlighted item into an original, feature-specific objective."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://www.learncpp.com/cpp-tutorial/constexpr-functions-part-3-and-consteval/",
+      "objectives": [
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/constexpr-functions-part-3-and-consteval/#objective-001",
+          "concept_id": "learncpp.constexpr-evaluation-context",
+          "description": "Explain that constexpr functions may run at runtime unless a call is used where a constant expression is required; demonstrate both contexts.",
+          "teaching_stage": "39",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "39.consteval.01"
+          ],
+          "checks": [
+            "39.constant_context",
+            "39.immediate_runtime"
+          ],
+          "review_evidence": [
+            "39.consteval.01.evidence"
+          ],
+          "version": "C++20",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "source_evidence": {
+            "toc_title": "F.3 \u2014 Constexpr functions (part 3) and consteval",
+            "body_complete": true,
+            "content_sha256": "0784dbb6d73a644475daa3af1ddff1d54f46f6390fa55df5eead3d61552390e3",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before next/back navigation, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read complete extracted lesson body; distilled each highlighted item into an original, feature-specific objective."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/constexpr-functions-part-3-and-consteval/#objective-002",
+          "concept_id": "learncpp.consteval-immediate-function",
+          "description": "Use consteval for an immediate function and show that a call with a non-constant argument is ill-formed; note that parameters are not themselves constexpr.",
+          "teaching_stage": "39",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "39.consteval.02"
+          ],
+          "checks": [
+            "39.immediate_runtime"
+          ],
+          "review_evidence": [
+            "39.consteval.02.evidence"
+          ],
+          "version": "C++20",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "source_evidence": {
+            "toc_title": "F.3 \u2014 Constexpr functions (part 3) and consteval",
+            "body_complete": true,
+            "content_sha256": "0784dbb6d73a644475daa3af1ddff1d54f46f6390fa55df5eead3d61552390e3",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before next/back navigation, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read complete extracted lesson body; distilled each highlighted item into an original, feature-specific objective."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/constexpr-functions-part-3-and-consteval/#objective-003",
+          "concept_id": "learncpp.constant-evaluation-detection",
+          "description": "Distinguish a context that requires a constant expression from an implementation choosing to evaluate constexpr code early; use std::is_constant_evaluated with that limitation.",
+          "teaching_stage": "39",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "39.consteval.03"
+          ],
+          "checks": [
+            "39.constant_context"
+          ],
+          "review_evidence": [
+            "39.consteval.03.evidence"
+          ],
+          "version": "C++20",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "source_evidence": {
+            "toc_title": "F.3 \u2014 Constexpr functions (part 3) and consteval",
+            "body_complete": true,
+            "content_sha256": "0784dbb6d73a644475daa3af1ddff1d54f46f6390fa55df5eead3d61552390e3",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before next/back navigation, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read complete extracted lesson body; distilled each highlighted item into an original, feature-specific objective."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/constexpr-functions-part-3-and-consteval/#objective-004",
+          "concept_id": "learncpp.if-consteval",
+          "description": "Compare C++23 if consteval with std::is_constant_evaluated for branching on an immediate-function context, and compile accepted/rejected examples.",
+          "teaching_stage": "39",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "39.consteval.04"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "39.consteval.04.evidence"
+          ],
+          "version": "C++23",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "source_evidence": {
+            "toc_title": "F.3 \u2014 Constexpr functions (part 3) and consteval",
+            "body_complete": true,
+            "content_sha256": "0784dbb6d73a644475daa3af1ddff1d54f46f6390fa55df5eead3d61552390e3",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before next/back navigation, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read complete extracted lesson body; distilled each highlighted item into an original, feature-specific objective."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c14/",
+      "objectives": [
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c14/#objective-001",
+          "concept_id": "learncpp.cpp14.aggregate-initialization",
+          "description": "Explain the C++14 aggregate member-initialization change and test the accepted aggregate form in the historical language mode.",
+          "teaching_stage": "65b",
+          "application_stages": [
+            "13"
+          ],
+          "prerequisites": [],
+          "exercises": [
+            "65b.cpp14.aggregate-initialization"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "65b.cpp14.aggregate-initialization.evidence"
+          ],
+          "version": "C++14",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "source_evidence": {
+            "toc_title": "B.2 \u2014 Introduction to C++14",
+            "body_complete": true,
+            "content_sha256": "1efd196b83134297cbf84f8a04d65340c0fa170192138a6b029c5b2380a6986e",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before next/back navigation, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the full overview body and authored one objective for every highlighted feature; page says the feature list is not comprehensive."
+            },
+            "teaching_exercise": "65b.cpp14.aggregate-initialization",
+            "review_id": "65b.cpp14.aggregate-initialization.evidence"
+          },
+          "teaching_evidence": "course_data/stages.json#65b.cpp14.aggregate-initialization",
+          "required_review_evidence": "65b.cpp14.aggregate-initialization.evidence"
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c14/#objective-002",
+          "concept_id": "learncpp.cpp14.binary-literals",
+          "description": "Read and write C++14 binary integer literals and distinguish their value from source spelling.",
+          "teaching_stage": "65b",
+          "application_stages": [
+            "07a"
+          ],
+          "prerequisites": [],
+          "exercises": [
+            "65b.cpp14.binary-literals"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "65b.cpp14.binary-literals.evidence"
+          ],
+          "version": "C++14",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "source_evidence": {
+            "toc_title": "B.2 \u2014 Introduction to C++14",
+            "body_complete": true,
+            "content_sha256": "1efd196b83134297cbf84f8a04d65340c0fa170192138a6b029c5b2380a6986e",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before next/back navigation, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the full overview body and authored one objective for every highlighted feature; page says the feature list is not comprehensive."
+            },
+            "teaching_exercise": "65b.cpp14.binary-literals",
+            "review_id": "65b.cpp14.binary-literals.evidence"
+          },
+          "teaching_evidence": "course_data/stages.json#65b.cpp14.binary-literals",
+          "required_review_evidence": "65b.cpp14.binary-literals.evidence"
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c14/#objective-003",
+          "concept_id": "learncpp.cpp14.deprecated-attribute",
+          "description": "Use [[deprecated]] to mark a legacy API and inspect the diagnostic without treating a warning as a language error.",
+          "teaching_stage": "65b",
+          "application_stages": [
+            "65a"
+          ],
+          "prerequisites": [],
+          "exercises": [
+            "65b.cpp14.deprecated-attribute"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "65b.cpp14.deprecated-attribute.evidence"
+          ],
+          "version": "C++14",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "source_evidence": {
+            "toc_title": "B.2 \u2014 Introduction to C++14",
+            "body_complete": true,
+            "content_sha256": "1efd196b83134297cbf84f8a04d65340c0fa170192138a6b029c5b2380a6986e",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before next/back navigation, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the full overview body and authored one objective for every highlighted feature; page says the feature list is not comprehensive."
+            },
+            "teaching_exercise": "65b.cpp14.deprecated-attribute",
+            "review_id": "65b.cpp14.deprecated-attribute.evidence"
+          },
+          "teaching_evidence": "course_data/stages.json#65b.cpp14.deprecated-attribute",
+          "required_review_evidence": "65b.cpp14.deprecated-attribute.evidence"
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c14/#objective-004",
+          "concept_id": "learncpp.cpp14.digit-separators",
+          "description": "Use digit separators to group long numeric literals while preserving the underlying value.",
+          "teaching_stage": "65b",
+          "application_stages": [
+            "07a"
+          ],
+          "prerequisites": [],
+          "exercises": [
+            "65b.cpp14.digit-separators"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "65b.cpp14.digit-separators.evidence"
+          ],
+          "version": "C++14",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "source_evidence": {
+            "toc_title": "B.2 \u2014 Introduction to C++14",
+            "body_complete": true,
+            "content_sha256": "1efd196b83134297cbf84f8a04d65340c0fa170192138a6b029c5b2380a6986e",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before next/back navigation, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the full overview body and authored one objective for every highlighted feature; page says the feature list is not comprehensive."
+            },
+            "teaching_exercise": "65b.cpp14.digit-separators",
+            "review_id": "65b.cpp14.digit-separators.evidence"
+          },
+          "teaching_evidence": "course_data/stages.json#65b.cpp14.digit-separators",
+          "required_review_evidence": "65b.cpp14.digit-separators.evidence"
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c14/#objective-005",
+          "concept_id": "learncpp.cpp14.function-return-deduction",
+          "description": "Explain when C++14 permits a function return type to be deduced and identify cases requiring a trailing or explicit return type.",
+          "teaching_stage": "65b",
+          "application_stages": [
+            "40"
+          ],
+          "prerequisites": [],
+          "exercises": [
+            "65b.cpp14.function-return-deduction"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "65b.cpp14.function-return-deduction.evidence"
+          ],
+          "version": "C++14",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "source_evidence": {
+            "toc_title": "B.2 \u2014 Introduction to C++14",
+            "body_complete": true,
+            "content_sha256": "1efd196b83134297cbf84f8a04d65340c0fa170192138a6b029c5b2380a6986e",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before next/back navigation, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the full overview body and authored one objective for every highlighted feature; page says the feature list is not comprehensive."
+            },
+            "teaching_exercise": "65b.cpp14.function-return-deduction",
+            "review_id": "65b.cpp14.function-return-deduction.evidence"
+          },
+          "teaching_evidence": "course_data/stages.json#65b.cpp14.function-return-deduction",
+          "required_review_evidence": "65b.cpp14.function-return-deduction.evidence"
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c14/#objective-006",
+          "concept_id": "learncpp.cpp14.generic-lambdas",
+          "description": "Use a generic lambda parameter and explain how its call operator becomes a template.",
+          "teaching_stage": "65b",
+          "application_stages": [
+            "43"
+          ],
+          "prerequisites": [],
+          "exercises": [
+            "65b.cpp14.generic-lambdas"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "65b.cpp14.generic-lambdas.evidence"
+          ],
+          "version": "C++14",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "source_evidence": {
+            "toc_title": "B.2 \u2014 Introduction to C++14",
+            "body_complete": true,
+            "content_sha256": "1efd196b83134297cbf84f8a04d65340c0fa170192138a6b029c5b2380a6986e",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before next/back navigation, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the full overview body and authored one objective for every highlighted feature; page says the feature list is not comprehensive."
+            },
+            "teaching_exercise": "65b.cpp14.generic-lambdas",
+            "review_id": "65b.cpp14.generic-lambdas.evidence"
+          },
+          "teaching_evidence": "course_data/stages.json#65b.cpp14.generic-lambdas",
+          "required_review_evidence": "65b.cpp14.generic-lambdas.evidence"
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c14/#objective-007",
+          "concept_id": "learncpp.cpp14.relaxed-constexpr",
+          "description": "Identify the C++14 relaxation to constexpr function bodies and verify a constant-evaluation use.",
+          "teaching_stage": "65b",
+          "application_stages": [
+            "39"
+          ],
+          "prerequisites": [],
+          "exercises": [
+            "65b.cpp14.relaxed-constexpr"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "65b.cpp14.relaxed-constexpr.evidence"
+          ],
+          "version": "C++14",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "source_evidence": {
+            "toc_title": "B.2 \u2014 Introduction to C++14",
+            "body_complete": true,
+            "content_sha256": "1efd196b83134297cbf84f8a04d65340c0fa170192138a6b029c5b2380a6986e",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before next/back navigation, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the full overview body and authored one objective for every highlighted feature; page says the feature list is not comprehensive."
+            },
+            "teaching_exercise": "65b.cpp14.relaxed-constexpr",
+            "review_id": "65b.cpp14.relaxed-constexpr.evidence"
+          },
+          "teaching_evidence": "course_data/stages.json#65b.cpp14.relaxed-constexpr",
+          "required_review_evidence": "65b.cpp14.relaxed-constexpr.evidence"
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c14/#objective-008",
+          "concept_id": "learncpp.cpp14.variable-templates",
+          "description": "Declare a variable template and distinguish its per-specialization object from a type alias.",
+          "teaching_stage": "65b",
+          "application_stages": [
+            "40a"
+          ],
+          "prerequisites": [],
+          "exercises": [
+            "65b.cpp14.variable-templates"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "65b.cpp14.variable-templates.evidence"
+          ],
+          "version": "C++14",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "source_evidence": {
+            "toc_title": "B.2 \u2014 Introduction to C++14",
+            "body_complete": true,
+            "content_sha256": "1efd196b83134297cbf84f8a04d65340c0fa170192138a6b029c5b2380a6986e",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before next/back navigation, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the full overview body and authored one objective for every highlighted feature; page says the feature list is not comprehensive."
+            },
+            "teaching_exercise": "65b.cpp14.variable-templates",
+            "review_id": "65b.cpp14.variable-templates.evidence"
+          },
+          "teaching_evidence": "course_data/stages.json#65b.cpp14.variable-templates",
+          "required_review_evidence": "65b.cpp14.variable-templates.evidence"
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c14/#objective-009",
+          "concept_id": "learncpp.cpp14.make-unique",
+          "description": "Use std::make_unique to construct an owning object and explain why it simplifies exception-safe ownership transfer.",
+          "teaching_stage": "65b",
+          "application_stages": [
+            "16"
+          ],
+          "prerequisites": [],
+          "exercises": [
+            "65b.cpp14.make-unique"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "65b.cpp14.make-unique.evidence"
+          ],
+          "version": "C++14",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "source_evidence": {
+            "toc_title": "B.2 \u2014 Introduction to C++14",
+            "body_complete": true,
+            "content_sha256": "1efd196b83134297cbf84f8a04d65340c0fa170192138a6b029c5b2380a6986e",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before next/back navigation, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the full overview body and authored one objective for every highlighted feature; page says the feature list is not comprehensive."
+            },
+            "teaching_exercise": "65b.cpp14.make-unique",
+            "review_id": "65b.cpp14.make-unique.evidence"
+          },
+          "teaching_evidence": "course_data/stages.json#65b.cpp14.make-unique",
+          "required_review_evidence": "65b.cpp14.make-unique.evidence"
+        }
+      ]
+    },
+    {
+      "id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c17/",
+      "objectives": [
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c17/#objective-001",
+          "concept_id": "learncpp.cpp17.ctad",
+          "description": "Use class template argument deduction and identify when a deduction guide changes the inferred specialization.",
+          "teaching_stage": "65b",
+          "application_stages": [
+            "40a"
+          ],
+          "prerequisites": [],
+          "exercises": [
+            "65b.cpp17.ctad"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "65b.cpp17.ctad.evidence"
+          ],
+          "version": "C++17; later standards may revise details",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "source_evidence": {
+            "toc_title": "B.3 \u2014 Introduction to C++17",
+            "body_complete": true,
+            "content_sha256": "6d322e7f5119e7d81faa8bb2f7fbd55c32368593cf95c6cd62821c5742ba87dd",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before next/back navigation, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the full overview body and authored one objective for every highlighted feature; page says the feature list is not comprehensive."
+            },
+            "teaching_exercise": "65b.cpp17.ctad",
+            "review_id": "65b.cpp17.ctad.evidence"
+          },
+          "teaching_evidence": "course_data/stages.json#65b.cpp17.ctad",
+          "required_review_evidence": "65b.cpp17.ctad.evidence"
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c17/#objective-002",
+          "concept_id": "learncpp.cpp17.constexpr-if",
+          "description": "Use if constexpr to discard a compile-time branch and distinguish it from an ordinary runtime if.",
+          "teaching_stage": "65b",
+          "application_stages": [
+            "39"
+          ],
+          "prerequisites": [],
+          "exercises": [
+            "65b.cpp17.constexpr-if"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "65b.cpp17.constexpr-if.evidence"
+          ],
+          "version": "C++17; later standards may revise details",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "source_evidence": {
+            "toc_title": "B.3 \u2014 Introduction to C++17",
+            "body_complete": true,
+            "content_sha256": "6d322e7f5119e7d81faa8bb2f7fbd55c32368593cf95c6cd62821c5742ba87dd",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before next/back navigation, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the full overview body and authored one objective for every highlighted feature; page says the feature list is not comprehensive."
+            },
+            "teaching_exercise": "65b.cpp17.constexpr-if",
+            "review_id": "65b.cpp17.constexpr-if.evidence"
+          },
+          "teaching_evidence": "course_data/stages.json#65b.cpp17.constexpr-if",
+          "required_review_evidence": "65b.cpp17.constexpr-if.evidence"
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c17/#objective-003",
+          "concept_id": "learncpp.cpp17.if-switch-initializers",
+          "description": "Use an initializer in if/switch to constrain a temporary\u2019s scope to the decision.",
+          "teaching_stage": "65b",
+          "application_stages": [
+            "11"
+          ],
+          "prerequisites": [],
+          "exercises": [
+            "65b.cpp17.if-switch-initializers"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "65b.cpp17.if-switch-initializers.evidence"
+          ],
+          "version": "C++17; later standards may revise details",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "source_evidence": {
+            "toc_title": "B.3 \u2014 Introduction to C++17",
+            "body_complete": true,
+            "content_sha256": "6d322e7f5119e7d81faa8bb2f7fbd55c32368593cf95c6cd62821c5742ba87dd",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before next/back navigation, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the full overview body and authored one objective for every highlighted feature; page says the feature list is not comprehensive."
+            },
+            "teaching_exercise": "65b.cpp17.if-switch-initializers",
+            "review_id": "65b.cpp17.if-switch-initializers.evidence"
+          },
+          "teaching_evidence": "course_data/stages.json#65b.cpp17.if-switch-initializers",
+          "required_review_evidence": "65b.cpp17.if-switch-initializers.evidence"
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c17/#objective-004",
+          "concept_id": "learncpp.cpp17.inline-variables",
+          "description": "Use an inline variable across translation units without violating the one-definition rule.",
+          "teaching_stage": "65b",
+          "application_stages": [
+            "05"
+          ],
+          "prerequisites": [],
+          "exercises": [
+            "65b.cpp17.inline-variables"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "65b.cpp17.inline-variables.evidence"
+          ],
+          "version": "C++17; later standards may revise details",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "source_evidence": {
+            "toc_title": "B.3 \u2014 Introduction to C++17",
+            "body_complete": true,
+            "content_sha256": "6d322e7f5119e7d81faa8bb2f7fbd55c32368593cf95c6cd62821c5742ba87dd",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before next/back navigation, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the full overview body and authored one objective for every highlighted feature; page says the feature list is not comprehensive."
+            },
+            "teaching_exercise": "65b.cpp17.inline-variables",
+            "review_id": "65b.cpp17.inline-variables.evidence"
+          },
+          "teaching_evidence": "course_data/stages.json#65b.cpp17.inline-variables",
+          "required_review_evidence": "65b.cpp17.inline-variables.evidence"
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c17/#objective-005",
+          "concept_id": "learncpp.cpp17.fold-expressions",
+          "description": "Use a fold expression to reduce a parameter pack and state the empty-pack boundary.",
+          "teaching_stage": "65b",
+          "application_stages": [
+            "45"
+          ],
+          "prerequisites": [],
+          "exercises": [
+            "65b.cpp17.fold-expressions"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "65b.cpp17.fold-expressions.evidence"
+          ],
+          "version": "C++17; later standards may revise details",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "source_evidence": {
+            "toc_title": "B.3 \u2014 Introduction to C++17",
+            "body_complete": true,
+            "content_sha256": "6d322e7f5119e7d81faa8bb2f7fbd55c32368593cf95c6cd62821c5742ba87dd",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before next/back navigation, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the full overview body and authored one objective for every highlighted feature; page says the feature list is not comprehensive."
+            },
+            "teaching_exercise": "65b.cpp17.fold-expressions",
+            "review_id": "65b.cpp17.fold-expressions.evidence"
+          },
+          "teaching_evidence": "course_data/stages.json#65b.cpp17.fold-expressions",
+          "required_review_evidence": "65b.cpp17.fold-expressions.evidence"
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c17/#objective-006",
+          "concept_id": "learncpp.cpp17.mandatory-copy-elision",
+          "description": "Recognize C++17 guaranteed copy elision cases and avoid requiring an observable copy or move.",
+          "teaching_stage": "65b",
+          "application_stages": [
+            "15a"
+          ],
+          "prerequisites": [],
+          "exercises": [
+            "65b.cpp17.mandatory-copy-elision"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "65b.cpp17.mandatory-copy-elision.evidence"
+          ],
+          "version": "C++17; later standards may revise details",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "source_evidence": {
+            "toc_title": "B.3 \u2014 Introduction to C++17",
+            "body_complete": true,
+            "content_sha256": "6d322e7f5119e7d81faa8bb2f7fbd55c32368593cf95c6cd62821c5742ba87dd",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before next/back navigation, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the full overview body and authored one objective for every highlighted feature; page says the feature list is not comprehensive."
+            },
+            "teaching_exercise": "65b.cpp17.mandatory-copy-elision",
+            "review_id": "65b.cpp17.mandatory-copy-elision.evidence"
+          },
+          "teaching_evidence": "course_data/stages.json#65b.cpp17.mandatory-copy-elision",
+          "required_review_evidence": "65b.cpp17.mandatory-copy-elision.evidence"
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c17/#objective-007",
+          "concept_id": "learncpp.cpp17.nested-namespace-definition",
+          "description": "Write nested namespace definitions with the C++17 shorthand and preserve the same namespace structure.",
+          "teaching_stage": "65b",
+          "application_stages": [
+            "03"
+          ],
+          "prerequisites": [],
+          "exercises": [
+            "65b.cpp17.nested-namespace-definition"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "65b.cpp17.nested-namespace-definition.evidence"
+          ],
+          "version": "C++17; later standards may revise details",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "source_evidence": {
+            "toc_title": "B.3 \u2014 Introduction to C++17",
+            "body_complete": true,
+            "content_sha256": "6d322e7f5119e7d81faa8bb2f7fbd55c32368593cf95c6cd62821c5742ba87dd",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before next/back navigation, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the full overview body and authored one objective for every highlighted feature; page says the feature list is not comprehensive."
+            },
+            "teaching_exercise": "65b.cpp17.nested-namespace-definition",
+            "review_id": "65b.cpp17.nested-namespace-definition.evidence"
+          },
+          "teaching_evidence": "course_data/stages.json#65b.cpp17.nested-namespace-definition",
+          "required_review_evidence": "65b.cpp17.nested-namespace-definition.evidence"
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c17/#objective-008",
+          "concept_id": "learncpp.cpp17.removed-deprecated-types",
+          "description": "Identify removal of std::auto_ptr and related deprecated facilities and select a current ownership type.",
+          "teaching_stage": "65b",
+          "application_stages": [
+            "65b",
+            "16"
+          ],
+          "prerequisites": [],
+          "exercises": [
+            "65b.cpp17.removed-deprecated-types"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "65b.cpp17.removed-deprecated-types.evidence"
+          ],
+          "version": "C++17; later standards may revise details",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "source_evidence": {
+            "toc_title": "B.3 \u2014 Introduction to C++17",
+            "body_complete": true,
+            "content_sha256": "6d322e7f5119e7d81faa8bb2f7fbd55c32368593cf95c6cd62821c5742ba87dd",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before next/back navigation, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the full overview body and authored one objective for every highlighted feature; page says the feature list is not comprehensive."
+            },
+            "teaching_exercise": "65b.cpp17.removed-deprecated-types",
+            "review_id": "65b.cpp17.removed-deprecated-types.evidence"
+          },
+          "teaching_evidence": "course_data/stages.json#65b.cpp17.removed-deprecated-types",
+          "required_review_evidence": "65b.cpp17.removed-deprecated-types.evidence"
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c17/#objective-009",
+          "concept_id": "learncpp.cpp17.static-assert-message",
+          "description": "Use static_assert without a diagnostic string in C++17 and retain useful messages where supported by older modes.",
+          "teaching_stage": "65b",
+          "application_stages": [
+            "07a"
+          ],
+          "prerequisites": [],
+          "exercises": [
+            "65b.cpp17.static-assert-message"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "65b.cpp17.static-assert-message.evidence"
+          ],
+          "version": "C++17; later standards may revise details",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "source_evidence": {
+            "toc_title": "B.3 \u2014 Introduction to C++17",
+            "body_complete": true,
+            "content_sha256": "6d322e7f5119e7d81faa8bb2f7fbd55c32368593cf95c6cd62821c5742ba87dd",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before next/back navigation, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the full overview body and authored one objective for every highlighted feature; page says the feature list is not comprehensive."
+            },
+            "teaching_exercise": "65b.cpp17.static-assert-message",
+            "review_id": "65b.cpp17.static-assert-message.evidence"
+          },
+          "teaching_evidence": "course_data/stages.json#65b.cpp17.static-assert-message",
+          "required_review_evidence": "65b.cpp17.static-assert-message.evidence"
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c17/#objective-010",
+          "concept_id": "learncpp.cpp17.std-any",
+          "description": "Describe std::any as type-erased value storage and state the cost and failure boundary of a wrong-type access.",
+          "teaching_stage": "65b",
+          "application_stages": [
+            "42"
+          ],
+          "prerequisites": [],
+          "exercises": [
+            "65b.cpp17.std-any"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "65b.cpp17.std-any.evidence"
+          ],
+          "version": "C++17; later standards may revise details",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "source_evidence": {
+            "toc_title": "B.3 \u2014 Introduction to C++17",
+            "body_complete": true,
+            "content_sha256": "6d322e7f5119e7d81faa8bb2f7fbd55c32368593cf95c6cd62821c5742ba87dd",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before next/back navigation, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the full overview body and authored one objective for every highlighted feature; page says the feature list is not comprehensive."
+            },
+            "teaching_exercise": "65b.cpp17.std-any",
+            "review_id": "65b.cpp17.std-any.evidence"
+          },
+          "teaching_evidence": "course_data/stages.json#65b.cpp17.std-any",
+          "required_review_evidence": "65b.cpp17.std-any.evidence"
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c17/#objective-011",
+          "concept_id": "learncpp.cpp17.std-byte",
+          "description": "Use std::byte for byte-oriented storage and distinguish it from arithmetic integer types.",
+          "teaching_stage": "65b",
+          "application_stages": [
+            "07"
+          ],
+          "prerequisites": [],
+          "exercises": [
+            "65b.cpp17.std-byte"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "65b.cpp17.std-byte.evidence"
+          ],
+          "version": "C++17; later standards may revise details",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "source_evidence": {
+            "toc_title": "B.3 \u2014 Introduction to C++17",
+            "body_complete": true,
+            "content_sha256": "6d322e7f5119e7d81faa8bb2f7fbd55c32368593cf95c6cd62821c5742ba87dd",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before next/back navigation, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the full overview body and authored one objective for every highlighted feature; page says the feature list is not comprehensive."
+            },
+            "teaching_exercise": "65b.cpp17.std-byte",
+            "review_id": "65b.cpp17.std-byte.evidence"
+          },
+          "teaching_evidence": "course_data/stages.json#65b.cpp17.std-byte",
+          "required_review_evidence": "65b.cpp17.std-byte.evidence"
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c17/#objective-012",
+          "concept_id": "learncpp.cpp17.std-filesystem",
+          "description": "Use std::filesystem paths and operations while reporting filesystem errors at the boundary.",
+          "teaching_stage": "65b",
+          "application_stages": [
+            "59a"
+          ],
+          "prerequisites": [],
+          "exercises": [
+            "65b.cpp17.std-filesystem"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "65b.cpp17.std-filesystem.evidence"
+          ],
+          "version": "C++17; later standards may revise details",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "source_evidence": {
+            "toc_title": "B.3 \u2014 Introduction to C++17",
+            "body_complete": true,
+            "content_sha256": "6d322e7f5119e7d81faa8bb2f7fbd55c32368593cf95c6cd62821c5742ba87dd",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before next/back navigation, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the full overview body and authored one objective for every highlighted feature; page says the feature list is not comprehensive."
+            },
+            "teaching_exercise": "65b.cpp17.std-filesystem",
+            "review_id": "65b.cpp17.std-filesystem.evidence"
+          },
+          "teaching_evidence": "course_data/stages.json#65b.cpp17.std-filesystem",
+          "required_review_evidence": "65b.cpp17.std-filesystem.evidence"
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c17/#objective-013",
+          "concept_id": "learncpp.cpp17.std-optional",
+          "description": "Represent a possibly absent value with std::optional and handle the empty state explicitly.",
+          "teaching_stage": "65b",
+          "application_stages": [
+            "16"
+          ],
+          "prerequisites": [],
+          "exercises": [
+            "65b.cpp17.std-optional"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "65b.cpp17.std-optional.evidence"
+          ],
+          "version": "C++17; later standards may revise details",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "source_evidence": {
+            "toc_title": "B.3 \u2014 Introduction to C++17",
+            "body_complete": true,
+            "content_sha256": "6d322e7f5119e7d81faa8bb2f7fbd55c32368593cf95c6cd62821c5742ba87dd",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before next/back navigation, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the full overview body and authored one objective for every highlighted feature; page says the feature list is not comprehensive."
+            },
+            "teaching_exercise": "65b.cpp17.std-optional",
+            "review_id": "65b.cpp17.std-optional.evidence"
+          },
+          "teaching_evidence": "course_data/stages.json#65b.cpp17.std-optional",
+          "required_review_evidence": "65b.cpp17.std-optional.evidence"
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c17/#objective-014",
+          "concept_id": "learncpp.cpp17.shared-ptr-array",
+          "description": "Use std::shared_ptr array specializations only when shared ownership is required and preserve array deletion semantics.",
+          "teaching_stage": "65b",
+          "application_stages": [
+            "16"
+          ],
+          "prerequisites": [],
+          "exercises": [
+            "65b.cpp17.shared-ptr-array"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "65b.cpp17.shared-ptr-array.evidence"
+          ],
+          "version": "C++17; later standards may revise details",
+          "duplicates": [],
+          "correction": "The linked article says std::make_shared cannot create arrays yet; C++20 added array overloads, so use the language-version qualification in the lesson.",
+          "authoring_state": "reviewed",
+          "source_evidence": {
+            "toc_title": "B.3 \u2014 Introduction to C++17",
+            "body_complete": true,
+            "content_sha256": "6d322e7f5119e7d81faa8bb2f7fbd55c32368593cf95c6cd62821c5742ba87dd",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before next/back navigation, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the full overview body and authored one objective for every highlighted feature; page says the feature list is not comprehensive."
+            },
+            "teaching_exercise": "65b.cpp17.shared-ptr-array",
+            "review_id": "65b.cpp17.shared-ptr-array.evidence"
+          },
+          "teaching_evidence": "course_data/stages.json#65b.cpp17.shared-ptr-array",
+          "required_review_evidence": "65b.cpp17.shared-ptr-array.evidence"
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c17/#objective-015",
+          "concept_id": "learncpp.cpp17.std-size",
+          "description": "Use std::size to obtain a fixed array\u2019s element count without decaying it to a pointer.",
+          "teaching_stage": "65b",
+          "application_stages": [
+            "20a"
+          ],
+          "prerequisites": [],
+          "exercises": [
+            "65b.cpp17.std-size"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "65b.cpp17.std-size.evidence"
+          ],
+          "version": "C++17; later standards may revise details",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "source_evidence": {
+            "toc_title": "B.3 \u2014 Introduction to C++17",
+            "body_complete": true,
+            "content_sha256": "6d322e7f5119e7d81faa8bb2f7fbd55c32368593cf95c6cd62821c5742ba87dd",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before next/back navigation, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the full overview body and authored one objective for every highlighted feature; page says the feature list is not comprehensive."
+            },
+            "teaching_exercise": "65b.cpp17.std-size",
+            "review_id": "65b.cpp17.std-size.evidence"
+          },
+          "teaching_evidence": "course_data/stages.json#65b.cpp17.std-size",
+          "required_review_evidence": "65b.cpp17.std-size.evidence"
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c17/#objective-016",
+          "concept_id": "learncpp.cpp17.string-view",
+          "description": "Use std::string_view as a borrowed read-only character range and document the owner that outlives it.",
+          "teaching_stage": "65b",
+          "application_stages": [
+            "14a"
+          ],
+          "prerequisites": [],
+          "exercises": [
+            "65b.cpp17.string-view"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "65b.cpp17.string-view.evidence"
+          ],
+          "version": "C++17; later standards may revise details",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "source_evidence": {
+            "toc_title": "B.3 \u2014 Introduction to C++17",
+            "body_complete": true,
+            "content_sha256": "6d322e7f5119e7d81faa8bb2f7fbd55c32368593cf95c6cd62821c5742ba87dd",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before next/back navigation, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the full overview body and authored one objective for every highlighted feature; page says the feature list is not comprehensive."
+            },
+            "teaching_exercise": "65b.cpp17.string-view",
+            "review_id": "65b.cpp17.string-view.evidence"
+          },
+          "teaching_evidence": "course_data/stages.json#65b.cpp17.string-view",
+          "required_review_evidence": "65b.cpp17.string-view.evidence"
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c17/#objective-017",
+          "concept_id": "learncpp.cpp17.structured-bindings",
+          "description": "Use a structured binding to name elements of a tuple-like or aggregate result and state the copy/reference behavior.",
+          "teaching_stage": "65b",
+          "application_stages": [
+            "40"
+          ],
+          "prerequisites": [],
+          "exercises": [
+            "65b.cpp17.structured-bindings"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "65b.cpp17.structured-bindings.evidence"
+          ],
+          "version": "C++17; later standards may revise details",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "source_evidence": {
+            "toc_title": "B.3 \u2014 Introduction to C++17",
+            "body_complete": true,
+            "content_sha256": "6d322e7f5119e7d81faa8bb2f7fbd55c32368593cf95c6cd62821c5742ba87dd",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before next/back navigation, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the full overview body and authored one objective for every highlighted feature; page says the feature list is not comprehensive."
+            },
+            "teaching_exercise": "65b.cpp17.structured-bindings",
+            "review_id": "65b.cpp17.structured-bindings.evidence"
+          },
+          "teaching_evidence": "course_data/stages.json#65b.cpp17.structured-bindings",
+          "required_review_evidence": "65b.cpp17.structured-bindings.evidence"
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c17/#objective-018",
+          "concept_id": "learncpp.cpp17.trigraph-removal",
+          "description": "Recognize removal of trigraph preprocessing and classify old source that depended on those sequences.",
+          "teaching_stage": "65b",
+          "application_stages": [
+            "65b"
+          ],
+          "prerequisites": [],
+          "exercises": [
+            "65b.cpp17.trigraph-removal"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "65b.cpp17.trigraph-removal.evidence"
+          ],
+          "version": "C++17; later standards may revise details",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "source_evidence": {
+            "toc_title": "B.3 \u2014 Introduction to C++17",
+            "body_complete": true,
+            "content_sha256": "6d322e7f5119e7d81faa8bb2f7fbd55c32368593cf95c6cd62821c5742ba87dd",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before next/back navigation, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the full overview body and authored one objective for every highlighted feature; page says the feature list is not comprehensive."
+            },
+            "teaching_exercise": "65b.cpp17.trigraph-removal",
+            "review_id": "65b.cpp17.trigraph-removal.evidence"
+          },
+          "teaching_evidence": "course_data/stages.json#65b.cpp17.trigraph-removal",
+          "required_review_evidence": "65b.cpp17.trigraph-removal.evidence"
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c17/#objective-019",
+          "concept_id": "learncpp.cpp17.typename-template-template-parameter",
+          "description": "Use typename in a template-template parameter where C++17 permits it and distinguish this from type names in dependent contexts.",
+          "teaching_stage": "65b",
+          "application_stages": [
+            "40a"
+          ],
+          "prerequisites": [],
+          "exercises": [
+            "65b.cpp17.typename-template-template-parameter"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "65b.cpp17.typename-template-template-parameter.evidence"
+          ],
+          "version": "C++17; later standards may revise details",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "source_evidence": {
+            "toc_title": "B.3 \u2014 Introduction to C++17",
+            "body_complete": true,
+            "content_sha256": "6d322e7f5119e7d81faa8bb2f7fbd55c32368593cf95c6cd62821c5742ba87dd",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before next/back navigation, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the full overview body and authored one objective for every highlighted feature; page says the feature list is not comprehensive."
+            },
+            "teaching_exercise": "65b.cpp17.typename-template-template-parameter",
+            "review_id": "65b.cpp17.typename-template-template-parameter.evidence"
+          },
+          "teaching_evidence": "course_data/stages.json#65b.cpp17.typename-template-template-parameter",
+          "required_review_evidence": "65b.cpp17.typename-template-template-parameter.evidence"
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/introduction-to-c17/#objective-020",
+          "concept_id": "learncpp.cpp17.utf8-character-literal",
+          "description": "Explain the C++17 u8 character-literal form and qualify its character type across later standards.",
+          "teaching_stage": "65b",
+          "application_stages": [
+            "08"
+          ],
+          "prerequisites": [],
+          "exercises": [
+            "65b.cpp17.utf8-character-literal"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "65b.cpp17.utf8-character-literal.evidence"
+          ],
+          "version": "C++17; later standards may revise details",
+          "duplicates": [],
+          "correction": "C++20 changed the type of u8 character/string literals to char8_t/char8_t arrays; teach the C++17 behavior historically and compare current mode.",
+          "authoring_state": "reviewed",
+          "source_evidence": {
+            "toc_title": "B.3 \u2014 Introduction to C++17",
+            "body_complete": true,
+            "content_sha256": "6d322e7f5119e7d81faa8bb2f7fbd55c32368593cf95c6cd62821c5742ba87dd",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before next/back navigation, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the full overview body and authored one objective for every highlighted feature; page says the feature list is not comprehensive."
+            },
+            "teaching_exercise": "65b.cpp17.utf8-character-literal",
+            "review_id": "65b.cpp17.utf8-character-literal.evidence"
+          },
+          "teaching_evidence": "course_data/stages.json#65b.cpp17.utf8-character-literal",
+          "required_review_evidence": "65b.cpp17.utf8-character-literal.evidence"
+        }
+      ]
+    }
+  ]
+}

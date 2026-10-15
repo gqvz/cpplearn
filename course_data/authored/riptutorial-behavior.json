@@ -1,0 +1,535 @@
+{
+  "source": "riptutorial",
+  "entries": [
+    {
+      "source": "riptutorial",
+      "id": "chapter-140",
+      "title": "Unspecified behavior",
+      "chapter": 140,
+      "printed_page": 812,
+      "pdf_page": 855,
+      "objectives": [
+        {
+          "id": "chapter-140/section-001",
+          "description": "Explain constrained unspecified choices versus implementation-defined, undefined and ill-formed behavior.",
+          "teaching_stage": "61",
+          "application_stages": [
+            "06a",
+            "07a",
+            "15",
+            "19",
+            "26",
+            "40"
+          ],
+          "prerequisites": [
+            "06a",
+            "07a",
+            "14a",
+            "15"
+          ],
+          "exercises": [
+            "61.taxonomy"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "61.taxonomy"
+          ],
+          "version": "C++20; historical C++03/C++11/C++17 comparisons explicitly qualified.",
+          "duplicates": [],
+          "correction": "See docs/BEHAVIOR_LAB.md for C++20 enum conversion, dynamic initialization categories, conditionally-supported offsetof and argument example precedence corrections. Undefined behavior has no required output.",
+          "authoring_state": "reviewed",
+          "source_evidence": {
+            "toc_title": "Remarks",
+            "toc_depth": 1,
+            "printed_page": 812,
+            "pdf_page": 855,
+            "body_page_sha256": "8f469e2326057e6f0322341843399768591e013dfd2e997caa1c28dea1336a0a",
+            "body_page_available": true,
+            "mapping_method": "chapter-level fallback; review required"
+          },
+          "teaching_evidence": "docs/BEHAVIOR_LAB.md",
+          "body_review": {
+            "pdf_pages": [
+              855,
+              856,
+              857,
+              858,
+              859,
+              860
+            ],
+            "reviewed_at": "2026-10-07",
+            "method": "Read complete chapter body and reconcile against N4861 relevant sections."
+          }
+        },
+        {
+          "id": "chapter-140/section-002",
+          "description": "Apply the chapter examples through eight distinct original behavior investigations.",
+          "teaching_stage": "61",
+          "application_stages": [
+            "06a",
+            "07a",
+            "15",
+            "19",
+            "26",
+            "40"
+          ],
+          "prerequisites": [
+            "06a",
+            "07a",
+            "14a",
+            "15"
+          ],
+          "exercises": [
+            "61.taxonomy"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "61.taxonomy"
+          ],
+          "version": "C++20; historical C++03/C++11/C++17 comparisons explicitly qualified.",
+          "duplicates": [],
+          "correction": "See docs/BEHAVIOR_LAB.md for C++20 enum conversion, dynamic initialization categories, conditionally-supported offsetof and argument example precedence corrections. Undefined behavior has no required output.",
+          "authoring_state": "reviewed",
+          "source_evidence": {
+            "toc_title": "Examples",
+            "toc_depth": 1,
+            "printed_page": 812,
+            "pdf_page": 855,
+            "body_page_sha256": "8f469e2326057e6f0322341843399768591e013dfd2e997caa1c28dea1336a0a",
+            "body_page_available": true,
+            "mapping_method": "chapter-level fallback; review required"
+          },
+          "teaching_evidence": "docs/BEHAVIOR_LAB.md",
+          "body_review": {
+            "pdf_pages": [
+              855,
+              856,
+              857,
+              858,
+              859,
+              860
+            ],
+            "reviewed_at": "2026-10-07",
+            "method": "Read complete chapter body and reconcile against N4861 relevant sections."
+          }
+        },
+        {
+          "id": "chapter-140/section-003",
+          "description": "Qualify cross-TU dynamic initialization, inline and specialization categories, and deferral; repair startup order dependencies.",
+          "teaching_stage": "61",
+          "application_stages": [
+            "06a",
+            "07a",
+            "15",
+            "19",
+            "26",
+            "40"
+          ],
+          "prerequisites": [
+            "06a",
+            "07a",
+            "14a",
+            "15"
+          ],
+          "exercises": [
+            "61.initialization"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "61.initialization"
+          ],
+          "version": "C++20; historical C++03/C++11/C++17 comparisons explicitly qualified.",
+          "duplicates": [],
+          "correction": "See docs/BEHAVIOR_LAB.md for C++20 enum conversion, dynamic initialization categories, conditionally-supported offsetof and argument example precedence corrections. Undefined behavior has no required output.",
+          "authoring_state": "reviewed",
+          "source_evidence": {
+            "toc_title": "Order of initialization of globals across TU",
+            "toc_depth": 2,
+            "printed_page": 812,
+            "pdf_page": 855,
+            "body_page_sha256": "8f469e2326057e6f0322341843399768591e013dfd2e997caa1c28dea1336a0a",
+            "body_page_available": true,
+            "mapping_method": "chapter-level fallback; review required"
+          },
+          "teaching_evidence": "docs/BEHAVIOR_LAB.md",
+          "body_review": {
+            "pdf_pages": [
+              855,
+              856,
+              857,
+              858,
+              859,
+              860
+            ],
+            "reviewed_at": "2026-10-07",
+            "method": "Read complete chapter body and reconcile against N4861 relevant sections."
+          }
+        },
+        {
+          "id": "chapter-140/section-004",
+          "description": "Reconcile enum casts and integral narrowing against C++20, distinguishing range violations from unnamed allowed values.",
+          "teaching_stage": "61",
+          "application_stages": [
+            "06a",
+            "07a",
+            "15",
+            "19",
+            "26",
+            "40"
+          ],
+          "prerequisites": [
+            "06a",
+            "07a",
+            "14a",
+            "15"
+          ],
+          "exercises": [
+            "61.enums"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "61.enums"
+          ],
+          "version": "C++20; historical C++03/C++11/C++17 comparisons explicitly qualified.",
+          "duplicates": [],
+          "correction": "See docs/BEHAVIOR_LAB.md for C++20 enum conversion, dynamic initialization categories, conditionally-supported offsetof and argument example precedence corrections. Undefined behavior has no required output.",
+          "authoring_state": "reviewed",
+          "source_evidence": {
+            "toc_title": "Value of an out-of-range enum",
+            "toc_depth": 2,
+            "printed_page": 813,
+            "pdf_page": 856,
+            "body_page_sha256": "d88e32c525ff353adec2678e3f1bd9886b06497069844665c31d5d5a6d60300e",
+            "body_page_available": true,
+            "mapping_method": "chapter-level fallback; review required"
+          },
+          "teaching_evidence": "docs/BEHAVIOR_LAB.md",
+          "body_review": {
+            "pdf_pages": [
+              855,
+              856,
+              857,
+              858,
+              859,
+              860
+            ],
+            "reviewed_at": "2026-10-07",
+            "method": "Read complete chapter body and reconcile against N4861 relevant sections."
+          }
+        },
+        {
+          "id": "chapter-140/section-005",
+          "description": "Distinguish misaligned void-pointer conversion from subsequent invalid dereference and valid aligned object round trips.",
+          "teaching_stage": "61",
+          "application_stages": [
+            "06a",
+            "07a",
+            "15",
+            "19",
+            "26",
+            "40"
+          ],
+          "prerequisites": [
+            "06a",
+            "07a",
+            "14a",
+            "15"
+          ],
+          "exercises": [
+            "61.casts"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "61.casts"
+          ],
+          "version": "C++20; historical C++03/C++11/C++17 comparisons explicitly qualified.",
+          "duplicates": [],
+          "correction": "See docs/BEHAVIOR_LAB.md for C++20 enum conversion, dynamic initialization categories, conditionally-supported offsetof and argument example precedence corrections. Undefined behavior has no required output.",
+          "authoring_state": "reviewed",
+          "source_evidence": {
+            "toc_title": "Static cast from bogus void* value",
+            "toc_depth": 2,
+            "printed_page": 813,
+            "pdf_page": 856,
+            "body_page_sha256": "d88e32c525ff353adec2678e3f1bd9886b06497069844665c31d5d5a6d60300e",
+            "body_page_available": true,
+            "mapping_method": "chapter-level fallback; review required"
+          },
+          "teaching_evidence": "docs/BEHAVIOR_LAB.md",
+          "body_review": {
+            "pdf_pages": [
+              855,
+              856,
+              857,
+              858,
+              859,
+              860
+            ],
+            "reviewed_at": "2026-10-07",
+            "method": "Read complete chapter body and reconcile against N4861 relevant sections."
+          }
+        },
+        {
+          "id": "chapter-140/section-006",
+          "description": "Compare function-pointer conversion/round trips and historical versus C++20 object-pointer cast rules.",
+          "teaching_stage": "61",
+          "application_stages": [
+            "06a",
+            "07a",
+            "15",
+            "19",
+            "26",
+            "40"
+          ],
+          "prerequisites": [
+            "06a",
+            "07a",
+            "14a",
+            "15"
+          ],
+          "exercises": [
+            "61.casts"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "61.casts"
+          ],
+          "version": "C++20; historical C++03/C++11/C++17 comparisons explicitly qualified.",
+          "duplicates": [],
+          "correction": "See docs/BEHAVIOR_LAB.md for C++20 enum conversion, dynamic initialization categories, conditionally-supported offsetof and argument example precedence corrections. Undefined behavior has no required output.",
+          "authoring_state": "reviewed",
+          "source_evidence": {
+            "toc_title": "Result of some reinterpret_cast conversions",
+            "toc_depth": 2,
+            "printed_page": 813,
+            "pdf_page": 856,
+            "body_page_sha256": "d88e32c525ff353adec2678e3f1bd9886b06497069844665c31d5d5a6d60300e",
+            "body_page_available": true,
+            "mapping_method": "chapter-level fallback; review required"
+          },
+          "teaching_evidence": "docs/BEHAVIOR_LAB.md",
+          "body_review": {
+            "pdf_pages": [
+              855,
+              856,
+              857,
+              858,
+              859,
+              860
+            ],
+            "reviewed_at": "2026-10-07",
+            "method": "Read complete chapter body and reconcile against N4861 relevant sections."
+          }
+        },
+        {
+          "id": "chapter-140/section-007",
+          "description": "Compare within-array pointer order, unrelated pointers, member access-control ordering and library total ordering.",
+          "teaching_stage": "61",
+          "application_stages": [
+            "06a",
+            "07a",
+            "15",
+            "19",
+            "26",
+            "40"
+          ],
+          "prerequisites": [
+            "06a",
+            "07a",
+            "14a",
+            "15"
+          ],
+          "exercises": [
+            "61.pointer_order"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "61.pointer_order"
+          ],
+          "version": "C++20; historical C++03/C++11/C++17 comparisons explicitly qualified.",
+          "duplicates": [],
+          "correction": "See docs/BEHAVIOR_LAB.md for C++20 enum conversion, dynamic initialization categories, conditionally-supported offsetof and argument example precedence corrections. Undefined behavior has no required output.",
+          "authoring_state": "reviewed",
+          "source_evidence": {
+            "toc_title": "Result of some pointer comparisons",
+            "toc_depth": 2,
+            "printed_page": 814,
+            "pdf_page": 857,
+            "body_page_sha256": "db1f5fd86662db90b4b33e2b8212013d777bc10ffcec306e994c14b9349dc3e7",
+            "body_page_available": true,
+            "mapping_method": "source-section keyword match"
+          },
+          "teaching_evidence": "docs/BEHAVIOR_LAB.md",
+          "body_review": {
+            "pdf_pages": [
+              855,
+              856,
+              857,
+              858,
+              859,
+              860
+            ],
+            "reviewed_at": "2026-10-07",
+            "method": "Read complete chapter body and reconcile against N4861 relevant sections."
+          }
+        },
+        {
+          "id": "chapter-140/section-008",
+          "description": "Demonstrate referent sizeof/address rules and unspecified reference storage; qualify conditionally supported offsetof.",
+          "teaching_stage": "61",
+          "application_stages": [
+            "06a",
+            "07a",
+            "15",
+            "19",
+            "26",
+            "40"
+          ],
+          "prerequisites": [
+            "06a",
+            "07a",
+            "14a",
+            "15"
+          ],
+          "exercises": [
+            "61.references"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "61.references"
+          ],
+          "version": "C++20; historical C++03/C++11/C++17 comparisons explicitly qualified.",
+          "duplicates": [],
+          "correction": "See docs/BEHAVIOR_LAB.md for C++20 enum conversion, dynamic initialization categories, conditionally-supported offsetof and argument example precedence corrections. Undefined behavior has no required output.",
+          "authoring_state": "reviewed",
+          "source_evidence": {
+            "toc_title": "Space occupied by a reference",
+            "toc_depth": 2,
+            "printed_page": 814,
+            "pdf_page": 857,
+            "body_page_sha256": "db1f5fd86662db90b4b33e2b8212013d777bc10ffcec306e994c14b9349dc3e7",
+            "body_page_available": true,
+            "mapping_method": "source-section keyword match"
+          },
+          "teaching_evidence": "docs/BEHAVIOR_LAB.md",
+          "body_review": {
+            "pdf_pages": [
+              855,
+              856,
+              857,
+              858,
+              859,
+              860
+            ],
+            "reviewed_at": "2026-10-07",
+            "method": "Read complete chapter body and reconcile against N4861 relevant sections."
+          }
+        },
+        {
+          "id": "chapter-140/section-009",
+          "description": "Investigate unspecified whole-argument order and C++20 indeterminate sequencing; avoid unsequenced side effects and correct the example precedence error.",
+          "teaching_stage": "61",
+          "application_stages": [
+            "06a",
+            "07a",
+            "15",
+            "19",
+            "26",
+            "40"
+          ],
+          "prerequisites": [
+            "06a",
+            "07a",
+            "14a",
+            "15"
+          ],
+          "exercises": [
+            "61.arguments"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "61.arguments"
+          ],
+          "version": "C++20; historical C++03/C++11/C++17 comparisons explicitly qualified.",
+          "duplicates": [],
+          "correction": "See docs/BEHAVIOR_LAB.md for C++20 enum conversion, dynamic initialization categories, conditionally-supported offsetof and argument example precedence corrections. Undefined behavior has no required output. The first example falls off int f without returning; repair it to void or add a return before execution.",
+          "authoring_state": "reviewed",
+          "source_evidence": {
+            "toc_title": "Evaluation order of function arguments",
+            "toc_depth": 2,
+            "printed_page": 815,
+            "pdf_page": 858,
+            "body_page_sha256": "b751756d16a9f7706ff930bc788f6bac754388c705e3befc2d5753142a3d60ce",
+            "body_page_available": true,
+            "mapping_method": "chapter-level fallback; review required"
+          },
+          "teaching_evidence": "docs/BEHAVIOR_LAB.md",
+          "body_review": {
+            "pdf_pages": [
+              855,
+              856,
+              857,
+              858,
+              859,
+              860
+            ],
+            "reviewed_at": "2026-10-07",
+            "method": "Read complete chapter body and reconcile against N4861 relevant sections."
+          }
+        },
+        {
+          "id": "chapter-140/section-010",
+          "description": "Use valid-but-unspecified moved-from states under operation preconditions and distinguish stronger type-specific guarantees.",
+          "teaching_stage": "61",
+          "application_stages": [
+            "06a",
+            "07a",
+            "15",
+            "19",
+            "26",
+            "40"
+          ],
+          "prerequisites": [
+            "06a",
+            "07a",
+            "14a",
+            "15"
+          ],
+          "exercises": [
+            "61.moved_from"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "61.moved_from"
+          ],
+          "version": "C++20; historical C++03/C++11/C++17 comparisons explicitly qualified.",
+          "duplicates": [],
+          "correction": "See docs/BEHAVIOR_LAB.md for C++20 enum conversion, dynamic initialization categories, conditionally-supported offsetof and argument example precedence corrections. Undefined behavior has no required output.",
+          "authoring_state": "reviewed",
+          "source_evidence": {
+            "toc_title": "Moved-from state of most standard library classes",
+            "toc_depth": 2,
+            "printed_page": 816,
+            "pdf_page": 859,
+            "body_page_sha256": "f9edd0d2d3763810982d1b337bd7c168245f007ba823f6fbd51b8ae0c914704c",
+            "body_page_available": true,
+            "mapping_method": "source-section keyword match"
+          },
+          "teaching_evidence": "docs/BEHAVIOR_LAB.md",
+          "body_review": {
+            "pdf_pages": [
+              855,
+              856,
+              857,
+              858,
+              859,
+              860
+            ],
+            "reviewed_at": "2026-10-07",
+            "method": "Read complete chapter body and reconcile against N4861 relevant sections."
+          }
+        }
+      ]
+    }
+  ]
+}

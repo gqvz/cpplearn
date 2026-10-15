@@ -1,0 +1,485 @@
+{
+  "source": "learncpp",
+  "entries": [
+    {
+      "id": "https://www.learncpp.com/cpp-tutorial/sorting-an-array-using-selection-sort/",
+      "objectives": [
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/sorting-an-array-using-selection-sort/#objective-001",
+          "concept_id": "learncpp.18.1.001",
+          "description": "Implement selection sort as an educational baseline: repeatedly choose the smallest remaining element and place it at the end of the sorted prefix. Explain its invariant and compare its quadratic work with a standard library sort.",
+          "teaching_stage": "32a",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "32a.selection_sort"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "32a.selection_sort"
+          ],
+          "version": "LearnCpp captured lesson; server target C++20 unless the lesson states a historical version.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "source_evidence": {
+            "toc_title": "18.1 — Sorting an array using selection sort",
+            "body_complete": true,
+            "content_sha256": "98bef429800406ac92827b3c1bd3c838058587d299449b34af563cdf28156f7c",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete numbered article-body extraction and distilled this concept into an original server-course objective."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://www.learncpp.com/cpp-tutorial/introduction-to-iterators/",
+      "objectives": [
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/introduction-to-iterators/#objective-001",
+          "concept_id": "learncpp.18.2.001",
+          "description": "Explain the iterator interface as a container-independent traversal and access protocol, and distinguish the extra capabilities required by random-access algorithms.",
+          "teaching_stage": "32a",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "32a.iterator_concepts"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "32a.iterator_concepts"
+          ],
+          "version": "LearnCpp captured lesson; server target C++20 unless the lesson states a historical version.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "source_evidence": {
+            "toc_title": "18.2 — Introduction to iterators",
+            "body_complete": true,
+            "content_sha256": "deb9e28236ca674127da96059d0f23bd0fae6d1adcedd95d5975f523ed4d5ac6",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete numbered article-body extraction and distilled this concept into an original server-course objective."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/introduction-to-iterators/#objective-002",
+          "concept_id": "learncpp.18.2.002",
+          "description": "Identify iterator invalidation when a container operation moves or erases elements; treat invalidated iterators as unusable and consult the specific container operation rules.",
+          "teaching_stage": "20a",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "20a.iterator_lifetime"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "20a.iterator_lifetime"
+          ],
+          "version": "LearnCpp captured lesson; server target C++20 unless the lesson states a historical version.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "source_evidence": {
+            "toc_title": "18.2 — Introduction to iterators",
+            "body_complete": true,
+            "content_sha256": "deb9e28236ca674127da96059d0f23bd0fae6d1adcedd95d5975f523ed4d5ac6",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete numbered article-body extraction and distilled this concept into an original server-course objective."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://www.learncpp.com/cpp-tutorial/introduction-to-standard-library-algorithms/",
+      "objectives": [
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/introduction-to-standard-library-algorithms/#objective-001",
+          "concept_id": "learncpp.18.3.001",
+          "description": "Use non-mutating standard algorithms such as find and count_if over half-open iterator ranges, handling the end iterator as the not-found result.",
+          "teaching_stage": "32",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "32.algorithm_inspectors"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "32.algorithm_inspectors"
+          ],
+          "version": "LearnCpp captured lesson; server target C++20 unless the lesson states a historical version.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "source_evidence": {
+            "toc_title": "18.3 — Introduction to standard library algorithms",
+            "body_complete": true,
+            "content_sha256": "d3658846c9f0c10dff7e658304b6f9c04edfb3d00c7736dfbac8d97735185095",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete numbered article-body extraction and distilled this concept into an original server-course objective."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/introduction-to-standard-library-algorithms/#objective-002",
+          "concept_id": "learncpp.18.3.002",
+          "description": "Use standard mutating algorithms such as sorting and transformations with explicit preconditions, comparator requirements, and mutation expectations.",
+          "teaching_stage": "32",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "32.algorithm_mutators"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "32.algorithm_mutators"
+          ],
+          "version": "LearnCpp captured lesson; server target C++20 unless the lesson states a historical version.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "source_evidence": {
+            "toc_title": "18.3 — Introduction to standard library algorithms",
+            "body_complete": true,
+            "content_sha256": "d3658846c9f0c10dff7e658304b6f9c04edfb3d00c7736dfbac8d97735185095",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete numbered article-body extraction and distilled this concept into an original server-course objective."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/introduction-to-standard-library-algorithms/#objective-003",
+          "concept_id": "learncpp.18.3.003",
+          "description": "Explain how callable predicates and comparators parameterize standard algorithms; preserve strict weak ordering and avoid dependence on hidden global state.",
+          "teaching_stage": "32a",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "32a.sort_comparators"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "32a.sort_comparators"
+          ],
+          "version": "LearnCpp captured lesson; server target C++20 unless the lesson states a historical version.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "source_evidence": {
+            "toc_title": "18.3 — Introduction to standard library algorithms",
+            "body_complete": true,
+            "content_sha256": "d3658846c9f0c10dff7e658304b6f9c04edfb3d00c7736dfbac8d97735185095",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete numbered article-body extraction and distilled this concept into an original server-course objective."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://www.learncpp.com/cpp-tutorial/timing-your-code/",
+      "objectives": [
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/timing-your-code/#objective-001",
+          "concept_id": "learncpp.18.4.001",
+          "description": "Measure a reproducible workload with a monotonic clock and report method, repetitions, warm-up, workload, and checksum; distinguish measurement from performance guarantees.",
+          "teaching_stage": "55",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "55.chrono_method"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "55.chrono_method"
+          ],
+          "version": "LearnCpp captured lesson; server target C++20 unless the lesson states a historical version.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "source_evidence": {
+            "toc_title": "18.4 — Timing your code",
+            "body_complete": true,
+            "content_sha256": "bc73e74f03d9b1fdb73ab991cc3c72016b5c3bb6aaac192da67ecb03f7b9a622",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete numbered article-body extraction and distilled this concept into an original server-course objective."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://www.learncpp.com/cpp-tutorial/dynamic-memory-allocation-with-new-and-delete/",
+      "objectives": [
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/dynamic-memory-allocation-with-new-and-delete/#objective-001",
+          "concept_id": "learncpp.19.1.001",
+          "description": "Explain scalar new/delete ownership, initialization and allocation failure, and compare manual cleanup with deterministic RAII cleanup.",
+          "teaching_stage": "16",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "16.raw_new_delete"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "16.raw_new_delete"
+          ],
+          "version": "LearnCpp captured lesson; server target C++20 unless the lesson states a historical version.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "source_evidence": {
+            "toc_title": "19.1 — Dynamic memory allocation with new and delete",
+            "body_complete": true,
+            "content_sha256": "2dcdb3f318a56af30ea34326202eab4bda571758b0d1382411c76d609e731019",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete numbered article-body extraction and distilled this concept into an original server-course objective."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/dynamic-memory-allocation-with-new-and-delete/#objective-002",
+          "concept_id": "learncpp.19.1.002",
+          "description": "Diagnose leaks, dangling aliases, null dereference, double deletion, and ownership loss caused by overwriting a raw pointer; analyze invalid executions without running them.",
+          "teaching_stage": "18",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "18.dangling_ownership"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "18.dangling_ownership"
+          ],
+          "version": "LearnCpp captured lesson; server target C++20 unless the lesson states a historical version.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "source_evidence": {
+            "toc_title": "19.1 — Dynamic memory allocation with new and delete",
+            "body_complete": true,
+            "content_sha256": "2dcdb3f318a56af30ea34326202eab4bda571758b0d1382411c76d609e731019",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete numbered article-body extraction and distilled this concept into an original server-course objective."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://www.learncpp.com/cpp-tutorial/dynamically-allocating-arrays/",
+      "objectives": [
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/dynamically-allocating-arrays/#objective-001",
+          "concept_id": "learncpp.19.2.001",
+          "description": "Use runtime-sized arrays only with paired new[]/delete[], a validated length, initialized elements, and explicit bounds; compare the approach with vector for resizing and ownership.",
+          "teaching_stage": "20a",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "20a.dynamic_arrays"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "20a.dynamic_arrays"
+          ],
+          "version": "LearnCpp captured lesson; server target C++20 unless the lesson states a historical version.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "source_evidence": {
+            "toc_title": "19.2 — Dynamically allocating arrays",
+            "body_complete": true,
+            "content_sha256": "8a1e115e2536f307568a2872cfee377cd88891550fc5d6a0030992418b0f1765",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete numbered article-body extraction and distilled this concept into an original server-course objective."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://www.learncpp.com/cpp-tutorial/destructors/",
+      "objectives": [
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/destructors/#objective-001",
+          "concept_id": "learncpp.19.3.001",
+          "description": "Trace when destructors run for scope-bound and dynamically owned objects, including nested lifetime order and RAII cleanup.",
+          "teaching_stage": "16",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "16.destructor_order"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "16.destructor_order"
+          ],
+          "version": "LearnCpp captured lesson; server target C++20 unless the lesson states a historical version.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "source_evidence": {
+            "toc_title": "19.3 — Destructors",
+            "body_complete": true,
+            "content_sha256": "0892385b272721f68d5d58461b590301db1c3315f2bdd98710f4df5678b0e30a",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete numbered article-body extraction and distilled this concept into an original server-course objective."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/destructors/#objective-002",
+          "concept_id": "learncpp.19.3.002",
+          "description": "Explain why an owning raw-pointer class needs deliberate copy/move semantics, and how a destructor alone can cause shallow-copy double deletion.",
+          "teaching_stage": "16",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "16.raw_new_delete"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "16.raw_new_delete"
+          ],
+          "version": "LearnCpp captured lesson; server target C++20 unless the lesson states a historical version.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "source_evidence": {
+            "toc_title": "19.3 — Destructors",
+            "body_complete": true,
+            "content_sha256": "0892385b272721f68d5d58461b590301db1c3315f2bdd98710f4df5678b0e30a",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete numbered article-body extraction and distilled this concept into an original server-course objective."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://www.learncpp.com/cpp-tutorial/pointers-to-pointers/",
+      "objectives": [
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/pointers-to-pointers/#objective-001",
+          "concept_id": "learncpp.19.4.001",
+          "description": "Compare pointer-to-pointer rows, a fixed trailing dimension, and one flattened row-major allocation for runtime-sized matrices; account for shape, locality, ownership, and cleanup.",
+          "teaching_stage": "20a",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "20a.dynamic_matrices"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "20a.dynamic_matrices"
+          ],
+          "version": "LearnCpp captured lesson; server target C++20 unless the lesson states a historical version.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "source_evidence": {
+            "toc_title": "19.4 — Pointers to pointers and dynamic multidimensional arrays",
+            "body_complete": true,
+            "content_sha256": "1350b318e712887c46f58176aa11a7e64fbed921ebd2ceca1384afc03e9d77ee",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete numbered article-body extraction and distilled this concept into an original server-course objective."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://www.learncpp.com/cpp-tutorial/void-pointers/",
+      "objectives": [
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/void-pointers/#objective-001",
+          "concept_id": "learncpp.19.5.001",
+          "description": "Explain that void* can hold an object address but cannot be directly dereferenced, and contrast that erased pointer with nullptr and a typed/opaque interface.",
+          "teaching_stage": "64",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "64.void_pointer"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "64.void_pointer"
+          ],
+          "version": "LearnCpp captured lesson; server target C++20 unless the lesson states a historical version.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "source_evidence": {
+            "toc_title": "19.5 — Void pointers",
+            "body_complete": true,
+            "content_sha256": "2fb32b060e5894d78d9eea33187b00933814656d584d7cbd7fbc4e7fb6236847",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete numbered article-body extraction and distilled this concept into an original server-course objective."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/void-pointers/#objective-002",
+          "concept_id": "learncpp.19.5.002",
+          "description": "Use a matching explicit tag when converting a void* back to an object pointer; reject null and mismatched tags before access.",
+          "teaching_stage": "64",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "64.void_pointer"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "64.void_pointer"
+          ],
+          "version": "LearnCpp captured lesson; server target C++20 unless the lesson states a historical version.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "source_evidence": {
+            "toc_title": "19.5 — Void pointers",
+            "body_complete": true,
+            "content_sha256": "2fb32b060e5894d78d9eea33187b00933814656d584d7cbd7fbc4e7fb6236847",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete numbered article-body extraction and distilled this concept into an original server-course objective."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

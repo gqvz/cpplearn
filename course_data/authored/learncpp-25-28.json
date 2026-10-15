@@ -1,0 +1,1800 @@
+{
+  "source": "learncpp",
+  "entries": [
+    {
+      "id": "https://www.learncpp.com/cpp-tutorial/pointers-and-references-to-the-base-class-of-derived-objects/",
+      "objectives": [
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/pointers-and-references-to-the-base-class-of-derived-objects/#objective-001",
+          "concept_id": "learncpp.25.pointers-and-references-to-the-base-class-of-derived-objects.001",
+          "description": "Base pointers and references can observe derived objects, but static type controls nonvirtual lookup and function selection. Contrast static interface with dynamic behavior.",
+          "teaching_stage": "33",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "33.virtual_overrides"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "33.virtual_overrides"
+          ],
+          "version": "LearnCpp objective qualified for the course C++20 Linux target; version-specific conditions are stated in the original lesson.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_25_28_LABS.md",
+          "source_evidence": {
+            "toc_title": "25.1 — Pointers and references to the base class of derived objects",
+            "url": "https://www.learncpp.com/cpp-tutorial/pointers-and-references-to-the-base-class-of-derived-objects/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "f98a5fc4a98309bdcf31fd3d5c37b1d26094c62b866ff7e2fb5d7f2cf4b0adac",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction and authored a distinct server-related objective with applicable language-version qualifications."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://www.learncpp.com/cpp-tutorial/virtual-functions/",
+      "objectives": [
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/virtual-functions/#objective-001",
+          "concept_id": "learncpp.25.virtual-functions.001",
+          "description": "Use virtual dispatch through a base reference to reach the most-derived override; compare with a same-named nonvirtual function and state why numeric protocol IDs remain separate from C++ dynamic types.",
+          "teaching_stage": "33",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "33.virtual_overrides"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "33.virtual_overrides"
+          ],
+          "version": "LearnCpp objective qualified for the course C++20 Linux target; version-specific conditions are stated in the original lesson.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_25_28_LABS.md",
+          "source_evidence": {
+            "toc_title": "25.2 — Virtual functions and polymorphism",
+            "url": "https://www.learncpp.com/cpp-tutorial/virtual-functions/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "0eaa3454d5d8b642cc65b7a2451b05a33ca749ae04b9fe4c5c6224d409f7c648",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction and authored a distinct server-related objective with applicable language-version qualifications."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://www.learncpp.com/cpp-tutorial/the-override-and-final-specifiers-and-covariant-return-types/",
+      "objectives": [
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/the-override-and-final-specifiers-and-covariant-return-types/#objective-001",
+          "concept_id": "learncpp.25.the-override-and-final-specifiers-and-covariant-return-types.001",
+          "description": "Mark intended overrides with override and use final only when further overriding/inheritance must be prohibited; compile a signature mismatch to show it would otherwise silently hide.",
+          "teaching_stage": "33",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "33.virtual_overrides"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "33.virtual_overrides"
+          ],
+          "version": "LearnCpp objective qualified for the course C++20 Linux target; version-specific conditions are stated in the original lesson.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_25_28_LABS.md",
+          "source_evidence": {
+            "toc_title": "25.3 — The override and final specifiers, and covariant return types",
+            "url": "https://www.learncpp.com/cpp-tutorial/the-override-and-final-specifiers-and-covariant-return-types/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "f12f79b9354dc941b6f345626ec462851cb599f821bd8591be461559efc6d788",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction and authored a distinct server-related objective with applicable language-version qualifications."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/the-override-and-final-specifiers-and-covariant-return-types/#objective-002",
+          "concept_id": "learncpp.25.the-override-and-final-specifiers-and-covariant-return-types.002",
+          "description": "Covariance permits an override to return a pointer/reference to a more-derived class only when the base virtual return is a pointer/reference; it does not apply to value returns.",
+          "teaching_stage": "35",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "35.covariant_raw"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "35.covariant_raw"
+          ],
+          "version": "LearnCpp objective qualified for the course C++20 Linux target; version-specific conditions are stated in the original lesson.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_25_28_LABS.md",
+          "source_evidence": {
+            "toc_title": "25.3 — The override and final specifiers, and covariant return types",
+            "url": "https://www.learncpp.com/cpp-tutorial/the-override-and-final-specifiers-and-covariant-return-types/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "f12f79b9354dc941b6f345626ec462851cb599f821bd8591be461559efc6d788",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction and authored a distinct server-related objective with applicable language-version qualifications."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://www.learncpp.com/cpp-tutorial/virtual-destructors-virtual-assignment-and-overriding-virtualization/",
+      "objectives": [
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/virtual-destructors-virtual-assignment-and-overriding-virtualization/#objective-001",
+          "concept_id": "learncpp.25.virtual-destructors-virtual-assignment-and-overriding-virtualization.001",
+          "description": "Delete polymorphic objects through a base owner only when the base destructor is virtual; verify derived cleanup runs exactly once.",
+          "teaching_stage": "33",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "33.virtual_lifecycle"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "33.virtual_lifecycle"
+          ],
+          "version": "LearnCpp objective qualified for the course C++20 Linux target; version-specific conditions are stated in the original lesson.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_25_28_LABS.md",
+          "source_evidence": {
+            "toc_title": "25.4 — Virtual destructors, virtual assignment, and overriding virtualization",
+            "url": "https://www.learncpp.com/cpp-tutorial/virtual-destructors-virtual-assignment-and-overriding-virtualization/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "580b93d5c28222c28d700c086907fa94c7741d449b0aec8caeb2faab8f9e6119",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction and authored a distinct server-related objective with applicable language-version qualifications."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/virtual-destructors-virtual-assignment-and-overriding-virtualization/#objective-002",
+          "concept_id": "learncpp.25.virtual-destructors-virtual-assignment-and-overriding-virtualization.002",
+          "description": "Do not assume assignment operators are virtual merely because other functions are; define value/identity assignment policy explicitly for polymorphic types.",
+          "teaching_stage": "35",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "35.lc25_virtual_assignment"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "35.lc25_virtual_assignment.evidence"
+          ],
+          "version": "LearnCpp objective qualified for the course C++20 Linux target; version-specific conditions are stated in the original lesson.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_25_28_LABS.md",
+          "source_evidence": {
+            "toc_title": "25.4 — Virtual destructors, virtual assignment, and overriding virtualization",
+            "url": "https://www.learncpp.com/cpp-tutorial/virtual-destructors-virtual-assignment-and-overriding-virtualization/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "580b93d5c28222c28d700c086907fa94c7741d449b0aec8caeb2faab8f9e6119",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction and authored a distinct server-related objective with applicable language-version qualifications."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://www.learncpp.com/cpp-tutorial/early-binding-and-late-binding/",
+      "objectives": [
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/early-binding-and-late-binding/#objective-001",
+          "concept_id": "learncpp.25.early-binding-and-late-binding.001",
+          "description": "Separate compile-time overload/name binding from runtime virtual dispatch; record the static type and dynamic type for each call through a server interface.",
+          "teaching_stage": "33",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "33.virtual_overrides"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "33.virtual_overrides"
+          ],
+          "version": "LearnCpp objective qualified for the course C++20 Linux target; version-specific conditions are stated in the original lesson.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_25_28_LABS.md",
+          "source_evidence": {
+            "toc_title": "25.5 — Early binding and late binding",
+            "url": "https://www.learncpp.com/cpp-tutorial/early-binding-and-late-binding/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "adcf0f638dc7e66eba1425c6fb174196cdc18f57bc7d6afa32f11afa77b2392e",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction and authored a distinct server-related objective with applicable language-version qualifications."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://www.learncpp.com/cpp-tutorial/the-virtual-table/",
+      "objectives": [
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/the-virtual-table/#objective-001",
+          "concept_id": "learncpp.25.the-virtual-table.001",
+          "description": "Use virtual dispatch as a language-level contract and treat vtables, object size, and call cost as ABI/implementation details rather than portable layout guarantees.",
+          "teaching_stage": "55",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "55.interpret"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "55.interpret"
+          ],
+          "version": "LearnCpp objective qualified for the course C++20 Linux target; version-specific conditions are stated in the original lesson.",
+          "duplicates": [],
+          "correction": "A vtable is a common implementation strategy, not a C++ language requirement. Object size and dispatch cost are not specified by the standard; record toolchain/ABI measurements without requiring a one-pointer layout.",
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_25_28_LABS.md",
+          "source_evidence": {
+            "toc_title": "25.6 — The virtual table",
+            "url": "https://www.learncpp.com/cpp-tutorial/the-virtual-table/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "f27d37c86e07615e70301ffd78060ff9cbeeeb89251e00ac717f764f96ea5fa0",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction and authored a distinct server-related objective with applicable language-version qualifications."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://www.learncpp.com/cpp-tutorial/pure-virtual-functions-abstract-base-classes-and-interface-classes/",
+      "objectives": [
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/pure-virtual-functions-abstract-base-classes-and-interface-classes/#objective-001",
+          "concept_id": "learncpp.25.pure-virtual-functions-abstract-base-classes-and-interface-classes.001",
+          "description": "An abstract interface cannot be instantiated while required pure virtual functions remain; derived concrete types must implement the interface.",
+          "teaching_stage": "33",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "33.virtual_abstract"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "33.virtual_abstract"
+          ],
+          "version": "LearnCpp objective qualified for the course C++20 Linux target; version-specific conditions are stated in the original lesson.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_25_28_LABS.md",
+          "source_evidence": {
+            "toc_title": "25.7 — Pure virtual functions, abstract base classes, and interface classes",
+            "url": "https://www.learncpp.com/cpp-tutorial/pure-virtual-functions-abstract-base-classes-and-interface-classes/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "21fcbe8f150ae44bbdf177c82ca096815982768f196274e8357f3730f7ff5a33",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction and authored a distinct server-related objective with applicable language-version qualifications."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/pure-virtual-functions-abstract-base-classes-and-interface-classes/#objective-002",
+          "concept_id": "learncpp.25.pure-virtual-functions-abstract-base-classes-and-interface-classes.002",
+          "description": "A pure virtual destructor still requires a definition if destruction of derived objects invokes it; abstractness and whether a function has a body are separate properties.",
+          "teaching_stage": "33",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "33.virtual_abstract"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "33.virtual_abstract"
+          ],
+          "version": "LearnCpp objective qualified for the course C++20 Linux target; version-specific conditions are stated in the original lesson.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_25_28_LABS.md",
+          "source_evidence": {
+            "toc_title": "25.7 — Pure virtual functions, abstract base classes, and interface classes",
+            "url": "https://www.learncpp.com/cpp-tutorial/pure-virtual-functions-abstract-base-classes-and-interface-classes/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "21fcbe8f150ae44bbdf177c82ca096815982768f196274e8357f3730f7ff5a33",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction and authored a distinct server-related objective with applicable language-version qualifications."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://www.learncpp.com/cpp-tutorial/virtual-base-classes/",
+      "objectives": [
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/virtual-base-classes/#objective-001",
+          "concept_id": "learncpp.25.virtual-base-classes.001",
+          "description": "Virtual inheritance shares one virtual base subobject in a diamond; the most-derived constructor initializes it. Compare this advanced mechanism with the stage34 composition alternative.",
+          "teaching_stage": "34",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "34.lc24_virtual_base"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "34.lc24_virtual_base.evidence"
+          ],
+          "version": "LearnCpp objective qualified for the course C++20 Linux target; version-specific conditions are stated in the original lesson.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_25_28_LABS.md",
+          "source_evidence": {
+            "toc_title": "25.8 — Virtual base classes",
+            "url": "https://www.learncpp.com/cpp-tutorial/virtual-base-classes/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "de1739ce7a2efeb322bcb895dab0acc34d77ad8d3f6470a842d0e8918c36dddc",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction and authored a distinct server-related objective with applicable language-version qualifications."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://www.learncpp.com/cpp-tutorial/object-slicing/",
+      "objectives": [
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/object-slicing/#objective-001",
+          "concept_id": "learncpp.25.object-slicing.001",
+          "description": "Passing a derived object by value as a base copies only the base subobject and loses derived state/dispatch identity; use references/pointers or deliberate type erasure to preserve dynamic type.",
+          "teaching_stage": "35",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "35.lc25_slicing"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "35.lc25_slicing.evidence"
+          ],
+          "version": "LearnCpp objective qualified for the course C++20 Linux target; version-specific conditions are stated in the original lesson.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_25_28_LABS.md",
+          "source_evidence": {
+            "toc_title": "25.9 — Object slicing",
+            "url": "https://www.learncpp.com/cpp-tutorial/object-slicing/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "4d8fe0a11d037a4839f61578ee8192bdaafae9d8e9ffba2f9bd0c80d8c4f1964",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction and authored a distinct server-related objective with applicable language-version qualifications."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://www.learncpp.com/cpp-tutorial/dynamic-casting/",
+      "objectives": [
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/dynamic-casting/#objective-001",
+          "concept_id": "learncpp.25.dynamic-casting.001",
+          "description": "Use dynamic_cast only with the required polymorphic source type and handle failed pointer casts/null or reference-cast exceptions explicitly; do not use RTTI names as stable wire identifiers.",
+          "teaching_stage": "35",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "35.rtti_checked_cast"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "35.rtti_checked_cast"
+          ],
+          "version": "LearnCpp objective qualified for the course C++20 Linux target; version-specific conditions are stated in the original lesson.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_25_28_LABS.md",
+          "source_evidence": {
+            "toc_title": "25.10 — Dynamic casting",
+            "url": "https://www.learncpp.com/cpp-tutorial/dynamic-casting/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "4b6c71393b7fc5cf2fda7e0e20188b02e194801610f7fc2da70326fcc6ef02cd",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction and authored a distinct server-related objective with applicable language-version qualifications."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/dynamic-casting/#objective-002",
+          "concept_id": "learncpp.25.dynamic-casting.002",
+          "description": "Prefer virtual behavior or a closed discriminated state when runtime downcasts are avoidable; make each dynamic cast failure path observable.",
+          "teaching_stage": "35",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "35.rtti_identity"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "35.rtti_identity"
+          ],
+          "version": "LearnCpp objective qualified for the course C++20 Linux target; version-specific conditions are stated in the original lesson.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_25_28_LABS.md",
+          "source_evidence": {
+            "toc_title": "25.10 — Dynamic casting",
+            "url": "https://www.learncpp.com/cpp-tutorial/dynamic-casting/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "4b6c71393b7fc5cf2fda7e0e20188b02e194801610f7fc2da70326fcc6ef02cd",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction and authored a distinct server-related objective with applicable language-version qualifications."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://www.learncpp.com/cpp-tutorial/printing-inherited-classes-using-operator/",
+      "objectives": [
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/printing-inherited-classes-using-operator/#objective-001",
+          "concept_id": "learncpp.25.printing-inherited-classes-using-operator.001",
+          "description": "For stream output of a hierarchy, dispatch through a virtual print hook or a nonmember operator that delegates deliberately; preserve the stream and avoid slicing.",
+          "teaching_stage": "36a",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "36a.stream_operators"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "36a.stream_operators"
+          ],
+          "version": "LearnCpp objective qualified for the course C++20 Linux target; version-specific conditions are stated in the original lesson.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_25_28_LABS.md",
+          "source_evidence": {
+            "toc_title": "25.11 — Printing inherited classes using operator<<",
+            "url": "https://www.learncpp.com/cpp-tutorial/printing-inherited-classes-using-operator/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "3d3147fff0d192657dbd43f9cdb4d2e1aedea3d486ceef6c28d138ec2e5d2ddd",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction and authored a distinct server-related objective with applicable language-version qualifications."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://www.learncpp.com/cpp-tutorial/chapter-25-summary-and-quiz/",
+      "objectives": [
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/chapter-25-summary-and-quiz/#objective-001",
+          "concept_id": "learncpp.25.chapter-25-summary-and-quiz.001",
+          "description": "Choose between a base pointer/reference and a value copy by testing whether the task needs dynamic dispatch or value semantics; explain the slicing case.",
+          "teaching_stage": "35",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "35.lc25_slicing"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "35.lc25_slicing.evidence"
+          ],
+          "version": "LearnCpp objective qualified for the course C++20 Linux target; version-specific conditions are stated in the original lesson.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_25_28_LABS.md",
+          "source_evidence": {
+            "toc_title": "25.x — Chapter 25 summary and quiz",
+            "url": "https://www.learncpp.com/cpp-tutorial/chapter-25-summary-and-quiz/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "21f9e165fb25b955f946c19fd92f9efd2efe2a4c2954b112415bd3324ba9844e",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction and authored a distinct server-related objective with applicable language-version qualifications."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/chapter-25-summary-and-quiz/#objective-002",
+          "concept_id": "learncpp.25.chapter-25-summary-and-quiz.002",
+          "description": "Trace virtual override selection, virtual destructor cleanup, and a failed checked downcast through an abstract server interface.",
+          "teaching_stage": "35",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "35.rtti_checked_cast"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "35.rtti_checked_cast"
+          ],
+          "version": "LearnCpp objective qualified for the course C++20 Linux target; version-specific conditions are stated in the original lesson.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_25_28_LABS.md",
+          "source_evidence": {
+            "toc_title": "25.x — Chapter 25 summary and quiz",
+            "url": "https://www.learncpp.com/cpp-tutorial/chapter-25-summary-and-quiz/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "21f9e165fb25b955f946c19fd92f9efd2efe2a4c2954b112415bd3324ba9844e",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction and authored a distinct server-related objective with applicable language-version qualifications."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/chapter-25-summary-and-quiz/#objective-003",
+          "concept_id": "learncpp.25.chapter-25-summary-and-quiz.003",
+          "description": "Build an abstract server behavior interface with virtual stream output and a virtual destructor, then implement two derived data types and verify output through a base reference.",
+          "teaching_stage": "36a",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "36a.lc25_shape_stream"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "36a.lc25_shape_stream.evidence"
+          ],
+          "version": "LearnCpp objective qualified for the course C++20 Linux target; version-specific conditions are stated in the original lesson.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_25_28_LABS.md",
+          "source_evidence": {
+            "toc_title": "25.x — Chapter 25 summary and quiz",
+            "url": "https://www.learncpp.com/cpp-tutorial/chapter-25-summary-and-quiz/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "21f9e165fb25b955f946c19fd92f9efd2efe2a4c2954b112415bd3324ba9844e",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction and authored a distinct server-related objective with applicable language-version qualifications."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/chapter-25-summary-and-quiz/#objective-004",
+          "concept_id": "learncpp.25.chapter-25-summary-and-quiz.004",
+          "description": "Store several heterogeneous behavior objects in an owning collection of unique_ptr, dispatch through the abstract base, and prove the type is noncopyable while destruction remains correct.",
+          "teaching_stage": "33",
+          "application_stages": [
+            "16"
+          ],
+          "prerequisites": [],
+          "exercises": [
+            "33.lc24_entity_hierarchy"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "33.lc24_entity_hierarchy.evidence"
+          ],
+          "version": "LearnCpp objective qualified for the course C++20 Linux target; version-specific conditions are stated in the original lesson.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_25_28_LABS.md",
+          "source_evidence": {
+            "toc_title": "25.x — Chapter 25 summary and quiz",
+            "url": "https://www.learncpp.com/cpp-tutorial/chapter-25-summary-and-quiz/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "21f9e165fb25b955f946c19fd92f9efd2efe2a4c2954b112415bd3324ba9844e",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction and authored a distinct server-related objective with applicable language-version qualifications."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/chapter-25-summary-and-quiz/#objective-005",
+          "concept_id": "learncpp.25.chapter-25-summary-and-quiz.005",
+          "description": "Inspect defective inherited-class call sites before compiling, then diagnose missing virtual/override declarations, static dispatch, or value slicing and verify the repair.",
+          "teaching_stage": "35",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "35.lc25_dispatch_diagnosis"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "35.lc25_dispatch_diagnosis.evidence"
+          ],
+          "version": "LearnCpp objective qualified for the course C++20 Linux target; version-specific conditions are stated in the original lesson.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_25_28_LABS.md",
+          "source_evidence": {
+            "toc_title": "25.x — Chapter 25 summary and quiz",
+            "url": "https://www.learncpp.com/cpp-tutorial/chapter-25-summary-and-quiz/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "21f9e165fb25b955f946c19fd92f9efd2efe2a4c2954b112415bd3324ba9844e",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction and authored a distinct server-related objective with applicable language-version qualifications."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://www.learncpp.com/cpp-tutorial/template-classes/",
+      "objectives": [
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/template-classes/#objective-001",
+          "concept_id": "learncpp.26.template-classes.001",
+          "description": "Parameterize a value-owning container by element type and instantiate its members where definitions are visible; explain why template definitions generally must be available at instantiation.",
+          "teaching_stage": "40a",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "40a.lc13_13.class-templates"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "40a.lc13_13.class-templates.evidence"
+          ],
+          "version": "LearnCpp objective qualified for the course C++20 Linux target; version-specific conditions are stated in the original lesson.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_25_28_LABS.md",
+          "source_evidence": {
+            "toc_title": "26.1 — Template classes",
+            "url": "https://www.learncpp.com/cpp-tutorial/template-classes/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "605ea69b38ecdc41d3fc5a61bd630dbc2dde3b84966562a24566f5b2cce21168",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction and authored a distinct server-related objective with applicable language-version qualifications."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/template-classes/#objective-002",
+          "concept_id": "learncpp.26.template-classes.002",
+          "description": "Use one class template for heterogeneous server value types only when the invariant is identical; test copy/move and const interface behavior for two element types.",
+          "teaching_stage": "40a",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "40a.lc13_13.class-templates"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "40a.lc13_13.class-templates.evidence"
+          ],
+          "version": "LearnCpp objective qualified for the course C++20 Linux target; version-specific conditions are stated in the original lesson.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_25_28_LABS.md",
+          "source_evidence": {
+            "toc_title": "26.1 — Template classes",
+            "url": "https://www.learncpp.com/cpp-tutorial/template-classes/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "605ea69b38ecdc41d3fc5a61bd630dbc2dde3b84966562a24566f5b2cce21168",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction and authored a distinct server-related objective with applicable language-version qualifications."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://www.learncpp.com/cpp-tutorial/template-non-type-parameters/",
+      "objectives": [
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/template-non-type-parameters/#objective-001",
+          "concept_id": "learncpp.26.template-non-type-parameters.001",
+          "description": "Use a compile-time capacity parameter to create a fixed-size packet field container whose capacity participates in its type; test the supported C++20 non-type parameter domain.",
+          "teaching_stage": "40a",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "40a.lc26_nttp"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "40a.lc26_nttp.evidence"
+          ],
+          "version": "LearnCpp objective qualified for the course C++20 Linux target; version-specific conditions are stated in the original lesson.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_25_28_LABS.md",
+          "source_evidence": {
+            "toc_title": "26.2 — Template non-type parameters",
+            "url": "https://www.learncpp.com/cpp-tutorial/template-non-type-parameters/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "ff413ce0379946dbf4dd2c1d6b036dc4f51e8332bd593dd581af6a7945fc1c02",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction and authored a distinct server-related objective with applicable language-version qualifications."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://www.learncpp.com/cpp-tutorial/function-template-specialization/",
+      "objectives": [
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/function-template-specialization/#objective-001",
+          "concept_id": "learncpp.26.function-template-specialization.001",
+          "description": "Compare a non-template overload with explicit function-template specialization for one formatting case; overload resolution and specialization rules differ, so test both signatures.",
+          "teaching_stage": "40a",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "40a.lc26_function_specialization"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "40a.lc26_function_specialization.evidence"
+          ],
+          "version": "LearnCpp objective qualified for the course C++20 Linux target; version-specific conditions are stated in the original lesson.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_25_28_LABS.md",
+          "source_evidence": {
+            "toc_title": "26.3 — Function template specialization",
+            "url": "https://www.learncpp.com/cpp-tutorial/function-template-specialization/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "3037e73a23d4893d9abf43363c3ae2eef3d833328162ed1cf9697a44dc105ee9",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction and authored a distinct server-related objective with applicable language-version qualifications."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://www.learncpp.com/cpp-tutorial/class-template-specialization/",
+      "objectives": [
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/class-template-specialization/#objective-001",
+          "concept_id": "learncpp.26.class-template-specialization.001",
+          "description": "Fully specialize a class template only when one concrete server type has a materially different representation/invariant; compile both primary and specialized instantiations.",
+          "teaching_stage": "40a",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "40a.lc26_class_specialization"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "40a.lc26_class_specialization.evidence"
+          ],
+          "version": "LearnCpp objective qualified for the course C++20 Linux target; version-specific conditions are stated in the original lesson.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_25_28_LABS.md",
+          "source_evidence": {
+            "toc_title": "26.4 — Class template specialization",
+            "url": "https://www.learncpp.com/cpp-tutorial/class-template-specialization/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "2709108c071c9134c2a10131f16f7c4ff428943836605717876972135ac0ac6e",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction and authored a distinct server-related objective with applicable language-version qualifications."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://www.learncpp.com/cpp-tutorial/partial-template-specialization/",
+      "objectives": [
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/partial-template-specialization/#objective-001",
+          "concept_id": "learncpp.26.partial-template-specialization.001",
+          "description": "Partially specialize a class template for a family of element/container types and compare selected behavior with the primary template; this is distinct from overload resolution.",
+          "teaching_stage": "40a",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "40a.lc26_partial_specialization"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "40a.lc26_partial_specialization.evidence"
+          ],
+          "version": "LearnCpp objective qualified for the course C++20 Linux target; version-specific conditions are stated in the original lesson.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_25_28_LABS.md",
+          "source_evidence": {
+            "toc_title": "26.5 — Partial template specialization",
+            "url": "https://www.learncpp.com/cpp-tutorial/partial-template-specialization/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "cbaa10ca3c62813924f12363588c34b06bb5727fa0d4d2b512464296e64a628d",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction and authored a distinct server-related objective with applicable language-version qualifications."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://www.learncpp.com/cpp-tutorial/partial-template-specialization-for-pointers/",
+      "objectives": [
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/partial-template-specialization-for-pointers/#objective-001",
+          "concept_id": "learncpp.26.partial-template-specialization-for-pointers.001",
+          "description": "Use pointer partial specialization to identify pointer-shaped types at compile time; never infer ownership merely from a pointer type.",
+          "teaching_stage": "40a",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "40a.lc26_pointer_specialization"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "40a.lc26_pointer_specialization.evidence"
+          ],
+          "version": "LearnCpp objective qualified for the course C++20 Linux target; version-specific conditions are stated in the original lesson.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_25_28_LABS.md",
+          "source_evidence": {
+            "toc_title": "26.6 — Partial template specialization for pointers",
+            "url": "https://www.learncpp.com/cpp-tutorial/partial-template-specialization-for-pointers/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "da8c8ca0f607741e658eca78d9cac13f14907a792a8f7ad2e2234fd5a46b8036",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction and authored a distinct server-related objective with applicable language-version qualifications."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://www.learncpp.com/cpp-tutorial/chapter-26-summary-and-quiz/",
+      "objectives": [
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/chapter-26-summary-and-quiz/#objective-001",
+          "concept_id": "learncpp.26.chapter-26-summary-and-quiz.001",
+          "description": "Implement a templated pair whose single type parameter is used for both values; test construction, const accessors, and one same-type protocol record.",
+          "teaching_stage": "40a",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "40a.lc13_13.class-templates"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "40a.lc13_13.class-templates.evidence"
+          ],
+          "version": "LearnCpp objective qualified for the course C++20 Linux target; version-specific conditions are stated in the original lesson.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_25_28_LABS.md",
+          "source_evidence": {
+            "toc_title": "26.x — Chapter 26 summary and quiz",
+            "url": "https://www.learncpp.com/cpp-tutorial/chapter-26-summary-and-quiz/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "8203094caca40ec9d6073a002f9ba1a6736645cbfa64270d7c5edf3718ae2ee8",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction and authored a distinct server-related objective with applicable language-version qualifications."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/chapter-26-summary-and-quiz/#objective-003",
+          "concept_id": "learncpp.26.chapter-26-summary-and-quiz.003",
+          "description": "Compare type and non-type template parameters, explicit specialization, partial class specialization, and function overload alternatives using the focused compile probes.",
+          "teaching_stage": "40a",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "40a.lc26_nttp"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "40a.lc26_nttp.evidence"
+          ],
+          "version": "LearnCpp objective qualified for the course C++20 Linux target; version-specific conditions are stated in the original lesson.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_25_28_LABS.md",
+          "source_evidence": {
+            "toc_title": "26.x — Chapter 26 summary and quiz",
+            "url": "https://www.learncpp.com/cpp-tutorial/chapter-26-summary-and-quiz/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "8203094caca40ec9d6073a002f9ba1a6736645cbfa64270d7c5edf3718ae2ee8",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction and authored a distinct server-related objective with applicable language-version qualifications."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/chapter-26-summary-and-quiz/#objective-002",
+          "concept_id": "learncpp.26.chapter-26-summary-and-quiz.002",
+          "description": "Implement a typed pair with two independent template parameters and const-correct first/second accessors; instantiate it with different protocol field types.",
+          "teaching_stage": "40a",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "40a.lc13_13.class-templates"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "40a.lc13_13.class-templates.evidence"
+          ],
+          "version": "LearnCpp objective qualified for the course C++20 Linux target; version-specific conditions are stated in the original lesson.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_25_28_LABS.md",
+          "source_evidence": {
+            "toc_title": "26.x — Chapter 26 summary and quiz",
+            "url": "https://www.learncpp.com/cpp-tutorial/chapter-26-summary-and-quiz/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "8203094caca40ec9d6073a002f9ba1a6736645cbfa64270d7c5edf3718ae2ee8",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction and authored a distinct server-related objective with applicable language-version qualifications."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/chapter-26-summary-and-quiz/#objective-003",
+          "concept_id": "learncpp.26.chapter-26-summary-and-quiz.003",
+          "description": "Compile a template declaration from two translation units and diagnose why a template member definition hidden only in a .cpp file cannot be implicitly instantiated by a caller.",
+          "teaching_stage": "40a",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "40a.lc13_13.class-template-visibility"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "40a.lc13_13.class-template-visibility.evidence"
+          ],
+          "version": "LearnCpp objective qualified for the course C++20 Linux target; version-specific conditions are stated in the original lesson.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_25_28_LABS.md",
+          "source_evidence": {
+            "toc_title": "26.x — Chapter 26 summary and quiz",
+            "url": "https://www.learncpp.com/cpp-tutorial/chapter-26-summary-and-quiz/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "8203094caca40ec9d6073a002f9ba1a6736645cbfa64270d7c5edf3718ae2ee8",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction and authored a distinct server-related objective with applicable language-version qualifications."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/chapter-26-summary-and-quiz/#objective-004",
+          "concept_id": "learncpp.26.chapter-26-summary-and-quiz.004",
+          "description": "Compare the primary class template and type-specific specializations for two data types; record which implementation is selected and verify that the behavior difference is justified by an invariant.",
+          "teaching_stage": "40a",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "40a.lc26_class_specialization",
+            "40a.lc26_partial_specialization",
+            "40a.lc26_pointer_specialization"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "40a.lc26_class_specialization.evidence",
+            "40a.lc26_partial_specialization.evidence",
+            "40a.lc26_pointer_specialization.evidence"
+          ],
+          "version": "LearnCpp objective qualified for the course C++20 Linux target; version-specific conditions are stated in the original lesson.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_25_28_LABS.md",
+          "source_evidence": {
+            "toc_title": "26.x — Chapter 26 summary and quiz",
+            "url": "https://www.learncpp.com/cpp-tutorial/chapter-26-summary-and-quiz/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "8203094caca40ec9d6073a002f9ba1a6736645cbfa64270d7c5edf3718ae2ee8",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction and authored a distinct server-related objective with applicable language-version qualifications."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://www.learncpp.com/cpp-tutorial/the-need-for-exceptions/",
+      "objectives": [
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/the-need-for-exceptions/#objective-001",
+          "concept_id": "learncpp.27.the-need-for-exceptions.001",
+          "description": "Use exceptions for failures that cannot be handled locally while preserving ordinary return values for expected absence; define where parser errors become disconnects.",
+          "teaching_stage": "17",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "17.server"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "17.review"
+          ],
+          "version": "LearnCpp objective qualified for the course C++20 Linux target; version-specific conditions are stated in the original lesson.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_25_28_LABS.md",
+          "source_evidence": {
+            "toc_title": "27.1 — The need for exceptions",
+            "url": "https://www.learncpp.com/cpp-tutorial/the-need-for-exceptions/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "5efa6ad8f8d2a26ad7d71956d11cd55d5ee635702062efb2fb73a1b5d4be87ff",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction and authored a distinct server-related objective with applicable language-version qualifications."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://www.learncpp.com/cpp-tutorial/basic-exception-handling/",
+      "objectives": [
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/basic-exception-handling/#objective-001",
+          "concept_id": "learncpp.27.basic-exception-handling.001",
+          "description": "Throw and catch a typed parse error at a deliberate connection boundary; translate malformed input without swallowing unrelated system failures.",
+          "teaching_stage": "17",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "rip040.s002"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "rip040.s002.evidence"
+          ],
+          "version": "LearnCpp objective qualified for the course C++20 Linux target; version-specific conditions are stated in the original lesson.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_25_28_LABS.md",
+          "source_evidence": {
+            "toc_title": "27.2 — Basic exception handling",
+            "url": "https://www.learncpp.com/cpp-tutorial/basic-exception-handling/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "e8828171e08aae00ee78b9cdfa74523e66614006ed8ff6c9906a6c32c32fd4a3",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction and authored a distinct server-related objective with applicable language-version qualifications."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://www.learncpp.com/cpp-tutorial/exceptions-functions-and-stack-unwinding/",
+      "objectives": [
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/exceptions-functions-and-stack-unwinding/#objective-001",
+          "concept_id": "learncpp.27.exceptions-functions-and-stack-unwinding.001",
+          "description": "Trace automatic object destruction during stack unwinding and verify an owned buffer/socket is released exactly once when a parse operation throws.",
+          "teaching_stage": "15a",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "15a.lc15_4.destructor-unwinding"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "15a.lc15_4.destructor-unwinding.evidence"
+          ],
+          "version": "LearnCpp objective qualified for the course C++20 Linux target; version-specific conditions are stated in the original lesson.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_25_28_LABS.md",
+          "source_evidence": {
+            "toc_title": "27.3 — Exceptions, functions, and stack unwinding",
+            "url": "https://www.learncpp.com/cpp-tutorial/exceptions-functions-and-stack-unwinding/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "bb91b3173549048d8ce2112f567502fdd7b38f91412337b5e67af876a03d8116",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction and authored a distinct server-related objective with applicable language-version qualifications."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://www.learncpp.com/cpp-tutorial/uncaught-exceptions-catch-all-handlers/",
+      "objectives": [
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/uncaught-exceptions-catch-all-handlers/#objective-001",
+          "concept_id": "learncpp.27.uncaught-exceptions-catch-all-handlers.001",
+          "description": "Distinguish a catch-all at a top-level worker boundary from catching locally; preserve diagnostics and convert unexpected exceptions into controlled shutdown/disconnect behavior.",
+          "teaching_stage": "17",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "17.lc27_uncaught_boundary"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "17.lc27_uncaught_boundary.evidence"
+          ],
+          "version": "LearnCpp objective qualified for the course C++20 Linux target; version-specific conditions are stated in the original lesson.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_25_28_LABS.md",
+          "source_evidence": {
+            "toc_title": "27.4 — Uncaught exceptions and catch-all handlers",
+            "url": "https://www.learncpp.com/cpp-tutorial/uncaught-exceptions-catch-all-handlers/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "3084cea7852c02e4939469cc03aa8014c830be7104766eee955cf21084c70842",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction and authored a distinct server-related objective with applicable language-version qualifications."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://www.learncpp.com/cpp-tutorial/exceptions-classes-and-inheritance/",
+      "objectives": [
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/exceptions-classes-and-inheritance/#objective-001",
+          "concept_id": "learncpp.27.exceptions-classes-and-inheritance.001",
+          "description": "Define a structured parse exception with byte offset and error code; catch base exception references without slicing and preserve derived diagnostics.",
+          "teaching_stage": "17",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "17.lc27_exception_hierarchy"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "17.lc27_exception_hierarchy.evidence"
+          ],
+          "version": "LearnCpp objective qualified for the course C++20 Linux target; version-specific conditions are stated in the original lesson.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_25_28_LABS.md",
+          "source_evidence": {
+            "toc_title": "27.5 — Exceptions, classes, and inheritance",
+            "url": "https://www.learncpp.com/cpp-tutorial/exceptions-classes-and-inheritance/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "2ac4d9cc943d4a9b9f248754307f1ba0b0eb7d275105621428480209a6c0ef96",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction and authored a distinct server-related objective with applicable language-version qualifications."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://www.learncpp.com/cpp-tutorial/rethrowing-exceptions/",
+      "objectives": [
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/rethrowing-exceptions/#objective-001",
+          "concept_id": "learncpp.27.rethrowing-exceptions.001",
+          "description": "Log contextual information then use bare throw to preserve the active exception type; compare with `throw e` slicing risk for a derived exception.",
+          "teaching_stage": "17",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "rip040.s003"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "rip040.s003.evidence"
+          ],
+          "version": "LearnCpp objective qualified for the course C++20 Linux target; version-specific conditions are stated in the original lesson.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_25_28_LABS.md",
+          "source_evidence": {
+            "toc_title": "27.6 — Rethrowing exceptions",
+            "url": "https://www.learncpp.com/cpp-tutorial/rethrowing-exceptions/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "627f5151747549913e166863c6b2981c5770432f791cfae2ea1a48ebcf8cc395",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction and authored a distinct server-related objective with applicable language-version qualifications."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://www.learncpp.com/cpp-tutorial/function-try-blocks/",
+      "objectives": [
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/function-try-blocks/#objective-001",
+          "concept_id": "learncpp.27.function-try-blocks.001",
+          "description": "Use a function-try-block only when constructor/member initialization failures must be intercepted at that boundary; compare propagation with an inner try in a wrapper.",
+          "teaching_stage": "17",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "rip040.s005"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "rip040.s005.evidence"
+          ],
+          "version": "LearnCpp objective qualified for the course C++20 Linux target; version-specific conditions are stated in the original lesson.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_25_28_LABS.md",
+          "source_evidence": {
+            "toc_title": "27.7 — Function try blocks",
+            "url": "https://www.learncpp.com/cpp-tutorial/function-try-blocks/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "93b70a252f08bfad538067ad5075cd8d6f97e7ed9526f5e6de53accfa2f9c223",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction and authored a distinct server-related objective with applicable language-version qualifications."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://www.learncpp.com/cpp-tutorial/exception-dangers-and-downsides/",
+      "objectives": [
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/exception-dangers-and-downsides/#objective-001",
+          "concept_id": "learncpp.27.exception-dangers-and-downsides.001",
+          "description": "Keep destructors nonthrowing in cleanup paths, avoid exceptions as routine control flow, and document cost and failure-policy tradeoffs for malformed packets.",
+          "teaching_stage": "17",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "rip040.s009"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "rip040.s009.evidence"
+          ],
+          "version": "LearnCpp objective qualified for the course C++20 Linux target; version-specific conditions are stated in the original lesson.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_25_28_LABS.md",
+          "source_evidence": {
+            "toc_title": "27.8 — Exception dangers and downsides",
+            "url": "https://www.learncpp.com/cpp-tutorial/exception-dangers-and-downsides/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "df09f2d5d4218b852c168477cf9b99e3598fd3be19763a632c30c1d7f3efd3e7",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction and authored a distinct server-related objective with applicable language-version qualifications."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://www.learncpp.com/cpp-tutorial/exception-specifications-and-noexcept/",
+      "objectives": [
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/exception-specifications-and-noexcept/#objective-001",
+          "concept_id": "learncpp.27.exception-specifications-and-noexcept.001",
+          "description": "Mark move operations noexcept only when the implementation can honor that contract; test noexcept expressions and explain the effect on container relocation guarantees.",
+          "teaching_stage": "15a",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "15a.lab"
+          ],
+          "checks": [
+            "15a.lab"
+          ],
+          "review_evidence": [
+            "15a.review"
+          ],
+          "version": "LearnCpp objective qualified for the course C++20 Linux target; version-specific conditions are stated in the original lesson.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_25_28_LABS.md",
+          "source_evidence": {
+            "toc_title": "27.9 — Exception specifications and noexcept",
+            "url": "https://www.learncpp.com/cpp-tutorial/exception-specifications-and-noexcept/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "e2cadfcfb1f288c4812f2e01e4ca956bfb8cd4d5ab88732b107fc19c96677f1e",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction and authored a distinct server-related objective with applicable language-version qualifications."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://www.learncpp.com/cpp-tutorial/stdmove_if_noexcept/",
+      "objectives": [
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/stdmove_if_noexcept/#objective-001",
+          "concept_id": "learncpp.27.stdmove_if_noexcept.001",
+          "description": "Use move_if_noexcept reasoning to choose a nonthrowing move or safe copy during relocation; test move-only throwing and copyable throwing element cases.",
+          "teaching_stage": "15a",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "15a.lab"
+          ],
+          "checks": [
+            "15a.lab"
+          ],
+          "review_evidence": [
+            "15a.review"
+          ],
+          "version": "LearnCpp objective qualified for the course C++20 Linux target; version-specific conditions are stated in the original lesson.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_25_28_LABS.md",
+          "source_evidence": {
+            "toc_title": "27.10 — std::move_if_noexcept",
+            "url": "https://www.learncpp.com/cpp-tutorial/stdmove_if_noexcept/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "55d2cbaf6c9ad28620199fec6c317e4f2ed704e64af5e7aaff739096241bc1dc",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction and authored a distinct server-related objective with applicable language-version qualifications."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://www.learncpp.com/cpp-tutorial/chapter-27-summary-and-quiz/",
+      "objectives": [
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/chapter-27-summary-and-quiz/#objective-001",
+          "concept_id": "learncpp.27.chapter-27-summary-and-quiz.001",
+          "description": "Submit a malformed-frame failure path that unwinds scoped resources, preserves exception context, and maps only the intended error category to a client disconnect.",
+          "teaching_stage": "17",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "17.lab"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "17.review"
+          ],
+          "version": "LearnCpp objective qualified for the course C++20 Linux target; version-specific conditions are stated in the original lesson.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_25_28_LABS.md",
+          "source_evidence": {
+            "toc_title": "27.x — Chapter 27 summary and quiz",
+            "url": "https://www.learncpp.com/cpp-tutorial/chapter-27-summary-and-quiz/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "42d08058b337e676f96f8389303133ac6cade1000bf439269ac67214fa1c5ccc",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction and authored a distinct server-related objective with applicable language-version qualifications."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://www.learncpp.com/cpp-tutorial/input-and-output-io-streams/",
+      "objectives": [
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/input-and-output-io-streams/#objective-001",
+          "concept_id": "learncpp.28.input-and-output-io-streams.001",
+          "description": "Choose formatted streams for human-readable diagnostics and byte-oriented file/codec APIs for protocol data; identify stream state and ownership separately.",
+          "teaching_stage": "59a",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "59a.server"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "59a.review"
+          ],
+          "version": "LearnCpp objective qualified for the course C++20 Linux target; version-specific conditions are stated in the original lesson.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_25_28_LABS.md",
+          "source_evidence": {
+            "toc_title": "28.1 — Input and output (I/O) streams",
+            "url": "https://www.learncpp.com/cpp-tutorial/input-and-output-io-streams/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "9984c6dabdc1dc142f11a0d63ce2ed8e80fa5808936226ba0339c443a0c969b3",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction and authored a distinct server-related objective with applicable language-version qualifications."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://www.learncpp.com/cpp-tutorial/input-with-istream/",
+      "objectives": [
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/input-with-istream/#objective-001",
+          "concept_id": "learncpp.28.input-with-istream.001",
+          "description": "Parse command/config input with explicit extraction and validation; distinguish clean EOF from malformed input and trailing junk.",
+          "teaching_stage": "59a",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "rip019.s001"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "rip019.s001.evidence"
+          ],
+          "version": "LearnCpp objective qualified for the course C++20 Linux target; version-specific conditions are stated in the original lesson.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_25_28_LABS.md",
+          "source_evidence": {
+            "toc_title": "28.2 — Input with istream",
+            "url": "https://www.learncpp.com/cpp-tutorial/input-with-istream/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "238d3ea5a7ebd54ed9795504615f6295a9980d6a4dc92bb0b791705694c1082e",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction and authored a distinct server-related objective with applicable language-version qualifications."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://www.learncpp.com/cpp-tutorial/output-with-ostream-and-ios/",
+      "objectives": [
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/output-with-ostream-and-ios/#objective-001",
+          "concept_id": "learncpp.28.output-with-ostream-and-ios.001",
+          "description": "Format diagnostics through ostream state deliberately and restore persistent flags when a helper changes them; never use formatted output to serialize packet bytes.",
+          "teaching_stage": "59a",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "rip122.s005"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "rip122.s005.evidence"
+          ],
+          "version": "LearnCpp objective qualified for the course C++20 Linux target; version-specific conditions are stated in the original lesson.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_25_28_LABS.md",
+          "source_evidence": {
+            "toc_title": "28.3 — Output with ostream and ios",
+            "url": "https://www.learncpp.com/cpp-tutorial/output-with-ostream-and-ios/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "f1a0f4c909674d9e7998718cae2bbf3153b7f338203dfe8a2ecc490a2ec85d21",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction and authored a distinct server-related objective with applicable language-version qualifications."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://www.learncpp.com/cpp-tutorial/stream-classes-for-strings/",
+      "objectives": [
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/stream-classes-for-strings/#objective-001",
+          "concept_id": "learncpp.28.stream-classes-for-strings.001",
+          "description": "Use stringstream for structured human-readable diagnostic formatting and test conversion failure; use bounded byte strings instead when embedded NULs matter.",
+          "teaching_stage": "08",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "rip019.s003"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "rip019.s003.evidence"
+          ],
+          "version": "LearnCpp objective qualified for the course C++20 Linux target; version-specific conditions are stated in the original lesson.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_25_28_LABS.md",
+          "source_evidence": {
+            "toc_title": "28.4 — Stream classes for strings",
+            "url": "https://www.learncpp.com/cpp-tutorial/stream-classes-for-strings/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "36c7fbc04fa91b17278f00d1c8ec2ac080f5d32e24ad1510dcb02aac4707e575",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction and authored a distinct server-related objective with applicable language-version qualifications."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://www.learncpp.com/cpp-tutorial/stream-states-and-input-validation/",
+      "objectives": [
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/stream-states-and-input-validation/#objective-001",
+          "concept_id": "learncpp.28.stream-states-and-input-validation.001",
+          "description": "Inspect fail/eof/bad state after extraction and reject invalid or trailing data without reusing stale values.",
+          "teaching_stage": "17",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "17.lab"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "17.review"
+          ],
+          "version": "LearnCpp objective qualified for the course C++20 Linux target; version-specific conditions are stated in the original lesson.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_25_28_LABS.md",
+          "source_evidence": {
+            "toc_title": "28.5 — Stream states and input validation",
+            "url": "https://www.learncpp.com/cpp-tutorial/stream-states-and-input-validation/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "e4240d87f86e000950a64fe298e04b60590178620655bf2c75b2a36a98c4851f",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction and authored a distinct server-related objective with applicable language-version qualifications."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://www.learncpp.com/cpp-tutorial/basic-file-io/",
+      "objectives": [
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/basic-file-io/#objective-001",
+          "concept_id": "learncpp.28.basic-file-io.001",
+          "description": "Open saves in binary mode when bytes must round-trip, check open/read/write/close failures, and replace a save only after complete validation.",
+          "teaching_stage": "59a",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "rip043.s003"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "rip043.s003.evidence"
+          ],
+          "version": "LearnCpp objective qualified for the course C++20 Linux target; version-specific conditions are stated in the original lesson.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_25_28_LABS.md",
+          "source_evidence": {
+            "toc_title": "28.6 — Basic file I/O",
+            "url": "https://www.learncpp.com/cpp-tutorial/basic-file-io/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "882a29541cc678e9e51a1094c01f11520c1ef0ed4370ae4457e417c2729ee28b",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction and authored a distinct server-related objective with applicable language-version qualifications."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://www.learncpp.com/cpp-tutorial/random-file-io/",
+      "objectives": [
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/random-file-io/#objective-001",
+          "concept_id": "learncpp.28.random-file-io.001",
+          "description": "Read a fixed-size saved chunk record by checked index; verify multiplication overflow, seek range, and exact byte count before decoding.",
+          "teaching_stage": "59a",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "59a.random-access-investigation"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "59a.random-access-investigation.evidence"
+          ],
+          "version": "LearnCpp objective qualified for the course C++20 Linux target; version-specific conditions are stated in the original lesson.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_25_28_LABS.md",
+          "source_evidence": {
+            "toc_title": "28.7 — Random file I/O",
+            "url": "https://www.learncpp.com/cpp-tutorial/random-file-io/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "1152b763111e4e9fdf9238a80a82498930b01334d073e7c41891b32b9d59e231",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction and authored a distinct server-related objective with applicable language-version qualifications."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

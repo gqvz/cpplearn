@@ -1,0 +1,387 @@
+{
+  "time": "2026-10-07T02:30:48.697392+00:00",
+  "platform": "linux",
+  "tools": {
+    "cmake": "/usr/sbin/cmake",
+    "c++": "/usr/sbin/c++",
+    "clang++": "/usr/sbin/clang++",
+    "gdb": "/usr/sbin/gdb",
+    "valgrind": "unavailable",
+    "ctest": "/usr/sbin/ctest"
+  },
+  "capabilities": {
+    "loopback-sockets": {
+      "status": "supported"
+    },
+    "c++20": {
+      "status": "supported",
+      "compile": {
+        "status": "passed",
+        "returncode": 0,
+        "stdout": "",
+        "stderr": ""
+      },
+      "run": {
+        "status": "passed",
+        "returncode": 0,
+        "stdout": "",
+        "stderr": ""
+      }
+    },
+    "zlib": {
+      "status": "supported",
+      "compile": {
+        "status": "passed",
+        "returncode": 0,
+        "stdout": "",
+        "stderr": ""
+      },
+      "run": {
+        "status": "passed",
+        "returncode": 0,
+        "stdout": "1.3.2",
+        "stderr": ""
+      }
+    },
+    "asan-ubsan": {
+      "status": "supported",
+      "compile": {
+        "status": "passed",
+        "returncode": 0,
+        "stdout": "",
+        "stderr": ""
+      },
+      "run": {
+        "status": "passed",
+        "returncode": 0,
+        "stdout": "",
+        "stderr": ""
+      }
+    },
+    "tsan": {
+      "status": "supported",
+      "compile": {
+        "status": "passed",
+        "returncode": 0,
+        "stdout": "",
+        "stderr": ""
+      },
+      "run": {
+        "status": "passed",
+        "returncode": 0,
+        "stdout": "",
+        "stderr": ""
+      }
+    },
+    "openmp": {
+      "status": "supported",
+      "compile": {
+        "status": "passed",
+        "returncode": 0,
+        "stdout": "",
+        "stderr": ""
+      },
+      "run": {
+        "status": "passed",
+        "returncode": 0,
+        "stdout": "",
+        "stderr": ""
+      }
+    },
+    "c++23-print": {
+      "status": "supported",
+      "compile": {
+        "status": "passed",
+        "returncode": 0,
+        "stdout": "",
+        "stderr": ""
+      },
+      "run": {
+        "status": "passed",
+        "returncode": 0,
+        "stdout": "supported\n",
+        "stderr": ""
+      }
+    },
+    "c++23-expected": {
+      "status": "supported",
+      "compile": {
+        "status": "passed",
+        "returncode": 0,
+        "stdout": "",
+        "stderr": ""
+      },
+      "run": {
+        "status": "passed",
+        "returncode": 0,
+        "stdout": "",
+        "stderr": ""
+      }
+    },
+    "c++23-constexpr-math": {
+      "status": "supported",
+      "compile": {
+        "status": "passed",
+        "returncode": 0,
+        "stdout": "",
+        "stderr": ""
+      },
+      "run": {
+        "status": "passed",
+        "returncode": 0,
+        "stdout": "",
+        "stderr": ""
+      }
+    },
+    "c++23-constexpr-unique-ptr": {
+      "status": "supported",
+      "compile": {
+        "status": "passed",
+        "returncode": 0,
+        "stdout": "",
+        "stderr": ""
+      },
+      "run": {
+        "status": "passed",
+        "returncode": 0,
+        "stdout": "",
+        "stderr": ""
+      }
+    },
+    "c++23-explicit-object": {
+      "status": "supported",
+      "compile": {
+        "status": "passed",
+        "returncode": 0,
+        "stdout": "",
+        "stderr": ""
+      },
+      "run": {
+        "status": "passed",
+        "returncode": 0,
+        "stdout": "",
+        "stderr": ""
+      }
+    },
+    "c++23-fixed-floats": {
+      "status": "supported",
+      "compile": {
+        "status": "passed",
+        "returncode": 0,
+        "stdout": "",
+        "stderr": ""
+      },
+      "run": {
+        "status": "passed",
+        "returncode": 0,
+        "stdout": "",
+        "stderr": ""
+      }
+    },
+    "c++23-size-suffix": {
+      "status": "supported",
+      "compile": {
+        "status": "passed",
+        "returncode": 0,
+        "stdout": "",
+        "stderr": ""
+      },
+      "run": {
+        "status": "passed",
+        "returncode": 0,
+        "stdout": "",
+        "stderr": ""
+      }
+    },
+    "c++23-multidimensional-subscript": {
+      "status": "supported",
+      "compile": {
+        "status": "passed",
+        "returncode": 0,
+        "stdout": "",
+        "stderr": ""
+      },
+      "run": {
+        "status": "passed",
+        "returncode": 0,
+        "stdout": "",
+        "stderr": ""
+      }
+    },
+    "c++23-mdspan": {
+      "status": "supported",
+      "compile": {
+        "status": "passed",
+        "returncode": 0,
+        "stdout": "",
+        "stderr": ""
+      },
+      "run": {
+        "status": "passed",
+        "returncode": 0,
+        "stdout": "",
+        "stderr": ""
+      }
+    },
+    "c++23-elifdef": {
+      "status": "supported",
+      "compile": {
+        "status": "passed",
+        "returncode": 0,
+        "stdout": "",
+        "stderr": ""
+      },
+      "run": {
+        "status": "passed",
+        "returncode": 0,
+        "stdout": "",
+        "stderr": ""
+      }
+    },
+    "c++23-warning": {
+      "status": "supported",
+      "compile": {
+        "status": "passed",
+        "returncode": 0,
+        "stdout": "",
+        "stderr": "/tmp/blocksmith-doctor-rdzht4zj/probe.cpp:1:2: warning: #warning Blocksmith capability probe [-Wcpp]\n    1 | #warning Blocksmith capability probe\n      |  ^~~~~~~\n"
+      },
+      "run": {
+        "status": "passed",
+        "returncode": 0,
+        "stdout": "",
+        "stderr": ""
+      }
+    },
+    "c++23-stacktrace": {
+      "status": "supported",
+      "compile": {
+        "status": "passed",
+        "returncode": 0,
+        "stdout": "",
+        "stderr": ""
+      },
+      "run": {
+        "status": "passed",
+        "returncode": 0,
+        "stdout": "",
+        "stderr": ""
+      }
+    },
+    "c++23-standard-modules": {
+      "status": "unsupported",
+      "compile": {
+        "status": "failed",
+        "returncode": 1,
+        "stdout": "",
+        "stderr": "In module imported at /tmp/blocksmith-doctor-rdzht4zj/probe.cpp:1:1:\nstd: error: failed to read compiled module: No such file or directory\nstd: note: compiled module file is \u2018gcm.cache/std.gcm\u2019\nstd: note: imports must be built before being imported\nstd: fatal error: returning to the gate for a mechanical issue\ncompilation terminated.\n"
+      },
+      "run": null
+    },
+    "c++23-static-call-subscript": {
+      "status": "supported",
+      "compile": {
+        "status": "passed",
+        "returncode": 0,
+        "stdout": "",
+        "stderr": ""
+      },
+      "run": {
+        "status": "passed",
+        "returncode": 0,
+        "stdout": "",
+        "stderr": ""
+      }
+    },
+    "c++23-constexpr-bitset": {
+      "status": "supported",
+      "compile": {
+        "status": "passed",
+        "returncode": 0,
+        "stdout": "",
+        "stderr": ""
+      },
+      "run": {
+        "status": "passed",
+        "returncode": 0,
+        "stdout": "",
+        "stderr": ""
+      }
+    },
+    "c++23-ranges-search": {
+      "status": "supported",
+      "compile": {
+        "status": "passed",
+        "returncode": 0,
+        "stdout": "",
+        "stderr": ""
+      },
+      "run": {
+        "status": "passed",
+        "returncode": 0,
+        "stdout": "",
+        "stderr": ""
+      }
+    },
+    "c++23-string-contains": {
+      "status": "supported",
+      "compile": {
+        "status": "passed",
+        "returncode": 0,
+        "stdout": "",
+        "stderr": ""
+      },
+      "run": {
+        "status": "passed",
+        "returncode": 0,
+        "stdout": "",
+        "stderr": ""
+      }
+    },
+    "c++23-to-underlying": {
+      "status": "supported",
+      "compile": {
+        "status": "passed",
+        "returncode": 0,
+        "stdout": "",
+        "stderr": ""
+      },
+      "run": {
+        "status": "passed",
+        "returncode": 0,
+        "stdout": "",
+        "stderr": ""
+      }
+    },
+    "c++23-unreachable": {
+      "status": "supported",
+      "compile": {
+        "status": "passed",
+        "returncode": 0,
+        "stdout": "",
+        "stderr": ""
+      },
+      "run": {
+        "status": "passed",
+        "returncode": 0,
+        "stdout": "",
+        "stderr": ""
+      }
+    },
+    "c++23-unknown-reference-constexpr": {
+      "status": "supported",
+      "compile": {
+        "status": "passed",
+        "returncode": 0,
+        "stdout": "",
+        "stderr": ""
+      },
+      "run": {
+        "status": "passed",
+        "returncode": 0,
+        "stdout": "",
+        "stderr": ""
+      }
+    }
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "script": "tests/offline.py",
+  "supported_stages": [
+    "01",
+    "04",
+    "26",
+    "23",
+    "24",
+    "27",
+    "28",
+    "29",
+    "31",
+    "32",
+    "49",
+    "54",
+    "59"
+  ],
+  "requires_loopback_sockets": false,
+  "status_values": [
+    "passed",
+    "failed",
+    "unsupported",
+    "missing"
+  ],
+  "exit_code": "zero only when status is passed",
+  "contracts": {
+    "01": ["stable startup configuration summary", "defaults and check-config without resource acquisition", "player limit defaults to two and accepts 1 through 20"],
+    "04": ["reject duplicate and unknown command-line options", "consume the complete numeric token", "validate IPv4, port, and player boundaries"],
+    "26": ["production clipped view contains 81 spawn chunks", "same chunk does not change view", "production unload and reload exactly nine edge chunks", "negative floating coordinate uses floor-based chunking"],
+    "23": [
+      "big-endian NBT primitives",
+      "byte arrays, strings, lists, compounds, int and long arrays",
+      "depth, element, byte, and length bounds",
+      "creative inventory NBT validation"
+    ],
+    "24": [
+      "chunk frame",
+      "dynamic section mask",
+      "1.12 contiguous palette packing including 5-bit cross-long values",
+      "flat terrain",
+      "biomes",
+      "light"
+    ],
+    "28": [
+      "named player spawn metadata terminator",
+      "entity teleport coordinates are f64"
+    ],
+    "29": [
+      "creative hotbar slot tracking",
+      "face-based block placement",
+      "signed negative block positions",
+      "saved authoritative edit"
+    ],
+    "31": [
+      "atomic checksummed save roundtrip",
+      "checksum corruption",
+      "strict truncated record rejection",
+      "worker write failure reaches caller"
+    ],
+    "32": ["production /stats chat command", "process-lifetime saturating counters", "join, movement, edit, and chat snapshot"],
+    "54": [
+      "bounded persistence queue",
+      "concurrent producer submissions",
+      "flush and worker join"
+    ],
+    "59": [
+      "compression threshold envelope",
+      "strict bounded zlib decompression",
+      "reject trailing compressed bytes",
+      "threshold and declared-length validation"
+    ],
+    "49": [
+      "bounded worker submission",
+      "future task results",
+      "bounded completion queue",
+      "saturation rejection",
+      "close wakes blocked producer",
+      "worker thread join",
+      "delayed immutable snapshot cannot overwrite newer block change",
+      "fresh chunk result carries authoritative edit"
+    ],
+    "27": [
+      "production clientbound teleport snapshots after movement dispatch",
+      "valid position, rotation, combined movement and on-ground updates",
+      "atomic rejection of non-finite values, world bounds, malformed flags, and trailing bytes"
+    ]
+  }
+}

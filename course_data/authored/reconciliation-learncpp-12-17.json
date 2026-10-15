@@ -1,0 +1,235 @@
+{
+  "schema_version": 1,
+  "source": "learncpp",
+  "scope": "unassigned objectives from frozen LearnCpp chapters 12–17 after excluding objectives already assigned in course_data/concept_reconciliation.json",
+  "decision_policy": "Objective-by-objective semantic crosswalk. Shared rows cite exact RIP section-objective counterparts and explain the common concept. Unique rows preserve source-specific overview or integrated challenge objectives where no direct RIP objective matches.",
+  "pending_count": 0,
+  "authored_count": 20,
+  "rows": [
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/introduction-to-compound-data-types/#objective-001",
+      "decision": "unique",
+      "concept_id": "unique.learncpp-12-17.compound-data-types",
+      "label": "Compound data types and object representations",
+      "rationale": "This objective introduces the broad family of compound types, including arrays, functions, pointers, and references, and asks learners to reason about what a declared type can designate. RIP has focused lessons on individual arrays, references, and class types, but no matching overview objective spanning this taxonomy; assigning one narrow counterpart would falsely imply equivalent coverage."
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/type-deduction-with-pointers-references-and-const/#objective-001",
+      "decision": "shared",
+      "concept_id": "shared.templates-deduction",
+      "label": "Template and auto type deduction",
+      "rationale": "This objective tests how auto deduction preserves or removes references and top-level const, then uses decltype for an expression-sensitive declaration. RIP’s type-inference sections cover this same type-deduction rule. The pointer-qualification details are a related application rather than a new shared family.",
+      "counterpart_riptutorial_objectives": [
+        "chapter-132/section-001",
+        "chapter-132/section-004"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/type-deduction-with-pointers-references-and-const/#objective-002",
+      "decision": "shared",
+      "concept_id": "shared.templates-deduction",
+      "label": "Template and auto type deduction",
+      "rationale": "This objective’s core is the type deduced by auto and auto* declarations. RIP’s type-inference objective directly covers deduction; the specific matrix of top-level pointer constness versus pointee constness is a LearnCpp exercise detail, so no unrelated RIP const objective is claimed as its equivalent.",
+      "counterpart_riptutorial_objectives": [
+        "chapter-132/section-001"
+      ],
+      "related_concept_ids": [
+        "shared.const-correctness-interfaces"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/chapter-12-summary-and-quiz/#objective-001",
+      "decision": "unique",
+      "concept_id": "unique.learncpp-12-17.chapter-12-category-binding-integration",
+      "label": "Value category and reference-binding quiz integration",
+      "rationale": "This review objective combines value-category classification with reference aliasing and assignment-versus-reseating analysis. RIP has direct counterparts for each constituent, but they are assigned to two distinct shared concepts rather than one equivalent integrated quiz objective; preserve this synthesis outcome and expose its related concepts.",
+      "related_concept_ids": [
+        "shared.value-categories",
+        "shared.reference-binding-lifetime"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/chapter-12-summary-and-quiz/#objective-002",
+      "decision": "shared",
+      "concept_id": "shared.const-correctness-interfaces",
+      "label": "Const-correct API contracts",
+      "rationale": "The objective’s assignment matrix distinguishes top-level const on a pointer from const on the pointed-to object. RIP’s const-correctness sections cover those same qualifier layers and parameter rules; the exercise is a focused application of the existing shared concept.",
+      "counterpart_riptutorial_objectives": [
+        "chapter-027/section-001",
+        "chapter-027/section-003"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/chapter-12-summary-and-quiz/#objective-003",
+      "decision": "unique",
+      "concept_id": "unique.learncpp-12-17.chapter-12-api-lifetime-integration",
+      "label": "In/out API and alias lifetime review",
+      "rationale": "This review combines caller-visible mutation, result/error design, and returned-alias lifetime into one parser API task. RIP has close counterparts for reference binding and parameter passing, but those map to separate existing concepts; the integrated API review remains source-specific with both concepts recorded.",
+      "related_concept_ids": [
+        "shared.function-parameter-passing",
+        "shared.reference-binding-lifetime"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/chapter-13-summary-and-quiz/#objective-001",
+      "decision": "unique",
+      "concept_id": "unique.learncpp-12-17.chapter-13-record-enum-integration",
+      "label": "Enum and record modeling quiz",
+      "rationale": "This objective integrates a finite enum domain with per-instance record state. RIP covers enum domains and class-type representation as separate concepts, and neither section alone matches the combined modeling exercise; preserve the integration task and cite both component concepts.",
+      "related_concept_ids": [
+        "shared.enumeration-types-and-conversions",
+        "shared.class-types-invariants-access"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/chapter-13-summary-and-quiz/#objective-002",
+      "decision": "shared",
+      "concept_id": "shared.function-parameter-passing",
+      "label": "Function parameter passing choices",
+      "rationale": "Both objectives choose pass-by-value or aliasing based on whether the callee needs a copy, mutation, or shared object identity. RIP’s function-call sections directly cover those parameter semantics and provide a clear counterpart for the quiz policy.",
+      "counterpart_riptutorial_objectives": [
+        "chapter-018/section-001",
+        "chapter-018/section-002",
+        "chapter-018/section-003"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/chapter-13-summary-and-quiz/#objective-003",
+      "decision": "unique",
+      "concept_id": "unique.learncpp-12-17.chapter-13-inventory-container-integration",
+      "label": "Enum-indexed inventory representation",
+      "rationale": "This objective combines enum-count sentinels with fixed or dynamic inventory storage and a synchronized element count. RIP has direct array and enum concepts, but no single section objective represents this combined inventory invariant, so retain the integrated task and list both related concepts.",
+      "related_concept_ids": [
+        "shared.container-c-array",
+        "shared.enumeration-types-and-conversions"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/chapter-14-summary-and-quiz/#objective-001",
+      "decision": "shared",
+      "concept_id": "shared.class-types-invariants-access",
+      "label": "Class invariants and access boundaries",
+      "rationale": "The objective’s central requirement is that construction preserve a class invariant and reject invalid object state. RIP’s class-invariant objective directly covers that design rule. Explicit conversions are a related boundary technique and are not treated as a second counterpart in this shared assignment.",
+      "counterpart_riptutorial_objectives": [
+        "chapter-022/section-003"
+      ],
+      "related_concept_ids": [
+        "shared.explicit-conversion-boundaries"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/chapter-14-summary-and-quiz/#objective-002",
+      "decision": "shared",
+      "concept_id": "shared.operator-overloading",
+      "label": "Operator overloading interface design",
+      "rationale": "Both objectives compare member and nonmember operator placement, symmetry, and conversions. RIP’s operator interface objectives state these same tradeoffs, so this review maps to the existing operator-overloading concept.",
+      "counterpart_riptutorial_objectives": [
+        "chapter-073/section-002",
+        "chapter-073/section-003",
+        "chapter-073/section-007"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/chapter-15-summary-and-quiz/#objective-001",
+      "decision": "unique",
+      "concept_id": "unique.learncpp-12-17.class-quiz-composition",
+      "label": "Class feature integration review",
+      "rationale": "This objective is a deliberately integrated review of member interfaces, private state, nested types, friendship, and ref-qualified access. RIP documents these individual language features under separate concepts but has no equivalent integrated class-quiz objective; preserve the combined design-and-review outcome and identify its constituent concepts.",
+      "related_concept_ids": [
+        "shared.class-types-invariants-access",
+        "shared.friend-access-boundaries",
+        "shared.reference-binding-lifetime"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/chapter-15-summary-and-quiz/#objective-002",
+      "decision": "shared",
+      "concept_id": "shared.enumeration-types-and-conversions",
+      "label": "Scoped enum domains and enumerator ranges",
+      "rationale": "Both objectives distinguish values in a finite enum domain from a count sentinel that describes the domain’s extent but is not itself an entity value. RIP’s enum-domain and range sections directly support this validation.",
+      "counterpart_riptutorial_objectives": [
+        "chapter-039/section-001",
+        "chapter-039/section-004",
+        "chapter-039/section-005"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/chapter-15-summary-and-quiz/#objective-003",
+      "decision": "shared",
+      "concept_id": "shared.class-types-invariants-access",
+      "label": "Valid construction and factory selection",
+      "rationale": "The objective’s core is that construction establishes valid state and failure-prone selection can use a factory. RIP’s class-invariant objective directly covers the state guarantee; the specific factory choice remains a LearnCpp exercise application rather than claiming a separate pattern counterpart.",
+      "counterpart_riptutorial_objectives": [
+        "chapter-022/section-003"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/chapter-16-summary-and-quiz/#objective-001",
+      "decision": "shared",
+      "concept_id": "shared.container-vector",
+      "label": "Vector initialization and construction",
+      "rationale": "Both objectives distinguish vector initializer-list construction from a count-and-value constructor and reason about the resulting elements. RIP’s vector initializer and construction objectives are direct counterparts; CTAD is an additional language feature in the LearnCpp exercise.",
+      "counterpart_riptutorial_objectives": [
+        "chapter-120/section-002",
+        "chapter-120/section-004"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/chapter-16-summary-and-quiz/#objective-002",
+      "decision": "unique",
+      "concept_id": "unique.learncpp-12-17.enum-indexed-inventory-algorithms",
+      "label": "Enum-indexed inventory algorithms",
+      "rationale": "This objective combines an enum-indexed inventory representation with collection algorithms and aggregate counts as one review challenge. RIP covers the component container, enum, and algorithm rules under distinct shared concepts, but does not specify this integrated enum-indexed inventory task; preserve the synthesis outcome and list its components.",
+      "related_concept_ids": [
+        "shared.container-c-array",
+        "shared.enumeration-types-and-conversions",
+        "shared.standard-algorithms"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/chapter-16-summary-and-quiz/#objective-003",
+      "decision": "shared",
+      "concept_id": "shared.standard-algorithms",
+      "label": "Algorithm boundary and tie behavior",
+      "rationale": "Both objectives require a deliberate empty-range policy for extrema and deterministic tie behavior rather than treating an end iterator as an element. RIP’s minimum-element objective is the direct algorithm counterpart.",
+      "counterpart_riptutorial_objectives": [
+        "chapter-105/section-009"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/chapter-17-summary-and-quiz/#objective-001",
+      "decision": "shared",
+      "concept_id": "shared.container-c-array",
+      "label": "Array extent, decay, and bounds",
+      "rationale": "This diagnostic checks array bounds, array-to-pointer decay, and whether an extent remains available as a constant expression. RIP’s extent and multidimensional-array objectives cover the same array representation rules.",
+      "counterpart_riptutorial_objectives": [
+        "chapter-005/section-002",
+        "chapter-005/section-003",
+        "chapter-005/section-006"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/chapter-17-summary-and-quiz/#objective-002",
+      "decision": "unique",
+      "concept_id": "unique.learncpp-12-17.inventory-state-machine-quiz",
+      "label": "Inventory state-machine review challenge",
+      "rationale": "This objective is an integrated multi-step challenge involving arrays, enum choices, input validation, and state transitions. RIP covers each language component separately but does not provide this same state-machine exercise or its combined acceptance criteria; retain the synthesis objective with its component concepts.",
+      "related_concept_ids": [
+        "shared.container-c-array",
+        "shared.enumeration-types-and-conversions"
+      ]
+    },
+    {
+      "source_objective_id": "https://www.learncpp.com/cpp-tutorial/chapter-17-summary-and-quiz/#objective-003",
+      "decision": "unique",
+      "concept_id": "unique.learncpp-12-17.blackjack-array-quiz",
+      "label": "Deterministic card-array review challenge",
+      "rationale": "This objective uses card-like arrays and enums in a larger exercise and requires deterministic random inputs for reliable tests. RIP has no equivalent blackjack challenge or random-test contract; array, enum, and deterministic random generation remain related concepts, not evidence of a shared project task.",
+      "related_concept_ids": [
+        "shared.container-c-array",
+        "shared.enumeration-types-and-conversions",
+        "shared.random-generation"
+      ]
+    }
+  ]
+}

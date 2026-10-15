@@ -1,0 +1,180 @@
+{
+  "schema_version": 1,
+  "scope": "Isolated reference codec only; not server throughput or learner completion.",
+  "compiler": "c++ (GCC) 16.2.1 20260810",
+  "compiler_flags": [
+    "-std=c++20",
+    "-O2",
+    "-fopenmp",
+    "-DBLOCKSMITH_HAS_OPENMP=1"
+  ],
+  "cpu_model": "AMD Ryzen 7 7730U with Radeon Graphics",
+  "kernel": "7.2.8-arch1-2",
+  "workload_sha256": "82ef3a082c03d74648e4130be806892b208b7d64d3117659329798170907cae6",
+  "reference_source_sha256": "c112d580d68757ad1766e45b4ebe441390be3800b20fd30281d0c1f43862e2a8",
+  "measurements": {
+    "serial": {
+      "status": "measured",
+      "time": "2026-10-07T02:27:16.621944+00:00",
+      "platform": "Linux-7.2.8-arch1-2-x86_64-with-glibc2.44",
+      "processor": "",
+      "cpu_count": 16,
+      "command": [
+        "<isolated-instructor-codec-benchmark>",
+        "1000000",
+        "340",
+        "serial"
+      ],
+      "omp_num_threads": null,
+      "samples": [
+        {
+          "iterations": 1000000,
+          "seed": 340,
+          "elapsed_ns": 103441050,
+          "checksum": 770204720,
+          "mode": "serial"
+        },
+        {
+          "iterations": 1000000,
+          "seed": 340,
+          "elapsed_ns": 111054986,
+          "checksum": 770204720,
+          "mode": "serial"
+        },
+        {
+          "iterations": 1000000,
+          "seed": 340,
+          "elapsed_ns": 105576112,
+          "checksum": 770204720,
+          "mode": "serial"
+        },
+        {
+          "iterations": 1000000,
+          "seed": 340,
+          "elapsed_ns": 99718905,
+          "checksum": 770204720,
+          "mode": "serial"
+        },
+        {
+          "iterations": 1000000,
+          "seed": 340,
+          "elapsed_ns": 100018037,
+          "checksum": 770204720,
+          "mode": "serial"
+        }
+      ],
+      "warmup": {
+        "iterations": 1000000,
+        "seed": 340,
+        "elapsed_ns": 102784188,
+        "checksum": 770204720,
+        "mode": "serial"
+      },
+      "median_ns_per_operation": 103.44105,
+      "min_ns_per_operation": 99.718905,
+      "max_ns_per_operation": 111.054986
+    },
+    "parallel": {
+      "status": "measured",
+      "time": "2026-10-07T02:27:17.385686+00:00",
+      "platform": "Linux-7.2.8-arch1-2-x86_64-with-glibc2.44",
+      "processor": "",
+      "cpu_count": 16,
+      "command": [
+        "<isolated-instructor-codec-benchmark>",
+        "1000000",
+        "340",
+        "parallel"
+      ],
+      "omp_num_threads": "2",
+      "samples": [
+        {
+          "iterations": 1000000,
+          "seed": 340,
+          "elapsed_ns": 55830990,
+          "checksum": 770204720,
+          "mode": "parallel"
+        },
+        {
+          "iterations": 1000000,
+          "seed": 340,
+          "elapsed_ns": 53326955,
+          "checksum": 770204720,
+          "mode": "parallel"
+        },
+        {
+          "iterations": 1000000,
+          "seed": 340,
+          "elapsed_ns": 53054222,
+          "checksum": 770204720,
+          "mode": "parallel"
+        },
+        {
+          "iterations": 1000000,
+          "seed": 340,
+          "elapsed_ns": 51929351,
+          "checksum": 770204720,
+          "mode": "parallel"
+        },
+        {
+          "iterations": 1000000,
+          "seed": 340,
+          "elapsed_ns": 50707610,
+          "checksum": 770204720,
+          "mode": "parallel"
+        }
+      ],
+      "warmup": {
+        "iterations": 1000000,
+        "seed": 340,
+        "elapsed_ns": 51045295,
+        "checksum": 770204720,
+        "mode": "parallel"
+      },
+      "median_ns_per_operation": 53.054222,
+      "min_ns_per_operation": 50.70761,
+      "max_ns_per_operation": 55.83099
+    }
+  },
+  "untouched_scaffold": {
+    "status": "failed",
+    "time": "2026-10-07T02:27:17.839888+00:00",
+    "platform": "Linux-7.2.8-arch1-2-x86_64-with-glibc2.44",
+    "processor": "",
+    "cpu_count": 16,
+    "command": [
+      "/home/gqvz/dev/cpplearn/build-release/codec_benchmark",
+      "10",
+      "340",
+      "serial"
+    ],
+    "omp_num_threads": null,
+    "samples": [],
+    "reason": "terminate called after throwing an instance of 'std::logic_error'\n  what():  stage 07: implement encode_varint"
+  },
+  "limitations": [
+    "One host; background activity not controlled.",
+    "No profiler or allocation counts collected in these measurements.",
+    "Identical checksum across repeats and modes; codec correctness established separately by unit vectors.",
+    "These measurements do not establish full stage55\u201358 review completion."
+  ],
+  "gprof": {
+    "workload": {
+      "iterations": 20000000,
+      "seed": 340,
+      "elapsed_ns": 2163400289,
+      "checksum": 15407355323,
+      "mode": "serial"
+    },
+    "compiler_flags": [
+      "-std=c++20",
+      "-O2",
+      "-pg"
+    ],
+    "sampled_self_seconds": 0.54,
+    "encoder_sampled_seconds": 0.42,
+    "encoder_call_count": 20000000,
+    "raw_report_sha256": "1eb5d53f7f2fd03fc4e5b7e11a74de104be92131c7128b26bd61d4de310ffa79",
+    "limitations": "Uninstrumented shared-library and waiting time need not appear in flat profile; cannot equate percentages to wall-time shares."
+  }
+}

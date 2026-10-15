@@ -1,0 +1,2268 @@
+{
+  "source": "learncpp",
+  "entries": [
+    {
+      "id": "https://www.learncpp.com/cpp-tutorial/introduction-to-smart-pointers-move-semantics/",
+      "objectives": [
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/introduction-to-smart-pointers-move-semantics/#objective-001",
+          "concept_id": "learncpp.22.introduction-to-smart-pointers-move-semantics.001",
+          "description": "RAII closes early-return and exception leaks by binding resource cleanup to an automatic owner. Contrast a raw owning pointer with unique ownership.",
+          "teaching_stage": "16",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "16.raii_resources"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "16.raii_resources"
+          ],
+          "version": "LearnCpp source objective mapped to the C++20 Linux server course; historical facilities are qualified in the lesson.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_ADVANCED_LABS.md",
+          "source_evidence": {
+            "toc_title": "22.1 — Introduction to smart pointers and move semantics",
+            "url": "https://www.learncpp.com/cpp-tutorial/introduction-to-smart-pointers-move-semantics/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "b616012926d54d443af0abf700ef2696f6cdfb3d5e01b3a96eb4e3b65b80ae34",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction and distilled its distinct concepts and source quiz objectives into original stage-specific work."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/introduction-to-smart-pointers-move-semantics/#objective-002",
+          "concept_id": "learncpp.22.introduction-to-smart-pointers-move-semantics.002",
+          "description": "A default memberwise copy of an owning raw pointer duplicates the address and can double-delete it. Explain why ownership types must define or forbid copy behavior.",
+          "teaching_stage": "16",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "16.smart_historical"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "16.smart_historical"
+          ],
+          "version": "LearnCpp source objective mapped to the C++20 Linux server course; historical facilities are qualified in the lesson.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_ADVANCED_LABS.md",
+          "source_evidence": {
+            "toc_title": "22.1 — Introduction to smart pointers and move semantics",
+            "url": "https://www.learncpp.com/cpp-tutorial/introduction-to-smart-pointers-move-semantics/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "b616012926d54d443af0abf700ef2696f6cdfb3d5e01b3a96eb4e3b65b80ae34",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction and distilled its distinct concepts and source quiz objectives into original stage-specific work."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/introduction-to-smart-pointers-move-semantics/#objective-003",
+          "concept_id": "learncpp.22.introduction-to-smart-pointers-move-semantics.003",
+          "description": "Move semantics transfers a resource and leaves the source safely destructible; copying and moving express different ownership contracts.",
+          "teaching_stage": "15a",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "15a.copy_assignment"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "15a.copy_assignment"
+          ],
+          "version": "LearnCpp source objective mapped to the C++20 Linux server course; historical facilities are qualified in the lesson.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_ADVANCED_LABS.md",
+          "source_evidence": {
+            "toc_title": "22.1 — Introduction to smart pointers and move semantics",
+            "url": "https://www.learncpp.com/cpp-tutorial/introduction-to-smart-pointers-move-semantics/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "b616012926d54d443af0abf700ef2696f6cdfb3d5e01b3a96eb4e3b65b80ae34",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction and distilled its distinct concepts and source quiz objectives into original stage-specific work."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/introduction-to-smart-pointers-move-semantics/#objective-004",
+          "concept_id": "learncpp.22.introduction-to-smart-pointers-move-semantics.004",
+          "description": "Explain the historical failure modes of std::auto_ptr: surprising transfer on copy, array deletion mismatch, and incompatibility with copy-based containers; identify its removal in C++17.",
+          "teaching_stage": "16",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "16.smart_historical"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "16.smart_historical"
+          ],
+          "version": "LearnCpp source objective mapped to the C++20 Linux server course; historical facilities are qualified in the lesson.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_ADVANCED_LABS.md",
+          "source_evidence": {
+            "toc_title": "22.1 — Introduction to smart pointers and move semantics",
+            "url": "https://www.learncpp.com/cpp-tutorial/introduction-to-smart-pointers-move-semantics/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "b616012926d54d443af0abf700ef2696f6cdfb3d5e01b3a96eb4e3b65b80ae34",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction and distilled its distinct concepts and source quiz objectives into original stage-specific work."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://www.learncpp.com/cpp-tutorial/rvalue-references/",
+      "objectives": [
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/rvalue-references/#objective-001",
+          "concept_id": "learncpp.22.rvalue-references.001",
+          "description": "Classify expressions before overload selection: a non-const lvalue reference cannot bind a temporary, a const lvalue reference can, and T&& binds an rvalue.",
+          "teaching_stage": "15a",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "15a.lc16_5.return-vector-move"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "15a.lc16_5.return-vector-move.evidence"
+          ],
+          "version": "LearnCpp source objective mapped to the C++20 Linux server course; historical facilities are qualified in the lesson.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_ADVANCED_LABS.md",
+          "source_evidence": {
+            "toc_title": "22.2 — R-value references",
+            "url": "https://www.learncpp.com/cpp-tutorial/rvalue-references/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "7ed54ed2c27191a141e0be6533b7349382368ef8f145e61692ccec02b32eac7e",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction and distilled its distinct concepts and source quiz objectives into original stage-specific work."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/rvalue-references/#objective-002",
+          "concept_id": "learncpp.22.rvalue-references.002",
+          "description": "An rvalue-reference variable has a name and is therefore an lvalue expression when used; distinguish reference type from expression category.",
+          "teaching_stage": "15a",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "15a.copy_assignment"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "15a.copy_assignment"
+          ],
+          "version": "LearnCpp source objective mapped to the C++20 Linux server course; historical facilities are qualified in the lesson.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_ADVANCED_LABS.md",
+          "source_evidence": {
+            "toc_title": "22.2 — R-value references",
+            "url": "https://www.learncpp.com/cpp-tutorial/rvalue-references/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "7ed54ed2c27191a141e0be6533b7349382368ef8f145e61692ccec02b32eac7e",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction and distilled its distinct concepts and source quiz objectives into original stage-specific work."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/rvalue-references/#objective-003",
+          "concept_id": "learncpp.22.rvalue-references.003",
+          "description": "Use rvalue-reference overloads to select a consuming path for disposable values while preserving the lvalue overload for values callers may reuse.",
+          "teaching_stage": "15a",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "15a.copy_assignment"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "15a.copy_assignment"
+          ],
+          "version": "LearnCpp source objective mapped to the C++20 Linux server course; historical facilities are qualified in the lesson.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_ADVANCED_LABS.md",
+          "source_evidence": {
+            "toc_title": "22.2 — R-value references",
+            "url": "https://www.learncpp.com/cpp-tutorial/rvalue-references/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "7ed54ed2c27191a141e0be6533b7349382368ef8f145e61692ccec02b32eac7e",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction and distilled its distinct concepts and source quiz objectives into original stage-specific work."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://www.learncpp.com/cpp-tutorial/move-constructors-and-move-assignment/",
+      "objectives": [
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/move-constructors-and-move-assignment/#objective-001",
+          "concept_id": "learncpp.22.move-constructors-and-move-assignment.001",
+          "description": "Implement move construction and move assignment as distinct operations from deep copy; transfer ownership and release any resource already owned by the assignment target.",
+          "teaching_stage": "15a",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "15a.copy_assignment"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "15a.copy_assignment"
+          ],
+          "version": "LearnCpp source objective mapped to the C++20 Linux server course; historical facilities are qualified in the lesson.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_ADVANCED_LABS.md",
+          "source_evidence": {
+            "toc_title": "22.3 — Move constructors and move assignment",
+            "url": "https://www.learncpp.com/cpp-tutorial/move-constructors-and-move-assignment/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "65ccd8e1e8af0764a14a3cab0cc56d91dfa09f58f0485d70cdcb2003cd6556c3",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction and distilled its distinct concepts and source quiz objectives into original stage-specific work."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/move-constructors-and-move-assignment/#objective-002",
+          "concept_id": "learncpp.22.move-constructors-and-move-assignment.002",
+          "description": "Leave a moved-from owner valid and safely destructible. Do not promise a particular value for general moved-from standard-library objects unless its contract says so.",
+          "teaching_stage": "15a",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "15a.lc16_5.return-vector-move"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "15a.lc16_5.return-vector-move.evidence"
+          ],
+          "version": "LearnCpp source objective mapped to the C++20 Linux server course; historical facilities are qualified in the lesson.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_ADVANCED_LABS.md",
+          "source_evidence": {
+            "toc_title": "22.3 — Move constructors and move assignment",
+            "url": "https://www.learncpp.com/cpp-tutorial/move-constructors-and-move-assignment/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "65ccd8e1e8af0764a14a3cab0cc56d91dfa09f58f0485d70cdcb2003cd6556c3",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction and distilled its distinct concepts and source quiz objectives into original stage-specific work."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/move-constructors-and-move-assignment/#objective-003",
+          "concept_id": "learncpp.22.move-constructors-and-move-assignment.003",
+          "description": "Recognize when implicit move operations are suppressed by user-declared copy or destructor members, and that memberwise move copies raw pointer members.",
+          "teaching_stage": "15a",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "15a.lc14_14.copy-ownership"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "15a.lc14_14.copy-ownership.evidence"
+          ],
+          "version": "LearnCpp source objective mapped to the C++20 Linux server course; historical facilities are qualified in the lesson.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_ADVANCED_LABS.md",
+          "source_evidence": {
+            "toc_title": "22.3 — Move constructors and move assignment",
+            "url": "https://www.learncpp.com/cpp-tutorial/move-constructors-and-move-assignment/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "65ccd8e1e8af0764a14a3cab0cc56d91dfa09f58f0485d70cdcb2003cd6556c3",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction and distilled its distinct concepts and source quiz objectives into original stage-specific work."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/move-constructors-and-move-assignment/#objective-004",
+          "concept_id": "learncpp.22.move-constructors-and-move-assignment.004",
+          "description": "Trace a return-by-value path and distinguish an eligible move from copy elision; do not add std::move to a local return when it blocks NRVO.",
+          "teaching_stage": "15a",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "15a.lc14_15.elision-guarantees"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "15a.lc14_15.elision-guarantees.evidence"
+          ],
+          "version": "LearnCpp source objective mapped to the C++20 Linux server course; historical facilities are qualified in the lesson.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_ADVANCED_LABS.md",
+          "source_evidence": {
+            "toc_title": "22.3 — Move constructors and move assignment",
+            "url": "https://www.learncpp.com/cpp-tutorial/move-constructors-and-move-assignment/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "65ccd8e1e8af0764a14a3cab0cc56d91dfa09f58f0485d70cdcb2003cd6556c3",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction and distilled its distinct concepts and source quiz objectives into original stage-specific work."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/move-constructors-and-move-assignment/#objective-005",
+          "concept_id": "learncpp.22.move-constructors-and-move-assignment.005",
+          "description": "Explain why a non-throwing move constructor matters to containers that may choose copying to preserve exception guarantees.",
+          "teaching_stage": "15a",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "15a.lc16_5.return-vector-move"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "15a.lc16_5.return-vector-move.evidence"
+          ],
+          "version": "LearnCpp source objective mapped to the C++20 Linux server course; historical facilities are qualified in the lesson.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_ADVANCED_LABS.md",
+          "source_evidence": {
+            "toc_title": "22.3 — Move constructors and move assignment",
+            "url": "https://www.learncpp.com/cpp-tutorial/move-constructors-and-move-assignment/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "65ccd8e1e8af0764a14a3cab0cc56d91dfa09f58f0485d70cdcb2003cd6556c3",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction and distilled its distinct concepts and source quiz objectives into original stage-specific work."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://www.learncpp.com/cpp-tutorial/stdmove/",
+      "objectives": [
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/stdmove/#objective-001",
+          "concept_id": "learncpp.22.stdmove.001",
+          "description": "std::move is a cast that enables rvalue overload resolution; it does not itself move bytes, transfer ownership, or guarantee a cheaper operation.",
+          "teaching_stage": "15a",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "15a.lc16_5.return-vector-move"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "15a.lc16_5.return-vector-move.evidence"
+          ],
+          "version": "LearnCpp source objective mapped to the C++20 Linux server course; historical facilities are qualified in the lesson.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_ADVANCED_LABS.md",
+          "source_evidence": {
+            "toc_title": "22.4 — std::move",
+            "url": "https://www.learncpp.com/cpp-tutorial/stdmove/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "1c44d339fe5bc476df477104cf318d821ebd4740839d18fb7b87fe83a6f2a821",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction and distilled its distinct concepts and source quiz objectives into original stage-specific work."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/stdmove/#objective-002",
+          "concept_id": "learncpp.22.stdmove.002",
+          "description": "Apply std::move only when the source may be treated as disposable, then avoid reading it under assumptions about its prior value.",
+          "teaching_stage": "15a",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "15a.copy_assignment"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "15a.copy_assignment"
+          ],
+          "version": "LearnCpp source objective mapped to the C++20 Linux server course; historical facilities are qualified in the lesson.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_ADVANCED_LABS.md",
+          "source_evidence": {
+            "toc_title": "22.4 — std::move",
+            "url": "https://www.learncpp.com/cpp-tutorial/stdmove/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "1c44d339fe5bc476df477104cf318d821ebd4740839d18fb7b87fe83a6f2a821",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction and distilled its distinct concepts and source quiz objectives into original stage-specific work."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/stdmove/#objective-003",
+          "concept_id": "learncpp.22.stdmove.003",
+          "description": "Use move-aware swapping or insertion to avoid needless copies, and compare against standard algorithms that already manage value categories.",
+          "teaching_stage": "32a",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "32a.selection_sort"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "32a.selection_sort"
+          ],
+          "version": "LearnCpp source objective mapped to the C++20 Linux server course; historical facilities are qualified in the lesson.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_ADVANCED_LABS.md",
+          "source_evidence": {
+            "toc_title": "22.4 — std::move",
+            "url": "https://www.learncpp.com/cpp-tutorial/stdmove/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "1c44d339fe5bc476df477104cf318d821ebd4740839d18fb7b87fe83a6f2a821",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction and distilled its distinct concepts and source quiz objectives into original stage-specific work."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://www.learncpp.com/cpp-tutorial/stdunique_ptr/",
+      "objectives": [
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/stdunique_ptr/#objective-001",
+          "concept_id": "learncpp.22.stdunique_ptr.001",
+          "description": "Use std::unique_ptr for one exclusive owner; it is noncopyable and transfers ownership through moves. Prefer make_unique for exception-safe construction.",
+          "teaching_stage": "16",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "16.smart_unique"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "16.smart_unique"
+          ],
+          "version": "LearnCpp source objective mapped to the C++20 Linux server course; historical facilities are qualified in the lesson.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_ADVANCED_LABS.md",
+          "source_evidence": {
+            "toc_title": "22.5 — std::unique_ptr",
+            "url": "https://www.learncpp.com/cpp-tutorial/stdunique_ptr/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "46d59f622cc76788033f840cd33f9403740fc5a93b6f26bee5b33b5c016013d2",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction and distilled its distinct concepts and source quiz objectives into original stage-specific work."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/stdunique_ptr/#objective-002",
+          "concept_id": "learncpp.22.stdunique_ptr.002",
+          "description": "Distinguish get() (borrowed access) from release() (relinquishes ownership) and reset() (replaces/deletes the owned resource); never manually delete get().",
+          "teaching_stage": "16",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "16.smart_unique"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "16.smart_unique"
+          ],
+          "version": "LearnCpp source objective mapped to the C++20 Linux server course; historical facilities are qualified in the lesson.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_ADVANCED_LABS.md",
+          "source_evidence": {
+            "toc_title": "22.5 — std::unique_ptr",
+            "url": "https://www.learncpp.com/cpp-tutorial/stdunique_ptr/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "46d59f622cc76788033f840cd33f9403740fc5a93b6f26bee5b33b5c016013d2",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction and distilled its distinct concepts and source quiz objectives into original stage-specific work."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/stdunique_ptr/#objective-003",
+          "concept_id": "learncpp.22.stdunique_ptr.003",
+          "description": "Return unique_ptr by value to transfer an owner; pass the pointed-to object by reference or pointer when a function only needs access and should remain owner-agnostic.",
+          "teaching_stage": "16",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "16.smart_unique"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "16.smart_unique"
+          ],
+          "version": "LearnCpp source objective mapped to the C++20 Linux server course; historical facilities are qualified in the lesson.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_ADVANCED_LABS.md",
+          "source_evidence": {
+            "toc_title": "22.5 — std::unique_ptr",
+            "url": "https://www.learncpp.com/cpp-tutorial/stdunique_ptr/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "46d59f622cc76788033f840cd33f9403740fc5a93b6f26bee5b33b5c016013d2",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction and distilled its distinct concepts and source quiz objectives into original stage-specific work."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/stdunique_ptr/#objective-004",
+          "concept_id": "learncpp.22.stdunique_ptr.004",
+          "description": "Prefer vector, array, or string for sequences and text rather than using unique_ptr as a substitute container; account for its scalar/array deletion form.",
+          "teaching_stage": "16",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "16.smart_value"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "16.smart_value"
+          ],
+          "version": "LearnCpp source objective mapped to the C++20 Linux server course; historical facilities are qualified in the lesson.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_ADVANCED_LABS.md",
+          "source_evidence": {
+            "toc_title": "22.5 — std::unique_ptr",
+            "url": "https://www.learncpp.com/cpp-tutorial/stdunique_ptr/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "46d59f622cc76788033f840cd33f9403740fc5a93b6f26bee5b33b5c016013d2",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction and distilled its distinct concepts and source quiz objectives into original stage-specific work."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://www.learncpp.com/cpp-tutorial/stdshared_ptr/",
+      "objectives": [
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/stdshared_ptr/#objective-001",
+          "concept_id": "learncpp.22.stdshared_ptr.001",
+          "description": "Use shared_ptr only when ownership is genuinely shared; copying an existing shared_ptr shares its control block and extends lifetime until the last owner releases it.",
+          "teaching_stage": "16",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "16.smart_shared"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "16.smart_shared"
+          ],
+          "version": "LearnCpp source objective mapped to the C++20 Linux server course; historical facilities are qualified in the lesson.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_ADVANCED_LABS.md",
+          "source_evidence": {
+            "toc_title": "22.6 — std::shared_ptr",
+            "url": "https://www.learncpp.com/cpp-tutorial/stdshared_ptr/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "7117dc59a2275ab4b32d2cc2094530c28e50a4ee1e4b42f62c01505ea565f30e",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction and distilled its distinct concepts and source quiz objectives into original stage-specific work."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/stdshared_ptr/#objective-002",
+          "concept_id": "learncpp.22.stdshared_ptr.002",
+          "description": "Never construct independent shared_ptr control blocks from the same raw pointer; this can cause duplicate deletion. Prefer make_shared or copy an established owner.",
+          "teaching_stage": "16",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "16.smart_shared"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "16.smart_shared"
+          ],
+          "version": "LearnCpp source objective mapped to the C++20 Linux server course; historical facilities are qualified in the lesson.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_ADVANCED_LABS.md",
+          "source_evidence": {
+            "toc_title": "22.6 — std::shared_ptr",
+            "url": "https://www.learncpp.com/cpp-tutorial/stdshared_ptr/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "7117dc59a2275ab4b32d2cc2094530c28e50a4ee1e4b42f62c01505ea565f30e",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction and distilled its distinct concepts and source quiz objectives into original stage-specific work."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/stdshared_ptr/#objective-003",
+          "concept_id": "learncpp.22.stdshared_ptr.003",
+          "description": "Compare shared ownership with non-owning references and unique ownership in a session/player/world graph; shared_ptr reference counting does not solve arbitrary cycles.",
+          "teaching_stage": "32b",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "32b.review"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "32b.review"
+          ],
+          "version": "LearnCpp source objective mapped to the C++20 Linux server course; historical facilities are qualified in the lesson.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_ADVANCED_LABS.md",
+          "source_evidence": {
+            "toc_title": "22.6 — std::shared_ptr",
+            "url": "https://www.learncpp.com/cpp-tutorial/stdshared_ptr/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "7117dc59a2275ab4b32d2cc2094530c28e50a4ee1e4b42f62c01505ea565f30e",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction and distilled its distinct concepts and source quiz objectives into original stage-specific work."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://www.learncpp.com/cpp-tutorial/circular-dependency-issues-with-stdshared_ptr-and-stdweak_ptr/",
+      "objectives": [
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/circular-dependency-issues-with-stdshared_ptr-and-stdweak_ptr/#objective-001",
+          "concept_id": "learncpp.22.circular-dependency-issues-with-stdshared_ptr-and-stdweak_ptr.001",
+          "description": "A cycle of shared_ptr owners keeps its reference count nonzero after external owners disappear; identify the ownership edge that should be observational instead.",
+          "teaching_stage": "16",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "16.smart_weak"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "16.smart_weak"
+          ],
+          "version": "LearnCpp source objective mapped to the C++20 Linux server course; historical facilities are qualified in the lesson.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_ADVANCED_LABS.md",
+          "source_evidence": {
+            "toc_title": "22.7 — Circular dependency issues with std::shared_ptr, and std::weak_ptr",
+            "url": "https://www.learncpp.com/cpp-tutorial/circular-dependency-issues-with-stdshared_ptr-and-stdweak_ptr/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "a0ba7b36cca95b1121d7340b9476a3c10f800bbbe7e24cc20fb3107641f2495a",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction and distilled its distinct concepts and source quiz objectives into original stage-specific work."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/circular-dependency-issues-with-stdshared_ptr-and-stdweak_ptr/#objective-002",
+          "concept_id": "learncpp.22.circular-dependency-issues-with-stdshared_ptr-and-stdweak_ptr.002",
+          "description": "Use weak_ptr for a non-owning observation of a shared object; call lock() and test its result before access to avoid a race with expiration.",
+          "teaching_stage": "16",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "16.smart_weak"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "16.smart_weak"
+          ],
+          "version": "LearnCpp source objective mapped to the C++20 Linux server course; historical facilities are qualified in the lesson.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_ADVANCED_LABS.md",
+          "source_evidence": {
+            "toc_title": "22.7 — Circular dependency issues with std::shared_ptr, and std::weak_ptr",
+            "url": "https://www.learncpp.com/cpp-tutorial/circular-dependency-issues-with-stdshared_ptr-and-stdweak_ptr/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "a0ba7b36cca95b1121d7340b9476a3c10f800bbbe7e24cc20fb3107641f2495a",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction and distilled its distinct concepts and source quiz objectives into original stage-specific work."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/circular-dependency-issues-with-stdshared_ptr-and-stdweak_ptr/#objective-003",
+          "concept_id": "learncpp.22.circular-dependency-issues-with-stdshared_ptr-and-stdweak_ptr.003",
+          "description": "Distinguish weak_ptr expiration from a raw dangling pointer: weak_ptr can safely report expiration through expired()/lock(), while a raw pointer has no such validity query.",
+          "teaching_stage": "16",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "16.smart_weak"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "16.smart_weak"
+          ],
+          "version": "LearnCpp source objective mapped to the C++20 Linux server course; historical facilities are qualified in the lesson.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_ADVANCED_LABS.md",
+          "source_evidence": {
+            "toc_title": "22.7 — Circular dependency issues with std::shared_ptr, and std::weak_ptr",
+            "url": "https://www.learncpp.com/cpp-tutorial/circular-dependency-issues-with-stdshared_ptr-and-stdweak_ptr/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "a0ba7b36cca95b1121d7340b9476a3c10f800bbbe7e24cc20fb3107641f2495a",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction and distilled its distinct concepts and source quiz objectives into original stage-specific work."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://www.learncpp.com/cpp-tutorial/chapter-22-summary-and-quiz/",
+      "objectives": [
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/chapter-22-summary-and-quiz/#objective-001",
+          "concept_id": "learncpp.22.chapter-22-summary-and-quiz.001",
+          "description": "Choose unique_ptr for exclusive ownership, shared_ptr for shared ownership, and weak_ptr for observation without extending lifetime; reject removed auto_ptr in modern code.",
+          "teaching_stage": "16",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "16.smart_unique"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "16.smart_unique"
+          ],
+          "version": "LearnCpp source objective mapped to the C++20 Linux server course; historical facilities are qualified in the lesson.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_ADVANCED_LABS.md",
+          "source_evidence": {
+            "toc_title": "22.x — Chapter 22 summary and quiz",
+            "url": "https://www.learncpp.com/cpp-tutorial/chapter-22-summary-and-quiz/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "4598f6786d96f93556d35f2f8f50ac6bf55ec93fad0132572b628cc084bf1aec",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction and distilled its distinct concepts and source quiz objectives into original stage-specific work."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/chapter-22-summary-and-quiz/#objective-002",
+          "concept_id": "learncpp.22.chapter-22-summary-and-quiz.002",
+          "description": "Explain the temporary-value rationale for moves and state why an rvalue reference should rarely be returned.",
+          "teaching_stage": "15a",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "15a.lc16_5.return-vector-move"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "15a.lc16_5.return-vector-move.evidence"
+          ],
+          "version": "LearnCpp source objective mapped to the C++20 Linux server course; historical facilities are qualified in the lesson.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_ADVANCED_LABS.md",
+          "source_evidence": {
+            "toc_title": "22.x — Chapter 22 summary and quiz",
+            "url": "https://www.learncpp.com/cpp-tutorial/chapter-22-summary-and-quiz/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "4598f6786d96f93556d35f2f8f50ac6bf55ec93fad0132572b628cc084bf1aec",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction and distilled its distinct concepts and source quiz objectives into original stage-specific work."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/chapter-22-summary-and-quiz/#objective-003",
+          "concept_id": "learncpp.22.chapter-22-summary-and-quiz.003",
+          "description": "Diagnose duplicated ownership in copy-like code and repair it using the intended owner type rather than assuming std::move is always valid.",
+          "teaching_stage": "16",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "16.smart_historical"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "16.smart_historical"
+          ],
+          "version": "LearnCpp source objective mapped to the C++20 Linux server course; historical facilities are qualified in the lesson.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_ADVANCED_LABS.md",
+          "source_evidence": {
+            "toc_title": "22.x — Chapter 22 summary and quiz",
+            "url": "https://www.learncpp.com/cpp-tutorial/chapter-22-summary-and-quiz/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "4598f6786d96f93556d35f2f8f50ac6bf55ec93fad0132572b628cc084bf1aec",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction and distilled its distinct concepts and source quiz objectives into original stage-specific work."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://www.learncpp.com/cpp-tutorial/stdstring-and-stdwstring/",
+      "objectives": [
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/stdstring-and-stdwstring/#objective-001",
+          "concept_id": "learncpp.22.stdstring-and-stdwstring.001",
+          "description": "Treat std::string as an owning sequence of char code units and std::wstring as a distinct wide-code-unit string; neither size() nor its element index inherently counts Unicode grapheme clusters.",
+          "teaching_stage": "08",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "08.lc22_string_model"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "08.lc22_string_model.evidence"
+          ],
+          "version": "LearnCpp source objective mapped to the C++20 Linux server course; historical facilities are qualified in the lesson.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_ADVANCED_LABS.md",
+          "source_evidence": {
+            "toc_title": "22.1 — std::string and std::wstring",
+            "url": "https://www.learncpp.com/cpp-tutorial/stdstring-and-stdwstring/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "cf260397696ded3c76e619a857cdc49882e593bf3e8e583986fe6bddbca04d23",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction and distilled its distinct concepts and source quiz objectives into original stage-specific work."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/stdstring-and-stdwstring/#objective-002",
+          "concept_id": "learncpp.22.stdstring-and-stdwstring.002",
+          "description": "Choose an explicit boundary between UTF-8 protocol bytes and any platform-specific wide representation; never serialize wchar_t object bytes as a wire format.",
+          "teaching_stage": "08",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "08.lc22_string_model"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "08.lc22_string_model.evidence"
+          ],
+          "version": "LearnCpp source objective mapped to the C++20 Linux server course; historical facilities are qualified in the lesson.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_ADVANCED_LABS.md",
+          "source_evidence": {
+            "toc_title": "22.1 — std::string and std::wstring",
+            "url": "https://www.learncpp.com/cpp-tutorial/stdstring-and-stdwstring/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "cf260397696ded3c76e619a857cdc49882e593bf3e8e583986fe6bddbca04d23",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction and distilled its distinct concepts and source quiz objectives into original stage-specific work."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://www.learncpp.com/cpp-tutorial/stdstring-construction-and-destruction/",
+      "objectives": [
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/stdstring-construction-and-destruction/#objective-001",
+          "concept_id": "learncpp.22.stdstring-construction-and-destruction.001",
+          "description": "Construct strings from bounded byte ranges when input may contain embedded NULs; distinguish pointer-only constructors that stop at a terminator from length-aware forms.",
+          "teaching_stage": "08",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "08.lc22_string_construction"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "08.lc22_string_construction.evidence"
+          ],
+          "version": "LearnCpp source objective mapped to the C++20 Linux server course; historical facilities are qualified in the lesson.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_ADVANCED_LABS.md",
+          "source_evidence": {
+            "toc_title": "22.2 — std::string construction and destruction",
+            "url": "https://www.learncpp.com/cpp-tutorial/stdstring-construction-and-destruction/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "f031fa71b940696e4e34d0c67f940be7827a4b6d2fbdb224c82d6643060d0214",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction and distilled its distinct concepts and source quiz objectives into original stage-specific work."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/stdstring-construction-and-destruction/#objective-002",
+          "concept_id": "learncpp.22.stdstring-construction-and-destruction.002",
+          "description": "Strings do not provide general numeric constructors; format numbers explicitly with a stream or a suitable conversion API, then test locale and error behavior required by the protocol.",
+          "teaching_stage": "08",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "08.lc22_string_construction"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "08.lc22_string_construction.evidence"
+          ],
+          "version": "LearnCpp source objective mapped to the C++20 Linux server course; historical facilities are qualified in the lesson.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_ADVANCED_LABS.md",
+          "source_evidence": {
+            "toc_title": "22.2 — std::string construction and destruction",
+            "url": "https://www.learncpp.com/cpp-tutorial/stdstring-construction-and-destruction/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "f031fa71b940696e4e34d0c67f940be7827a4b6d2fbdb224c82d6643060d0214",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction and distilled its distinct concepts and source quiz objectives into original stage-specific work."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://www.learncpp.com/cpp-tutorial/stdstring-length-and-capacity/",
+      "objectives": [
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/stdstring-length-and-capacity/#objective-001",
+          "concept_id": "learncpp.22.stdstring-length-and-capacity.001",
+          "description": "Distinguish string size/length (stored code units) from capacity (storage available before reallocation); reserve is a performance hint, not a change in logical size.",
+          "teaching_stage": "08",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "08.lc22_string_capacity"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "08.lc22_string_capacity.evidence"
+          ],
+          "version": "LearnCpp source objective mapped to the C++20 Linux server course; historical facilities are qualified in the lesson.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_ADVANCED_LABS.md",
+          "source_evidence": {
+            "toc_title": "22.3 — std::string length and capacity",
+            "url": "https://www.learncpp.com/cpp-tutorial/stdstring-length-and-capacity/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "2d7d3764cab60e1c38cdeab059a20c95cd1becdd829208ee0bfba81a883a21fe",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction and distilled its distinct concepts and source quiz objectives into original stage-specific work."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/stdstring-length-and-capacity/#objective-002",
+          "concept_id": "learncpp.22.stdstring-length-and-capacity.002",
+          "description": "Mutating a string may reallocate and invalidate pointers, references, iterators, and views into it; do not retain a borrowed packet view across append or growth.",
+          "teaching_stage": "08",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "08.lc22_string_capacity"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "08.lc22_string_capacity.evidence"
+          ],
+          "version": "LearnCpp source objective mapped to the C++20 Linux server course; historical facilities are qualified in the lesson.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_ADVANCED_LABS.md",
+          "source_evidence": {
+            "toc_title": "22.3 — std::string length and capacity",
+            "url": "https://www.learncpp.com/cpp-tutorial/stdstring-length-and-capacity/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "2d7d3764cab60e1c38cdeab059a20c95cd1becdd829208ee0bfba81a883a21fe",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction and distilled its distinct concepts and source quiz objectives into original stage-specific work."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://www.learncpp.com/cpp-tutorial/stdstring-character-access-and-conversion-to-c-style-arrays/",
+      "objectives": [
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/stdstring-character-access-and-conversion-to-c-style-arrays/#objective-001",
+          "concept_id": "learncpp.22.stdstring-character-access-and-conversion-to-c-style-arrays.001",
+          "description": "Use at() when checked indexing is required and operator[] only under a proven in-range invariant; distinguish the terminator guarantee of c_str() from ordinary element access.",
+          "teaching_stage": "08",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "08.lc22_string_access"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "08.lc22_string_access.evidence"
+          ],
+          "version": "LearnCpp source objective mapped to the C++20 Linux server course; historical facilities are qualified in the lesson.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_ADVANCED_LABS.md",
+          "source_evidence": {
+            "toc_title": "22.4 — std::string character access and conversion to C-style arrays",
+            "url": "https://www.learncpp.com/cpp-tutorial/stdstring-character-access-and-conversion-to-c-style-arrays/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "e0ac7379f1cadbcd8fc1113e3e9ca9eb2ee527f43c1efe02c1d37feb7f055b9d",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction and distilled its distinct concepts and source quiz objectives into original stage-specific work."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/stdstring-character-access-and-conversion-to-c-style-arrays/#objective-002",
+          "concept_id": "learncpp.22.stdstring-character-access-and-conversion-to-c-style-arrays.002",
+          "description": "Preserve string length when passing data to a byte-oriented codec; a C-string interface can truncate at embedded NUL, while a pointer-plus-length interface need not.",
+          "teaching_stage": "08",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "08.lc22_string_access"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "08.lc22_string_access.evidence"
+          ],
+          "version": "LearnCpp source objective mapped to the C++20 Linux server course; historical facilities are qualified in the lesson.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_ADVANCED_LABS.md",
+          "source_evidence": {
+            "toc_title": "22.4 — std::string character access and conversion to C-style arrays",
+            "url": "https://www.learncpp.com/cpp-tutorial/stdstring-character-access-and-conversion-to-c-style-arrays/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "e0ac7379f1cadbcd8fc1113e3e9ca9eb2ee527f43c1efe02c1d37feb7f055b9d",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction and distilled its distinct concepts and source quiz objectives into original stage-specific work."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://www.learncpp.com/cpp-tutorial/stdstring-assignment-and-swapping/",
+      "objectives": [
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/stdstring-assignment-and-swapping/#objective-001",
+          "concept_id": "learncpp.22.stdstring-assignment-and-swapping.001",
+          "description": "Replace a string value through assignment or assign() with an explicit source range; use swap only when exchanging complete ownership/value state is the intended operation.",
+          "teaching_stage": "08",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "08.lc22_string_assignment"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "08.lc22_string_assignment.evidence"
+          ],
+          "version": "LearnCpp source objective mapped to the C++20 Linux server course; historical facilities are qualified in the lesson.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_ADVANCED_LABS.md",
+          "source_evidence": {
+            "toc_title": "22.5 — std::string assignment and swapping",
+            "url": "https://www.learncpp.com/cpp-tutorial/stdstring-assignment-and-swapping/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "548f7a84336bf91a811cbbd2bf348b3e9438719bf94cd6cbe459d90da9b373a5",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction and distilled its distinct concepts and source quiz objectives into original stage-specific work."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://www.learncpp.com/cpp-tutorial/stdstring-appending/",
+      "objectives": [
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/stdstring-appending/#objective-001",
+          "concept_id": "learncpp.22.stdstring-appending.001",
+          "description": "Append fragments with a length-aware overload when source bytes may include NULs; test character, substring, and iterator-range forms against exact expected bytes.",
+          "teaching_stage": "08",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "08.lc22_string_append"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "08.lc22_string_append.evidence"
+          ],
+          "version": "LearnCpp source objective mapped to the C++20 Linux server course; historical facilities are qualified in the lesson.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_ADVANCED_LABS.md",
+          "source_evidence": {
+            "toc_title": "22.6 — std::string appending",
+            "url": "https://www.learncpp.com/cpp-tutorial/stdstring-appending/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "5c8d7a1b7a5426af6a31422bc33c59ac3fffaa009c38c2bc18aba56244df845e",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction and distilled its distinct concepts and source quiz objectives into original stage-specific work."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/stdstring-appending/#objective-002",
+          "concept_id": "learncpp.22.stdstring-appending.002",
+          "description": "Account for self-aliasing and possible reallocation when appending from the same string; do not keep views or pointers across the mutation.",
+          "teaching_stage": "08",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "08.lc22_string_append"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "08.lc22_string_append.evidence"
+          ],
+          "version": "LearnCpp source objective mapped to the C++20 Linux server course; historical facilities are qualified in the lesson.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_ADVANCED_LABS.md",
+          "source_evidence": {
+            "toc_title": "22.6 — std::string appending",
+            "url": "https://www.learncpp.com/cpp-tutorial/stdstring-appending/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "5c8d7a1b7a5426af6a31422bc33c59ac3fffaa009c38c2bc18aba56244df845e",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction and distilled its distinct concepts and source quiz objectives into original stage-specific work."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://www.learncpp.com/cpp-tutorial/stdstring-inserting/",
+      "objectives": [
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/stdstring-inserting/#objective-001",
+          "concept_id": "learncpp.22.stdstring-inserting.001",
+          "description": "Validate insertion positions and source ranges before mutating a command string; distinguish position-based overloads from iterator-based overloads.",
+          "teaching_stage": "08",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "08.lc22_string_insert"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "08.lc22_string_insert.evidence"
+          ],
+          "version": "LearnCpp source objective mapped to the C++20 Linux server course; historical facilities are qualified in the lesson.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_ADVANCED_LABS.md",
+          "source_evidence": {
+            "toc_title": "22.7 — std::string inserting",
+            "url": "https://www.learncpp.com/cpp-tutorial/stdstring-inserting/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "0f58d8a69907736abfe7e528ce32716f61b132dab16ea48e3bbed938fe689dad",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction and distilled its distinct concepts and source quiz objectives into original stage-specific work."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/stdstring-inserting/#objective-002",
+          "concept_id": "learncpp.22.stdstring-inserting.002",
+          "description": "Test insertion at the end, insertion of repeated characters, and empty source; re-check iterators and views after mutation because storage may move.",
+          "teaching_stage": "08",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "08.lc22_string_insert"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "08.lc22_string_insert.evidence"
+          ],
+          "version": "LearnCpp source objective mapped to the C++20 Linux server course; historical facilities are qualified in the lesson.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_ADVANCED_LABS.md",
+          "source_evidence": {
+            "toc_title": "22.7 — std::string inserting",
+            "url": "https://www.learncpp.com/cpp-tutorial/stdstring-inserting/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "0f58d8a69907736abfe7e528ce32716f61b132dab16ea48e3bbed938fe689dad",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction and distilled its distinct concepts and source quiz objectives into original stage-specific work."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://www.learncpp.com/cpp-tutorial/object-relationships/",
+      "objectives": [
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/object-relationships/#objective-001",
+          "concept_id": "learncpp.23.object-relationships.001",
+          "description": "Classify the player/session/world relationships by tracing construction and destruction, stored references, and temporary calls; distinguish composition, aggregation, association, and dependency using concrete ownership evidence.",
+          "teaching_stage": "32b",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "32b.lc23_composition",
+            "32b.lc23_aggregation",
+            "32b.lc23_association",
+            "32b.lc23_dependency"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "32b.lc23_composition.evidence",
+            "32b.lc23_aggregation.evidence",
+            "32b.lc23_association.evidence",
+            "32b.lc23_dependency.evidence"
+          ],
+          "version": "LearnCpp source objective mapped to the C++20 Linux server course; historical facilities are qualified in the lesson.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_ADVANCED_LABS.md",
+          "source_evidence": {
+            "toc_title": "23.1 — Object relationships",
+            "url": "https://www.learncpp.com/cpp-tutorial/object-relationships/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "e2358b72eae0d179412bcac3b886e41ef68b05e2248779421f693ac693be7ab0",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction and distilled its distinct concepts and source quiz objectives into original stage-specific work."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://www.learncpp.com/cpp-tutorial/composition/",
+      "objectives": [
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/composition/#objective-001",
+          "concept_id": "learncpp.23.composition.001",
+          "description": "Model session-owned command state as a member and demonstrate its construction/destruction nested within the session lifetime.",
+          "teaching_stage": "32b",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "32b.lc23_composition"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "32b.lc23_composition.evidence"
+          ],
+          "version": "LearnCpp source objective mapped to the C++20 Linux server course; historical facilities are qualified in the lesson.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_ADVANCED_LABS.md",
+          "source_evidence": {
+            "toc_title": "23.2 — Composition",
+            "url": "https://www.learncpp.com/cpp-tutorial/composition/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "b0bd7ef7080dcf9ca4b6f4fc6aff17f19f6410ef486cc17a454150adca21e5f9",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction and distilled its distinct concepts and source quiz objectives into original stage-specific work."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://www.learncpp.com/cpp-tutorial/aggregation/",
+      "objectives": [
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/aggregation/#objective-001",
+          "concept_id": "learncpp.23.aggregation.001",
+          "description": "Model a player that refers to the server-owned world; demonstrate the player can disappear without destroying the world and document the lifetime guarantee.",
+          "teaching_stage": "32b",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "32b.lc23_aggregation"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "32b.lc23_aggregation.evidence"
+          ],
+          "version": "LearnCpp source objective mapped to the C++20 Linux server course; historical facilities are qualified in the lesson.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_ADVANCED_LABS.md",
+          "source_evidence": {
+            "toc_title": "23.3 — Aggregation",
+            "url": "https://www.learncpp.com/cpp-tutorial/aggregation/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "7e24fc0b6f5a1b6cf571cb6bbf29cdfb45bdc1faf764221c44bc2fb4e07a5d8f",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction and distilled its distinct concepts and source quiz objectives into original stage-specific work."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://www.learncpp.com/cpp-tutorial/association/",
+      "objectives": [
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/association/#objective-001",
+          "concept_id": "learncpp.23.association.001",
+          "description": "Map both directions of the player/session association, identify lifetime control, and remove the links safely on disconnect.",
+          "teaching_stage": "32b",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "32b.lc23_association"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "32b.lc23_association.evidence"
+          ],
+          "version": "LearnCpp source objective mapped to the C++20 Linux server course; historical facilities are qualified in the lesson.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_ADVANCED_LABS.md",
+          "source_evidence": {
+            "toc_title": "23.4 — Association",
+            "url": "https://www.learncpp.com/cpp-tutorial/association/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "daa6ba52725ab519d87687b3a0f13489a0295d78e02b31578b0c58f06d3da4b4",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction and distilled its distinct concepts and source quiz objectives into original stage-specific work."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://www.learncpp.com/cpp-tutorial/dependencies/",
+      "objectives": [
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/dependencies/#objective-001",
+          "concept_id": "learncpp.23.dependencies.001",
+          "description": "Pass a codec or world query into a handler for a single call; show the handler does not store the dependency or extend its lifetime.",
+          "teaching_stage": "32b",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "32b.lc23_dependency"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "32b.lc23_dependency.evidence"
+          ],
+          "version": "LearnCpp source objective mapped to the C++20 Linux server course; historical facilities are qualified in the lesson.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_ADVANCED_LABS.md",
+          "source_evidence": {
+            "toc_title": "23.5 — Dependencies",
+            "url": "https://www.learncpp.com/cpp-tutorial/dependencies/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "bae434d3329b7410e8a75e4a9560d0c98c8fe9174d9ee5963a0499885b810cad",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction and distilled its distinct concepts and source quiz objectives into original stage-specific work."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://www.learncpp.com/cpp-tutorial/container-classes/",
+      "objectives": [
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/container-classes/#objective-001",
+          "concept_id": "learncpp.23.container-classes.001",
+          "description": "Implement a chunk-indexed collection that preserves its stated invariant under insert, erase, lookup, iteration, and capacity changes; document iterator/reference invalidation at each operation.",
+          "teaching_stage": "20a",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "20a.lc23_container_invariant"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "20a.lc23_container_invariant.evidence"
+          ],
+          "version": "LearnCpp source objective mapped to the C++20 Linux server course; historical facilities are qualified in the lesson.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_ADVANCED_LABS.md",
+          "source_evidence": {
+            "toc_title": "23.6 — Container classes",
+            "url": "https://www.learncpp.com/cpp-tutorial/container-classes/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "f6d3439cb9e97ab6cb62b54edeaf744e83e7d589a996ad54759ae5ea60a9657a",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction and distilled its distinct concepts and source quiz objectives into original stage-specific work."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://www.learncpp.com/cpp-tutorial/stdinitializer_list/",
+      "objectives": [
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/stdinitializer_list/#objective-001",
+          "concept_id": "learncpp.23.stdinitializer_list.001",
+          "description": "Compare the vector size/value constructor with the initializer_list constructor using braces; explain the const backing elements and assert resulting sizes and values.",
+          "teaching_stage": "20a",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "20a.lc16_2.vector-init-list-vs-size"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "20a.lc16_2.vector-init-list-vs-size.evidence"
+          ],
+          "version": "LearnCpp source objective mapped to the C++20 Linux server course; historical facilities are qualified in the lesson.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_ADVANCED_LABS.md",
+          "source_evidence": {
+            "toc_title": "23.7 — std::initializer_list",
+            "url": "https://www.learncpp.com/cpp-tutorial/stdinitializer_list/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "8cf6673de91df267204b2356b8c16b6c3a8bac4701e7cf93d134580398e3a928",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction and distilled its distinct concepts and source quiz objectives into original stage-specific work."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://www.learncpp.com/cpp-tutorial/chapter-23-summary-and-quiz/",
+      "objectives": [
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/chapter-23-summary-and-quiz/#objective-001",
+          "concept_id": "learncpp.23.chapter-23-summary-and-quiz.001",
+          "description": "Classify server-specific relationships by tracing who creates/destroys each object and which references are stored: complete the separate composition, aggregation, association, and dependency graphs.",
+          "teaching_stage": "32b",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "32b.lc23_composition",
+            "32b.lc23_aggregation",
+            "32b.lc23_association",
+            "32b.lc23_dependency"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "32b.lc23_composition.evidence",
+            "32b.lc23_aggregation.evidence",
+            "32b.lc23_association.evidence",
+            "32b.lc23_dependency.evidence"
+          ],
+          "version": "LearnCpp source objective mapped to the C++20 Linux server course; historical facilities are qualified in the lesson.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_ADVANCED_LABS.md",
+          "source_evidence": {
+            "toc_title": "23.x — Chapter 23 summary and quiz",
+            "url": "https://www.learncpp.com/cpp-tutorial/chapter-23-summary-and-quiz/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "7cdca345ea46e94f77f150c720f86b3b6f845af97c751431621b7d942ea4061c",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction and distilled its distinct concepts and source quiz objectives into original stage-specific work."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/chapter-23-summary-and-quiz/#objective-002",
+          "concept_id": "learncpp.23.chapter-23-summary-and-quiz.002",
+          "description": "Diagnose braces selecting an initializer_list overload and distinguish its const temporary elements from the container’s owned storage.",
+          "teaching_stage": "20a",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "20a.lc16_2.vector-init-list-vs-size"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "20a.lc16_2.vector-init-list-vs-size.evidence"
+          ],
+          "version": "LearnCpp source objective mapped to the C++20 Linux server course; historical facilities are qualified in the lesson.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_ADVANCED_LABS.md",
+          "source_evidence": {
+            "toc_title": "23.x — Chapter 23 summary and quiz",
+            "url": "https://www.learncpp.com/cpp-tutorial/chapter-23-summary-and-quiz/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "7cdca345ea46e94f77f150c720f86b3b6f845af97c751431621b7d942ea4061c",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction and distilled its distinct concepts and source quiz objectives into original stage-specific work."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/chapter-23-summary-and-quiz/#objective-003",
+          "concept_id": "learncpp.23.chapter-23-summary-and-quiz.003",
+          "description": "For a transient command handler dependency and a session-owned component, explain why a call-only use should remain a dependency while a part with nested lifetime is composition; do not store a collaborator merely because it is available.",
+          "teaching_stage": "32b",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "32b.lc23_dependency",
+            "32b.lc23_composition"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "32b.lc23_dependency.evidence",
+            "32b.lc23_composition.evidence"
+          ],
+          "version": "LearnCpp source objective mapped to the C++20 Linux server course; historical facilities are qualified in the lesson.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_ADVANCED_LABS.md",
+          "source_evidence": {
+            "toc_title": "23.x — Chapter 23 summary and quiz",
+            "url": "https://www.learncpp.com/cpp-tutorial/chapter-23-summary-and-quiz/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "7cdca345ea46e94f77f150c720f86b3b6f845af97c751431621b7d942ea4061c",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction and distilled its distinct concepts and source quiz objectives into original stage-specific work."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://www.learncpp.com/cpp-tutorial/introduction-to-inheritance/",
+      "objectives": [
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/introduction-to-inheritance/#objective-001",
+          "concept_id": "learncpp.24.introduction-to-inheritance.001",
+          "description": "Use public inheritance only for a substitutable is-a relationship; identify when a server capability is better expressed by composition or a non-virtual interface.",
+          "teaching_stage": "33",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "33.virtual_abstract"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "33.virtual_abstract"
+          ],
+          "version": "LearnCpp source objective mapped to the C++20 Linux server course; historical facilities are qualified in the lesson.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_ADVANCED_LABS.md",
+          "source_evidence": {
+            "toc_title": "24.1 — Introduction to inheritance",
+            "url": "https://www.learncpp.com/cpp-tutorial/introduction-to-inheritance/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "d94a880d77772acb6c63cd382ee23f64055b4b1c23f1251044e9ddb9ecf6b97b",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction and distilled its distinct concepts and source quiz objectives into original stage-specific work."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://www.learncpp.com/cpp-tutorial/basic-inheritance-in-c/",
+      "objectives": [
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/basic-inheritance-in-c/#objective-001",
+          "concept_id": "learncpp.24.basic-inheritance-in-c.001",
+          "description": "Access inherited public behavior through a derived object and distinguish the derived interface from the implementation it inherits.",
+          "teaching_stage": "33",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "33.virtual_overrides"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "33.virtual_overrides"
+          ],
+          "version": "LearnCpp source objective mapped to the C++20 Linux server course; historical facilities are qualified in the lesson.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_ADVANCED_LABS.md",
+          "source_evidence": {
+            "toc_title": "24.2 — Basic inheritance in C++",
+            "url": "https://www.learncpp.com/cpp-tutorial/basic-inheritance-in-c/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "a538114e7494ae414f956f9d87a4220a2d060c1def1cb15e3c1a92f75cd625e5",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction and distilled its distinct concepts and source quiz objectives into original stage-specific work."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://www.learncpp.com/cpp-tutorial/order-of-construction-of-derived-classes/",
+      "objectives": [
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/order-of-construction-of-derived-classes/#objective-001",
+          "concept_id": "learncpp.24.order-of-construction-of-derived-classes.001",
+          "description": "Predict and verify the base/member/derived construction sequence and reverse destruction sequence for a server behavior object; initializer-list spelling does not reorder members.",
+          "teaching_stage": "33",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "33.lc24_construction_trace"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "33.lc24_construction_trace.evidence"
+          ],
+          "version": "LearnCpp source objective mapped to the C++20 Linux server course; historical facilities are qualified in the lesson.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_ADVANCED_LABS.md",
+          "source_evidence": {
+            "toc_title": "24.3 — Order of construction of derived classes",
+            "url": "https://www.learncpp.com/cpp-tutorial/order-of-construction-of-derived-classes/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "9b94df5a8c4c7c717dedcaf94f0b36308b10c9ac0976231a52cf65b033622e2b",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction and distilled its distinct concepts and source quiz objectives into original stage-specific work."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://www.learncpp.com/cpp-tutorial/constructors-and-initialization-of-derived-classes/",
+      "objectives": [
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/constructors-and-initialization-of-derived-classes/#objective-001",
+          "concept_id": "learncpp.24.constructors-and-initialization-of-derived-classes.001",
+          "description": "Initialize the base subobject explicitly with required domain data, then test the constructor trace and verify base initialization precedes derived members.",
+          "teaching_stage": "33",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "33.lc24_construction_trace"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "33.lc24_construction_trace.evidence"
+          ],
+          "version": "LearnCpp source objective mapped to the C++20 Linux server course; historical facilities are qualified in the lesson.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_ADVANCED_LABS.md",
+          "source_evidence": {
+            "toc_title": "24.4 — Constructors and initialization of derived classes",
+            "url": "https://www.learncpp.com/cpp-tutorial/constructors-and-initialization-of-derived-classes/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "96d1da2c97063fa374eca8c98b2d2550ab84c60ce061f396dde1b19d9597351f",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction and distilled its distinct concepts and source quiz objectives into original stage-specific work."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://www.learncpp.com/cpp-tutorial/inheritance-and-access-specifiers/",
+      "objectives": [
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/inheritance-and-access-specifiers/#objective-001",
+          "concept_id": "learncpp.24.inheritance-and-access-specifiers.001",
+          "description": "Compile separate probes for private versus protected base members and for public/private/protected inheritance transformations; explain derived and external access.",
+          "teaching_stage": "33",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "33.lc24_access_control",
+            "33.lc24_inheritance_access_mode"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "33.lc24_access_control.evidence",
+            "33.lc24_inheritance_access_mode.evidence"
+          ],
+          "version": "LearnCpp source objective mapped to the C++20 Linux server course; historical facilities are qualified in the lesson.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_ADVANCED_LABS.md",
+          "source_evidence": {
+            "toc_title": "24.5 — Inheritance and access specifiers",
+            "url": "https://www.learncpp.com/cpp-tutorial/inheritance-and-access-specifiers/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "7dc048eb4afa5b5d12a011cc4a6ba4c951876c8664dfb0d001f0d625b32484d7",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction and distilled its distinct concepts and source quiz objectives into original stage-specific work."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://www.learncpp.com/cpp-tutorial/adding-new-functionality-to-a-derived-class/",
+      "objectives": [
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/adding-new-functionality-to-a-derived-class/#objective-001",
+          "concept_id": "learncpp.24.adding-new-functionality-to-a-derived-class.001",
+          "description": "Add specialized behavior to a derived type while preserving base invariants and making the new operation’s contract explicit.",
+          "teaching_stage": "33",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "33.virtual_overrides"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "33.virtual_overrides"
+          ],
+          "version": "LearnCpp source objective mapped to the C++20 Linux server course; historical facilities are qualified in the lesson.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_ADVANCED_LABS.md",
+          "source_evidence": {
+            "toc_title": "24.6 — Adding new functionality to a derived class",
+            "url": "https://www.learncpp.com/cpp-tutorial/adding-new-functionality-to-a-derived-class/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "ada5c17ae22658d416397cac8ddca2eb6701cdddcf0f0c1a7f1e125efeaa474b",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction and distilled its distinct concepts and source quiz objectives into original stage-specific work."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://www.learncpp.com/cpp-tutorial/calling-inherited-functions-and-overriding-behavior/",
+      "objectives": [
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/calling-inherited-functions-and-overriding-behavior/#objective-001",
+          "concept_id": "learncpp.24.calling-inherited-functions-and-overriding-behavior.001",
+          "description": "Override a virtual function with a matching signature and use override so signature drift is diagnosed; distinguish overriding from same-name overloads.",
+          "teaching_stage": "33",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "33.virtual_overrides"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "33.virtual_overrides"
+          ],
+          "version": "LearnCpp source objective mapped to the C++20 Linux server course; historical facilities are qualified in the lesson.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_ADVANCED_LABS.md",
+          "source_evidence": {
+            "toc_title": "24.7 — Calling inherited functions and overriding behavior",
+            "url": "https://www.learncpp.com/cpp-tutorial/calling-inherited-functions-and-overriding-behavior/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "995b87c0f4e8b1e89d72ed18a673475da36609f491c309f04cd2222ec90670bb",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction and distilled its distinct concepts and source quiz objectives into original stage-specific work."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://www.learncpp.com/cpp-tutorial/hiding-inherited-functionality/",
+      "objectives": [
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/hiding-inherited-functionality/#objective-001",
+          "concept_id": "learncpp.24.hiding-inherited-functionality.001",
+          "description": "Demonstrate that a same-named derived declaration hides the base overload set, then restore intended lookup with `using Base::operation`; distinguish name lookup from virtual overriding.",
+          "teaching_stage": "33",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "33.lc24_name_hiding"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "33.lc24_name_hiding.evidence"
+          ],
+          "version": "LearnCpp source objective mapped to the C++20 Linux server course; historical facilities are qualified in the lesson.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_ADVANCED_LABS.md",
+          "source_evidence": {
+            "toc_title": "24.8 — Hiding inherited functionality",
+            "url": "https://www.learncpp.com/cpp-tutorial/hiding-inherited-functionality/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "260ffea25b50aa956ddf37bbdfc100e8f714180150209c2c0ac47ff0204b2eb9",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction and distilled its distinct concepts and source quiz objectives into original stage-specific work."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://www.learncpp.com/cpp-tutorial/multiple-inheritance/",
+      "objectives": [
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/multiple-inheritance/#objective-001",
+          "concept_id": "learncpp.24.multiple-inheritance.001",
+          "description": "Construct a non-virtual diamond and demonstrate both ambiguous member lookup and ambiguous base conversion, identifying the two distinct subobject paths.",
+          "teaching_stage": "34",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "34.lc24_mi_ambiguity"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "34.lc24_mi_ambiguity.evidence"
+          ],
+          "version": "LearnCpp source objective mapped to the C++20 Linux server course; historical facilities are qualified in the lesson.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_ADVANCED_LABS.md",
+          "source_evidence": {
+            "toc_title": "24.9 — Multiple inheritance",
+            "url": "https://www.learncpp.com/cpp-tutorial/multiple-inheritance/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "6aa1ba21ab9b52b79c1f6d455db0fbd2be16343731124422ea30140de09e9afb",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction and distilled its distinct concepts and source quiz objectives into original stage-specific work."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/multiple-inheritance/#objective-002",
+          "concept_id": "learncpp.24.multiple-inheritance.002",
+          "description": "Convert the diamond to a virtual base, trace the most-derived constructor responsibility, and verify there is one shared base subobject with reverse destruction order.",
+          "teaching_stage": "34",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "34.lc24_virtual_base"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "34.lc24_virtual_base.evidence"
+          ],
+          "version": "LearnCpp source objective mapped to the C++20 Linux server course; historical facilities are qualified in the lesson.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_ADVANCED_LABS.md",
+          "source_evidence": {
+            "toc_title": "24.9 — Multiple inheritance",
+            "url": "https://www.learncpp.com/cpp-tutorial/multiple-inheritance/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "6aa1ba21ab9b52b79c1f6d455db0fbd2be16343731124422ea30140de09e9afb",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction and distilled its distinct concepts and source quiz objectives into original stage-specific work."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/multiple-inheritance/#objective-003",
+          "concept_id": "learncpp.24.multiple-inheritance.003",
+          "description": "Compare multiple inheritance with composition and interface-only bases; document cast ambiguity and the polymorphic-base requirement for RTTI cross-casts.",
+          "teaching_stage": "34",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "34.lc24_composition_alternative"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "34.lc24_composition_alternative.evidence"
+          ],
+          "version": "LearnCpp source objective mapped to the C++20 Linux server course; historical facilities are qualified in the lesson.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_ADVANCED_LABS.md",
+          "source_evidence": {
+            "toc_title": "24.9 — Multiple inheritance",
+            "url": "https://www.learncpp.com/cpp-tutorial/multiple-inheritance/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "6aa1ba21ab9b52b79c1f6d455db0fbd2be16343731124422ea30140de09e9afb",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction and distilled its distinct concepts and source quiz objectives into original stage-specific work."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://www.learncpp.com/cpp-tutorial/chapter-24-summary-and-quiz/",
+      "objectives": [
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/chapter-24-summary-and-quiz/#objective-001",
+          "concept_id": "learncpp.24.chapter-24-summary-and-quiz.001",
+          "description": "Inspect a nested server behavior class hierarchy and predict base/member/derived construction and reverse destruction before checking the trace.",
+          "teaching_stage": "33",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "33.lc24_construction_trace"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "33.lc24_construction_trace.evidence"
+          ],
+          "version": "LearnCpp source objective mapped to the C++20 Linux server course; historical facilities are qualified in the lesson.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_ADVANCED_LABS.md",
+          "source_evidence": {
+            "toc_title": "24.x — Chapter 24 summary and quiz",
+            "url": "https://www.learncpp.com/cpp-tutorial/chapter-24-summary-and-quiz/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "f2ab4756185ffb7bd5d45d3a3a4fbdbcef8dce37d9acd08dcf9e5f020a98f703",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction and distilled its distinct concepts and source quiz objectives into original stage-specific work."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/chapter-24-summary-and-quiz/#objective-002",
+          "concept_id": "learncpp.24.chapter-24-summary-and-quiz.002",
+          "description": "Diagnose compile-time access outcomes for private and protected base members, then fill the public/private/protected inheritance access matrix from the language rules.",
+          "teaching_stage": "33",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "33.lc24_access_control",
+            "33.lc24_inheritance_access_mode"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "33.lc24_access_control.evidence",
+            "33.lc24_inheritance_access_mode.evidence"
+          ],
+          "version": "LearnCpp source objective mapped to the C++20 Linux server course; historical facilities are qualified in the lesson.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_ADVANCED_LABS.md",
+          "source_evidence": {
+            "toc_title": "24.x — Chapter 24 summary and quiz",
+            "url": "https://www.learncpp.com/cpp-tutorial/chapter-24-summary-and-quiz/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "f2ab4756185ffb7bd5d45d3a3a4fbdbcef8dce37d9acd08dcf9e5f020a98f703",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction and distilled its distinct concepts and source quiz objectives into original stage-specific work."
+            }
+          }
+        },
+        {
+          "id": "https://www.learncpp.com/cpp-tutorial/chapter-24-summary-and-quiz/#objective-003",
+          "concept_id": "learncpp.24.chapter-24-summary-and-quiz.003",
+          "description": "Build an original server Entity interface with player and block-marker behavior types; initialize base state explicitly, dispatch through the interface, and destroy objects through registry-owned base handles.",
+          "teaching_stage": "33",
+          "application_stages": [],
+          "prerequisites": [],
+          "exercises": [
+            "33.lc24_entity_hierarchy"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "33.lc24_entity_hierarchy.evidence"
+          ],
+          "version": "LearnCpp source objective mapped to the C++20 Linux server course; historical facilities are qualified in the lesson.",
+          "duplicates": [],
+          "correction": null,
+          "authoring_state": "reviewed",
+          "teaching_evidence": "docs/LEARNCPP_ADVANCED_LABS.md",
+          "source_evidence": {
+            "toc_title": "24.x — Chapter 24 summary and quiz",
+            "url": "https://www.learncpp.com/cpp-tutorial/chapter-24-summary-and-quiz/",
+            "retrieved_at": "2026-10-07",
+            "body_complete": true,
+            "content_sha256": "f2ab4756185ffb7bd5d45d3a3a4fbdbcef8dce37d9acd08dcf9e5f020a98f703",
+            "hash_basis": "SHA-256 of numbered LearnCpp web-extractor body lines from H1 through the line before the next/back navigation line, joined with LF; extracted text, not raw HTML.",
+            "body_review": {
+              "reviewed_at": "2026-10-07",
+              "method": "Read the complete cached numbered body extraction and distilled its distinct concepts and source quiz objectives into original stage-specific work."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

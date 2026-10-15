@@ -1,0 +1,258 @@
+{
+  "source": "riptutorial",
+  "entries": [
+    {
+      "source": "riptutorial",
+      "id": "chapter-139",
+      "title": "Unnamed types",
+      "chapter": 139,
+      "printed_page": 810,
+      "pdf_page": 853,
+      "objectives": [
+        {
+          "id": "chapter-139/section-001",
+          "description": "Apply the chapter through four distinct original unnamed-type investigations.",
+          "teaching_stage": "63",
+          "application_stages": [
+            "19",
+            "34",
+            "40a",
+            "62",
+            "64"
+          ],
+          "prerequisites": [
+            "05",
+            "13",
+            "19",
+            "62"
+          ],
+          "exercises": [
+            "63.unnamed_objects",
+            "63.unnamed_aliases",
+            "63.anonymous_members",
+            "63.anonymous_union"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "63.unnamed_objects",
+            "63.unnamed_aliases",
+            "63.anonymous_members",
+            "63.anonymous_union"
+          ],
+          "version": "C++20; using aliases from C++11; anonymous struct fields remain a qualified compiler extension.",
+          "duplicates": [],
+          "correction": "Unnamed types can be introduced through aliases without an immediate instance. Implicit constructors/destructors exist; distinguish them from user-declared names. Anonymous struct fields are extensions, anonymous unions are standard with constraints.",
+          "authoring_state": "reviewed",
+          "source_evidence": {
+            "toc_title": "Examples",
+            "toc_depth": 1,
+            "printed_page": 810,
+            "pdf_page": 853,
+            "body_page_sha256": "f9ceaec48e8fc1e420f61e35df8c5e1d8e31440227f93f1b3b532a49df556bf8",
+            "body_page_available": true,
+            "mapping_method": "chapter-level fallback; review required"
+          },
+          "teaching_evidence": "docs/UNNAMED_TYPES_LAB.md",
+          "body_review": {
+            "pdf_pages": [
+              853,
+              854
+            ],
+            "reviewed_at": "2026-10-07",
+            "method": "Read complete body and reconcile against N4861 and GCC extension documentation."
+          }
+        },
+        {
+          "id": "chapter-139/section-002",
+          "description": "Distinguish unnamed class definitions, object declarations, type identity and implicit versus explicitly named special members.",
+          "teaching_stage": "63",
+          "application_stages": [
+            "19",
+            "34",
+            "40a",
+            "62",
+            "64"
+          ],
+          "prerequisites": [
+            "05",
+            "13",
+            "19",
+            "62"
+          ],
+          "exercises": [
+            "63.unnamed_objects",
+            "63.unnamed_aliases"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "63.unnamed_objects",
+            "63.unnamed_aliases"
+          ],
+          "version": "C++20; using aliases from C++11; anonymous struct fields remain a qualified compiler extension.",
+          "duplicates": [],
+          "correction": "Unnamed types can be introduced through aliases without an immediate instance. Implicit constructors/destructors exist; distinguish them from user-declared names. Anonymous struct fields are extensions, anonymous unions are standard with constraints.",
+          "authoring_state": "reviewed",
+          "source_evidence": {
+            "toc_title": "Unnamed classes",
+            "toc_depth": 2,
+            "printed_page": 810,
+            "pdf_page": 853,
+            "body_page_sha256": "f9ceaec48e8fc1e420f61e35df8c5e1d8e31440227f93f1b3b532a49df556bf8",
+            "body_page_available": true,
+            "mapping_method": "source-section keyword match"
+          },
+          "teaching_evidence": "docs/UNNAMED_TYPES_LAB.md",
+          "body_review": {
+            "pdf_pages": [
+              853,
+              854
+            ],
+            "reviewed_at": "2026-10-07",
+            "method": "Read complete body and reconcile against N4861 and GCC extension documentation."
+          }
+        },
+        {
+          "id": "chapter-139/section-003",
+          "description": "Identify anonymous struct field promotion as an extension, compile in strict/extension modes and repair it with named members.",
+          "teaching_stage": "63",
+          "application_stages": [
+            "19",
+            "34",
+            "40a",
+            "62",
+            "64"
+          ],
+          "prerequisites": [
+            "05",
+            "13",
+            "19",
+            "62"
+          ],
+          "exercises": [
+            "63.anonymous_members"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "63.anonymous_members"
+          ],
+          "version": "C++20; using aliases from C++11; anonymous struct fields remain a qualified compiler extension.",
+          "duplicates": [],
+          "correction": "Unnamed types can be introduced through aliases without an immediate instance. Implicit constructors/destructors exist; distinguish them from user-declared names. Anonymous struct fields are extensions, anonymous unions are standard with constraints.",
+          "authoring_state": "reviewed",
+          "source_evidence": {
+            "toc_title": "Anonymous members",
+            "toc_depth": 2,
+            "printed_page": 810,
+            "pdf_page": 853,
+            "body_page_sha256": "f9ceaec48e8fc1e420f61e35df8c5e1d8e31440227f93f1b3b532a49df556bf8",
+            "body_page_available": true,
+            "mapping_method": "source-section keyword match"
+          },
+          "teaching_evidence": "docs/UNNAMED_TYPES_LAB.md",
+          "body_review": {
+            "pdf_pages": [
+              853,
+              854
+            ],
+            "reviewed_at": "2026-10-07",
+            "method": "Read complete body and reconcile against N4861 and GCC extension documentation."
+          }
+        },
+        {
+          "id": "chapter-139/section-004",
+          "description": "Create typedef/using aliases for unnamed class types without requiring an immediate object instance.",
+          "teaching_stage": "63",
+          "application_stages": [
+            "19",
+            "34",
+            "40a",
+            "62",
+            "64"
+          ],
+          "prerequisites": [
+            "05",
+            "13",
+            "19",
+            "62"
+          ],
+          "exercises": [
+            "63.unnamed_aliases"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "63.unnamed_aliases"
+          ],
+          "version": "C++20; using aliases from C++11; anonymous struct fields remain a qualified compiler extension.",
+          "duplicates": [],
+          "correction": "Unnamed types can be introduced through aliases without an immediate instance. Implicit constructors/destructors exist; distinguish them from user-declared names. Anonymous struct fields are extensions, anonymous unions are standard with constraints.",
+          "authoring_state": "reviewed",
+          "source_evidence": {
+            "toc_title": "As a type alias",
+            "toc_depth": 2,
+            "printed_page": 811,
+            "pdf_page": 854,
+            "body_page_sha256": "6dc72aa1509ee657a394f2d488c98c5f8da9299ae301e43cca0a831546ab5a12",
+            "body_page_available": true,
+            "mapping_method": "chapter-level fallback; review required"
+          },
+          "teaching_evidence": "docs/UNNAMED_TYPES_LAB.md",
+          "body_review": {
+            "pdf_pages": [
+              853,
+              854
+            ],
+            "reviewed_at": "2026-10-07",
+            "method": "Read complete body and reconcile against N4861 and GCC extension documentation."
+          }
+        },
+        {
+          "id": "chapter-139/section-005",
+          "description": "Demonstrate anonymous union member scope, collisions and active-member restrictions as standard C++20 behavior.",
+          "teaching_stage": "63",
+          "application_stages": [
+            "19",
+            "34",
+            "40a",
+            "62",
+            "64"
+          ],
+          "prerequisites": [
+            "05",
+            "13",
+            "19",
+            "62"
+          ],
+          "exercises": [
+            "63.anonymous_union"
+          ],
+          "checks": [],
+          "review_evidence": [
+            "63.anonymous_union"
+          ],
+          "version": "C++20; using aliases from C++11; anonymous struct fields remain a qualified compiler extension.",
+          "duplicates": [],
+          "correction": "Unnamed types can be introduced through aliases without an immediate instance. Implicit constructors/destructors exist; distinguish them from user-declared names. Anonymous struct fields are extensions, anonymous unions are standard with constraints.",
+          "authoring_state": "reviewed",
+          "source_evidence": {
+            "toc_title": "Anonymous Union",
+            "toc_depth": 2,
+            "printed_page": 811,
+            "pdf_page": 854,
+            "body_page_sha256": "6dc72aa1509ee657a394f2d488c98c5f8da9299ae301e43cca0a831546ab5a12",
+            "body_page_available": true,
+            "mapping_method": "source-section keyword match"
+          },
+          "teaching_evidence": "docs/UNNAMED_TYPES_LAB.md",
+          "body_review": {
+            "pdf_pages": [
+              853,
+              854
+            ],
+            "reviewed_at": "2026-10-07",
+            "method": "Read complete body and reconcile against N4861 and GCC extension documentation."
+          }
+        }
+      ]
+    }
+  ]
+}

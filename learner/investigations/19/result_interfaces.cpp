@@ -1,0 +1,3 @@
+// BLOCKSMITH_TODO: implement this required investigation.
+// Return a decoding value/consumed/status struct, pair, tuple and three-axis array. Assert get, tie/ignore and structured binding by value/reference behavior. Implement a tuple-like live coordinate view with tuple_size, tuple_element and ADL get that actually preserves references; assert the return types and mutation. Generate a bounded half-open sequence via vector, output iterator and callback; test empty/negative/reversed ranges and use apply to consume an owned tuple. Include a vector of move-only job owners. After all assertions succeed, print exactly: results verified\n
+int main() { return 0; }

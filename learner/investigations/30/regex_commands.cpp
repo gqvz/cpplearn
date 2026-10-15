@@ -1,0 +1,3 @@
+// BLOCKSMITH_TODO: implement this required investigation.
+// Use a persistent ECMAScript regex and subject to test full match versus search of bounded chunk commands, extract captures, replace repeated player fields using a capture reference, iterate matches and capture/unmatched tokens. Assert empty, trailing garbage, adjacent separator, greedy/lazy captures and word boundary cases. Catch regex_error from an invalid pattern. Keep subjects/patterns alive through iteration; provide all required regex reviews. After all assertions succeed, print exactly: regex verified\n
+int main() { return 0; }
