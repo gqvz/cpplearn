@@ -12,7 +12,9 @@ jobs:
         run: python -m unittest discover -s tests -q
       - name: Reference solves every lab
         run: python tools/verify_reference.py
+      - name: Pinned dependencies (zlib 1.3.2)
+        run: python tools/setup_dependencies.py
       - name: Scaffold builds
         run: |
-          cmake -S . -B build
+          cmake -S . -B build -DCMAKE_PREFIX_PATH="$PWD/.blocksmith/deps"
           cmake --build build -j
