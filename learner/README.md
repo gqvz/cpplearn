@@ -16,6 +16,7 @@ cannot determine whether you used the required language feature. Explain and
 demonstrate those choices in the stage review.
 
 Main project code belongs in `src/` and public headers in `include/blocksmith/`.
+See [docs/PROJECT_LAYOUT.md](../docs/PROJECT_LAYOUT.md) for how to organize files and folders as the server grows.
 CMake builds every `src/*.cpp` into `blocksmith_server`; avoid extra `main`
 functions there. Helpers shared with labs should go in headers or be added to
 the appropriate lab target explicitly. You may change the scaffold structure as
