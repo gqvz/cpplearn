@@ -15,11 +15,13 @@ import time
 import uuid
 
 from . import core as cli
+from .project_checks import PROJECT_ORDER, record_project_check
 
 ROOT = Path(__file__).resolve().parents[1]
 MAX_JOB_OUTPUT = 128 * 1024
 MAX_JOB_JSON = 8 * 1024 * 1024
 JOB_TIMEOUT_SECONDS = 6 * 60 * 60
+TEST_ACTIONS = {"test", "practice-test", "project-test"}
 
 
 def _now():
@@ -60,15 +62,15 @@ class JobManager:
 
     def submit(self, payload: dict):
         action = payload.get("action")
-        if action not in {"test", "doctor", "audit"}:
-            raise ValueError("action must be test, doctor, or audit")
+        if not isinstance(action, str) or action not in TEST_ACTIONS | {"doctor", "audit"}:
+            raise ValueError("action must be test, practice-test, project-test, doctor, or audit")
         stage = None
         through_value = payload.get("through", False)
         if not isinstance(through_value, bool):
             raise ValueError("through must be a boolean")
         through = through_value
         build_dir = None
-        if action == "test":
+        if action in TEST_ACTIONS:
             raw_stage = payload.get("stage")
             if not isinstance(raw_stage, str):
                 raise ValueError("test jobs require a stage")
@@ -76,6 +78,8 @@ class JobManager:
                 stage = cli.stage_id(raw_stage)
             except (argparse.ArgumentTypeError, TypeError) as error:
                 raise ValueError(str(error)) from error
+            if action == "project-test" and stage not in PROJECT_ORDER:
+                raise ValueError("Unknown server milestone")
             build_dir = _validate_build_dir(self.root, payload.get("build_dir"))
         elif payload.get("stage") is not None or through:
             raise ValueError("stage/through are only valid for test jobs")
@@ -190,7 +194,7 @@ class JobManager:
 
     def _argv(self, job: dict, build_dir: Path | None, modernization: bool):
         argv = [sys.executable, "-m", "blocksmith.worker", job["action"]]
-        if job["action"] == "test":
+        if job["action"] in TEST_ACTIONS:
             if job["through"]:
                 argv += ["--through", job["stage"]]
             else:
@@ -295,6 +299,12 @@ class JobManager:
                                                            complete_output.get("stderr", ""), job)
             with self.lock:
                 final = self.jobs[job_id]
+                if final.get("cancel_requested"):
+                    result, final_status = {"status": "cancelled", "reason": "cancelled by user"}, "cancelled"
+                elif job["action"] == "project-test":
+                    report = result.get("data")
+                    if isinstance(report, dict) and report.get("milestones") and "fingerprint" in report:
+                        record_project_check(self.root, report, report["fingerprint"])
                 final["exit_code"] = returncode
                 final["result"] = result
                 final["status"] = final_status
@@ -338,7 +348,11 @@ class JobManager:
                       "parse_error": str(error), "stdout": stdout[-4000:], "stderr": stderr[-4000:]}
             return result, "failed"
         result = {"cli_status": "passed" if returncode == 0 else "failed", "data": parsed}
-        if action == "audit":
+        if action == "project-test":
+            status = parsed.get("status") if isinstance(parsed, dict) else None
+            if status not in {"failed", "unsupported"}:
+                status = "passed" if status == "passed" and returncode == 0 else "failed"
+        elif action == "audit":
             status = "passed" if returncode == 0 and isinstance(parsed, dict) and parsed.get("complete") else "failed"
         elif action == "doctor":
             caps = parsed.get("capabilities", {}) if isinstance(parsed, dict) else {}
@@ -351,7 +365,7 @@ class JobManager:
                 status = "unsupported"
         else:
             rows = parsed if isinstance(parsed, list) else []
-            failed = False
+            failed = not rows
             unsupported = False
             for row in rows:
                 if not isinstance(row, dict):
@@ -360,10 +374,11 @@ class JobManager:
                 stage = row.get("stage")
                 required = [row.get("lab", {}).get("status"),
                             row.get("compile", {}).get("status")]
-                if row.get("unit", {}).get("status") != "not-required":
-                    required.append(row.get("unit", {}).get("status"))
-                if stage in cli.wire_stages() and row.get("wire", {}).get("status") != "not-required":
-                    required.append(row.get("wire", {}).get("status"))
+                if action == "test":
+                    if row.get("unit", {}).get("status") != "not-required":
+                        required.append(row.get("unit", {}).get("status"))
+                    if stage in cli.wire_stages() and row.get("wire", {}).get("status") != "not-required":
+                        required.append(row.get("wire", {}).get("status"))
                 for value in required:
                     if value == "unsupported":
                         unsupported = True

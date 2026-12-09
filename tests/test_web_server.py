@@ -107,6 +107,49 @@ class WebApiTests(unittest.TestCase):
                                      "not-run", "stale", "missing"})
         self.assertIn("review", result["summary"])
 
+    def test_project_path_serves_integrated_labs_and_exact_source_work(self):
+        status, _, data = self.request("GET", "/api/project")
+        self.assertEqual(status, 200)
+        project = json.loads(data)
+        milestones = project["milestones"]
+        self.assertEqual(len(milestones), 22)
+        self.assertEqual([row["id"] for row in milestones[:4]], ["01", "04", "10", "07"])
+        self.assertEqual(set(project["progress"]), {row["id"] for row in milestones})
+        self.assertEqual(sum(len(row["labs"]) for row in milestones), 80)
+        self.assertEqual(project["coverage"]["covered_count"], 640)
+        self.assertEqual(project["coverage"]["source_objective_count"], 2127)
+        status, _, content = self.request("GET", "/content/" + milestones[0]["path"])
+        self.assertEqual(status, 200)
+        self.assertIn(b"check-config", content)
+        self.assertEqual(content.count(b"<details>"), 3)
+        status, _, content = self.request("GET", "/api/project/labs/02")
+        self.assertEqual(status, 200)
+        lab = json.loads(content)
+        self.assertEqual(lab["milestone"], "01")
+        self.assertGreater(len(lab["objectives"]), 100)
+        self.assertEqual({o["source"] for o in lab["objectives"]}, {"learncpp", "riptutorial"})
+        status, _, content = self.request("GET", "/content/" + lab["path"])
+        self.assertEqual(status, 200)
+        self.assertIn(b"startup formatter", content)
+        status, _, _ = self.request("GET", "/api/project/labs/99")
+        self.assertEqual(status, 404)
+
+    def test_project_jobs_reject_practice_stage_ids_and_preserve_results(self):
+        cookie, token = self.session()
+        status, _, _ = self.request("POST", "/api/jobs", {"action": "project-test", "stage": "65a"},
+                                    self.post_headers(cookie, token))
+        self.assertEqual(status, 400)
+        report = {"status": "passed", "mode": "cumulative",
+                  "milestones": [{"stage": "01", "status": "passed"}]}
+        job = {"action": "project-test", "stage": "01", "through": True}
+        args = self.app.jobs._argv(job, ROOT / ".blocksmith/web-build", False)
+        self.assertEqual(args[3:6], ["project-test", "--through", "01"])
+        result, status = self.app.jobs._interpret("project-test", 0, json.dumps(report), "", job)
+        self.assertEqual(status, "passed")
+        self.assertEqual(result["data"], report)
+        _, status = self.app.jobs._interpret("project-test", 1, json.dumps(report), "", job)
+        self.assertEqual(status, "failed")
+
     def test_batched_progress_preserves_cli_current_values(self):
         result = web_server.progress_snapshot(ROOT)
         for row in result["stages"]:

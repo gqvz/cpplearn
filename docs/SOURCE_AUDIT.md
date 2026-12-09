@@ -2,6 +2,12 @@
 
 This audit describes source discovery, freezing, and current objective evidence. It does not claim the course or server is complete. An objective is covered only when an original explanation, a specific learner exercise, and a valid review or automated check are linked in the generated ledger.
 
+In **Build the server**, every reviewed source objective is scoped to its
+teaching lab. The lab brief specifies a server component and a change or
+experiment, and the lab checklist presents the rules to demonstrate with
+that code. The project coverage test compares the full set of source IDs,
+concept IDs, and teaching assignments against the frozen inventories.
+
 ## RIP Tutorial PDF
 
 The supplied `cplusplus.pdf` has 897 pages and PDF metadata dated 2019-01-18. Its extracted text is `sources/riptutorial.txt`. The inventory includes all 147 numbered chapter headings and 1,178 table-of-contents topics. Each topic records its printed page and the corresponding 1-based PDF page, recovered from page footers; for example, printed page 27 is PDF page 70. The PDF and text extraction are fingerprinted in `course_data/coverage-riptutorial.json`.

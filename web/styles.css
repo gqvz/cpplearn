@@ -299,3 +299,40 @@
 .actbars-wrap .bs-actbars { height: 132px; }
 
 .bs-table td.bs-r { white-space: nowrap; }
+.rail-paths {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  padding: 8px 10px 0;
+}
+
+.rail-paths [aria-current="page"] {
+  color: var(--accent);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.project-pager {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  justify-content: space-between;
+  margin-block: 24px;
+}
+
+.project-lab-list,
+.project-lab-tasks,
+.project-lab-report {
+  margin-block: 24px;
+}
+
+.project-lab-list .exercise-card {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.project-lab-tasks .bs-disc {
+  margin-block: 6px;
+}

@@ -185,7 +185,10 @@ def main():
     ap.add_argument("--server", default=str(pathlib.Path(__file__).resolve().parent.parent / "build" / "blocksmith-server"))
     ap.add_argument("--stage", default="25")
     ap.add_argument("--json", action="store_true")
+    ap.add_argument("--project-step", action="store_true", help="check the project-specific configuration or persistence milestone")
     args = ap.parse_args()
+    if args.project_step and args.stage not in {"01", "31"}:
+        ap.error("--project-step is available for stages 01 and 31")
     if args.stage not in SUPPORTED_STAGES:
         print(json.dumps({"status": "missing", "stage": args.stage, "cases": [{"name": "stage-contract", "status": "missing", "reason": "no offline contract is implemented for this stage"}]}, sort_keys=True))
         raise SystemExit(1)
@@ -198,6 +201,14 @@ def main():
             assert defaults.stdout.strip() == "config host=127.0.0.1 port=25565 players=2 world=/tmp/blocksmith-instructor", "default configuration is stable and side-effect free"
             explicit = run_command([args.server, "--check-config", "--port", "25570", "--players", "5"], check=True, capture_output=True, text=True)
             assert "port=25570 players=5" in explicit.stdout, "explicit numeric fields are fully parsed"
+            cases = ["documented-help", "stable-default-summary", "explicit-options"]
+        if args.stage == "01" and args.project_step:
+            untouched_world = pathlib.Path(temp) / "must-not-be-created"
+            inspect = run_command([args.server, "--check-config", "--world", str(untouched_world)], check=True, capture_output=True, text=True)
+            assert inspect.stdout.strip().endswith(f"world={untouched_world}"), "reports the explicit world path"
+            assert not untouched_world.exists(), "configuration inspection never creates the world"
+            cases.append("inspect-without-world-side-effects")
+        if args.stage in {"01", "04"} and not args.project_step:
             untouched_world = pathlib.Path(temp) / "must-not-be-created"
             invalid_args = [
                 ["--port", "0"],
@@ -366,9 +377,11 @@ def main():
             save_file.write_bytes(invalid_payload + world_checksum(invalid_payload))
             invalid_state = run_command([args.server, "--world", str(save_dir), "--get-block", "5", "65", "-3"], capture_output=True, text=True)
             assert invalid_state.returncode != 0 and "invalid block record" in invalid_state.stderr, "a valid checksum does not bypass the saved-state whitelist"
-            save_error = run_command([args.server, "--self-test-save-error"], capture_output=True, text=True)
-            assert save_error.returncode == 0 and "cannot create world directory" in save_error.stderr, "worker write failure reaches flush and caller"
-            cases = ["versioned-world-save-roundtrip", "checksum-corruption-diagnostic", "strict-truncated-record-diagnostic", "saved-block-whitelist", "worker-persistence-error-propagation"]
+            cases = ["versioned-world-save-roundtrip", "checksum-corruption-diagnostic", "strict-truncated-record-diagnostic", "saved-block-whitelist"]
+            if not args.project_step:
+                save_error = run_command([args.server, "--self-test-save-error"], capture_output=True, text=True)
+                assert save_error.returncode == 0 and "cannot create world directory" in save_error.stderr, "worker write failure reaches flush and caller"
+                cases.append("worker-persistence-error-propagation")
         if args.stage == "32":
             probe = pathlib.Path(temp) / "stats.bin"
             run_command([args.server, "--dump-stats-probe", str(probe)], check=True)

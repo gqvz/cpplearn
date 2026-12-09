@@ -33,7 +33,7 @@
       <button class="bs-btn bs-btn-ghost bs-btn-md bs-btn-icon menu-button" id="menu-button" type="button" aria-label="Open stage list" aria-expanded="false" aria-controls="rail">
         <svg class="bs-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
       </button>
-      <a class="brand-link" href="#/overview" aria-label="Blocksmith course overview">
+      <a class="brand-link" href="#/project" aria-label="Blocksmith project overview">
         <span class="bs-brand"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3.5" y="3.5" width="11" height="11" rx="3" stroke="currentColor" stroke-width="1.75"/><rect x="9.5" y="9.5" width="11" height="11" rx="3" fill="var(--accent)"/></svg>blocksmith</span>
       </a>
       <span class="topbar-divider" aria-hidden="true"></span>
@@ -59,7 +59,7 @@
           <hr>
           <a class="menu-item" id="audit-link" href="#/audit/learncpp">Source coverage audit</a>
           <a class="menu-item" href="#/documents">Course documents</a>
-          <a class="menu-item" href="#/overview">Course overview</a>
+          <a class="menu-item" href="#/project">Server project</a>
           <hr>
           <button class="menu-item" type="button" data-tool="refresh">Refresh course data</button>
         </div>
@@ -70,6 +70,9 @@
     <div class="workspace bs-above">
       <div class="scrim" id="scrim" aria-hidden="true"></div>
       <nav class="rail" id="rail" aria-label="Course stages">
+        <div class="rail-paths" aria-label="Course paths">
+          <a class="bs-btn bs-btn-sm bs-btn-ghost" id="project-path-link" href="#/project">Build the server</a>
+        </div>
         <div class="rail-search">
           <label class="bs-input-wrap">
             <svg class="bs-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>

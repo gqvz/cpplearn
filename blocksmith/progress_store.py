@@ -8,6 +8,7 @@ from __future__ import annotations
 import fcntl
 import json
 import os
+from collections import Counter
 from contextlib import contextmanager
 from pathlib import Path
 
@@ -55,13 +56,22 @@ def _locked(path: Path):
 
 def append(path: Path, item: dict) -> dict:
     """Append one run; returns the stored item (with its per-stage-category attempt number)."""
+    return append_many(path, [item])[0]
+
+
+def append_many(path: Path, items: list[dict]) -> list[dict]:
+    """Commit a set of results in one write."""
+    if not items:
+        return []
     with _locked(path):
         state = load(path)
-        attempt = 1 + sum(1 for run in state["runs"]
-                          if run.get("stage") == item.get("stage")
-                          and run.get("category") == item.get("category"))
-        stored = {**item, "attempt": attempt}
-        state["runs"].append(stored)
+        attempts = Counter((run.get("stage"), run.get("category")) for run in state["runs"])
+        stored = []
+        for item in items:
+            key = (item.get("stage"), item.get("category"))
+            attempts[key] += 1
+            stored.append({**item, "attempt": attempts[key]})
+        state["runs"].extend(stored)
         temporary = path.with_suffix(".tmp")
         temporary.write_text(json.dumps(state, indent=2) + "\n")
         os.replace(temporary, path)

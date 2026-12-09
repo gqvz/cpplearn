@@ -176,6 +176,11 @@ def fingerprint_digest(root, compiler, stage, check_cases, compile_cases, files,
 def fingerprint(stage, category="lab"):
     """Content based: editing and then restoring a source restores validation."""
     info = get_stage(stage)
+    if category == "project-lab":
+        from .project_checks import project_fingerprint
+
+        brief = (ROOT / "course_data/project_labs" / f"{stage}.md").read_bytes()
+        return hashlib.sha256(project_fingerprint(ROOT).encode() + brief).hexdigest()
     lesson = ROOT / info.get("lesson", f"course_data/lessons/{stage}.md")
     files = fingerprint_inputs(ROOT, stage, category, lesson_dependencies(lesson))
     return fingerprint_digest(
@@ -366,7 +371,7 @@ def check_runner_result(proc, label):
     return result
 
 
-def test_one(stage, build_dir):
+def test_practice(stage, build_dir):
     result = build(f"lab_{stage}", build_dir)
     if result["status"] == "passed":
         cases = read_json(ROOT / "course_data/checks.json", {}).get(stage, [])
@@ -374,6 +379,11 @@ def test_one(stage, build_dir):
     record(stage, "lab", result)
     compilation = compile_cases(stage)
     record(stage, "compile", compilation)
+    return {"stage": stage, "lab": result, "compile": compilation}
+
+
+def test_one(stage, build_dir):
+    practice = test_practice(stage, build_dir)
     unit = {"status": "not-required"}
     if stage in ("07", "08", "09"):
         unit = build("protocol_unit", build_dir)
@@ -399,7 +409,7 @@ def test_one(stage, build_dir):
         else:
             server = server_build
         record(stage, "wire", server)
-    return {"stage": stage, "lab": result, "compile": compilation, "unit": unit, "wire": server,
+    return {**practice, "unit": unit, "wire": server,
             "review": current(stage, "review"), "client": current(stage, "client")}
 
 
@@ -571,8 +581,8 @@ def progress_table():
 def record_evidence(stage, category, evidence):
     """Store self-reported review/client evidence with its content hash."""
     evidence = Path(evidence).resolve()
-    if category not in ("review", "client"):
-        raise ValueError("category must be review or client")
+    if category not in ("review", "client", "project-lab"):
+        raise ValueError("category must be review, client, or project-lab")
     if not evidence.is_file() or len(evidence.read_text().strip()) < 40:
         raise ValueError("Evidence must be an existing substantive text report (at least 40 characters).")
     record(stage, category, {"status": "self-reported"}, evidence)

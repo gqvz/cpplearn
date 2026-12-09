@@ -1,13 +1,12 @@
 # Blocksmith
 
-A local C++20 course built around implementing a Minecraft Java 1.12.2 server
-(protocol 340). The learner owns the implementation. The package separates
-unfinished learner code, original lessons, and independent checks.
+Build a Minecraft Java 1.12.2 server (protocol 340) in C++20. Start with a
+program that validates its settings, get a client to connect, then add status,
+login, terrain, multiplayer, and persistence to the same executable.
 
-**Course authoring and instructor verification:** 80 required stages, 356 frozen
-LearnCpp lessons, and all 147 RIP Tutorial chapters. `course audit` checks the
-source and concept ledgers, instructor calibration, cumulative regression, and
-current-source real-client evidence. Learner progress begins uncompleted.
+The server path has **22 automated milestones**, **80 integrated project
+labs**, and a two-client playtest. The labs cover **640 concepts and 2,127
+objectives** from 356 LearnCpp entries and 147 RIP Tutorial chapters.
 
 Install dependencies once if the exact versions are unavailable:
 
@@ -30,25 +29,29 @@ It opens **http://127.0.0.1:8040**. Keep this process running while you use the 
 `Ctrl+C` stops it. Use `python3 -m blocksmith --port 8041 --no-browser` to choose another
 port or open the page yourself.
 
-Open this same project in **CLion** and edit the files under `learner/` there.
-The browser handles rendered lessons, readings and local documents, required
-exercises, progressive hints, test runs and diagnostics, progress/history, and
-review/client reports. It has no code editor. Tests default to a separate
-`.blocksmith/web-build` directory; an existing CLion `cmake-build-*` profile can
-also be selected in the UI.
+Open **Build the server**, then work through the
+[milestones](course_data/project_lessons/README.md). Edit the code under
+`learner/src/` and `learner/include/` in your own editor. Read the milestone's
+contract and run **Test through milestone** to build the server once and check
+the selected behavior plus earlier milestones. Use **Test this milestone only**
+for a shorter feedback loop.
+
+Each milestone includes project labs under **Build and verify**. Use them to
+implement or refine the current feature, or compare alternative implementations
+with the same server inputs. Each C++ rule includes a traceable source objective
+and asks for evidence in the context of that lab. Save your observations in the
+lab and run the milestone checks against your production code. The web build
+defaults to `.blocksmith/web-build`, and you can select an existing CLion
+`cmake-build-*` profile.
 
 All UI libraries are bundled locally, including Markdown, code highlighting,
 and diagrams. No Node installation or build step is required. LearnCpp article
 links need internet access; the supplied PDF and course documents are local.
 See [the web workspace guide](docs/WEB_UI.md) for the full workflow.
 
-There is no separate command-line interface: the workspace is the interface.
-Individual labs also run through CTest (`ctest --test-dir build -R lab_01`).
-
-The unfinished scaffold builds, then fails learner checks with explicit
-unimplemented messages. That is the intended starting state. Implement a lab
-in `learner/labs/STAGE.cpp` and the server in `learner/src/`. Read
-[learner/README.md](learner/README.md) for contracts and project structure.
+The unfinished scaffold builds and fails the learner checks. Individual labs
+also run through CTest (`ctest --test-dir build -R '^stage_01$'`). Read the
+[learner guide](learner/README.md) for the C++ entry points.
 
 Requirements are Linux, Python 3.10+, CMake 3.20+, a C++20 compiler, pthreads,
 and zlib **1.3.2**. Optional comparison labs use GTest 1.18.0 and Catch2 3.8.1.
@@ -57,23 +60,10 @@ There is no automatic download during builds or stage execution. Source reading
 uses the supplied `cplusplus.pdf` and LearnCpp links; LearnCpp articles are not
 redistributed. Setup/source-authoring refresh is separate from offline testing.
 
-Everything is available in the workspace (and its JSON API, see
-[docs/web/API.md](docs/web/API.md)): stage lessons (with the full source
-crosswalk on demand), hints, test runs, cumulative `through` runs, progress and
-history, source coverage, the environment doctor (including C++23 probes), and
-the authoring audit. Repository invariants (audit, lesson lint, generated
-sources current) run as `python3 -m unittest discover -s tests`.
-
-Suffix stages are mandatory and run immediately after their numbered stage.
-Direct access remains available; prerequisites guide the recommended order.
-Lessons show a compact reading list; the source crosswalk (required source
-exercises, exact evidence mappings, freeze metadata) lives beside each lesson in
-`course_data/lessons/NN.sources.md` and is generated.
-Every lesson has an objective, frozen source references, required server
-work, a companion contract, boundary cases, review prompts, and three hints.
-Required compilation investigations appear in the stage view and
-`course_data/compile_checks.json`; unfinished investigations are missing evidence,
-not successful expected-rejection checks.
+The [JSON API](docs/web/API.md) supports the same local workflow. Use
+**Tools → Source coverage audit** to trace individual source objectives into
+the project labs. Use `python3 -m unittest discover -s tests` to check repository
+invariants and the course infrastructure.
 
 Validation categories remain separate: companion output, compiled language
 investigations, shared-code unit tests, wire behavior, learner reviews, and

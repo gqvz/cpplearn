@@ -29,6 +29,9 @@ from . import core as cli  # noqa: E402
 from . import stats as learning  # noqa: E402
 from .jobs import JobManager, _now, _validate_build_dir  # noqa: E402,F401
 from .jobs import JOB_TIMEOUT_SECONDS, MAX_JOB_JSON, MAX_JOB_OUTPUT  # noqa: E402,F401
+from .project_checks import PROJECT_ORDER, project_history, project_progress  # noqa: E402
+from .project_coverage import MILESTONE_BY_LAB, project_coverage, project_lab  # noqa: E402
+from .progress_store import load as load_progress  # noqa: E402
 
 WEB_ROOT = ROOT / "web"
 MAX_BODY_BYTES = 1024 * 1024
@@ -407,6 +410,31 @@ def _course_payload(csrf_token: str):
     }
 
 
+def _project_payload(root: Path):
+    coverage = project_coverage(root)
+    milestone_dir = root / "course_data/project_lessons"
+    phases = {
+        "Startup and protocol": ("01", "04", "07", "08", "09", "10", "11", "12"),
+        "Login and world": ("23", "24", "25", "26"),
+        "Multiplayer and persistence": ("27", "28", "29", "30", "31", "32"),
+        "Workers and network resilience": ("49", "54", "59", "60"),
+    }
+    phase_by_id = {stage: name for name, stages in phases.items() for stage in stages}
+    milestones = []
+    for stage in PROJECT_ORDER:
+        path = milestone_dir / f"{stage}.md"
+        title = path.read_text(encoding="utf-8").splitlines()[0].removeprefix("# ").strip()
+        milestones.append({"id": stage, "title": title, "phase": phase_by_id[stage],
+                           "path": path.relative_to(root).as_posix(),
+                           "labs": coverage["labs_by_milestone"][stage]})
+    reports = {run["stage"]: {"time": run["time"], "status": "self-reported"}
+               for run in load_progress(root / ".blocksmith/history.json")["runs"]
+               if run.get("category") == "project-lab"}
+    return {"milestones": milestones, "coverage": coverage["summary"],
+            "milestone_by_lab": coverage["milestone_by_lab"], "lab_reports": reports,
+            "progress": project_progress(root), "history": project_history(root)}
+
+
 def _private_or_build_component(parts: tuple[str, ...]) -> bool:
     for part in parts:
         low = part.casefold()
@@ -432,7 +460,7 @@ def allowed_content_path(root: Path, relative: str) -> Path | None:
         parts = rel.parts
         rel_posix = rel.as_posix()
         allowed = (
-            len(parts) >= 3 and parts[0] == "course_data" and parts[1] == "lessons" and
+            len(parts) >= 3 and parts[0] == "course_data" and parts[1] in {"lessons", "project_lessons", "project_labs"} and
             path.suffix.lower() == ".md"
         ) or (
             len(parts) >= 2 and parts[0] == "docs" and path.suffix.lower() in {".md", ".pdf"} and
@@ -721,6 +749,26 @@ def make_handler(app: WebApplication):
                 if snapshot is not None:
                     self._json(HTTPStatus.OK, snapshot)
                 return
+            if path == "/api/project":
+                try:
+                    payload = _project_payload(app.root)
+                except (OSError, ValueError, KeyError) as error:
+                    self._error(HTTPStatus.SERVICE_UNAVAILABLE, f"Project data is unavailable: {error}")
+                    return
+                self._json(HTTPStatus.OK, payload)
+                return
+            if path.startswith("/api/project/labs/"):
+                stage = path.removeprefix("/api/project/labs/")
+                if stage not in MILESTONE_BY_LAB:
+                    self._error(HTTPStatus.NOT_FOUND, "Unknown project lab")
+                    return
+                try:
+                    payload = project_lab(app.root, stage)
+                except (OSError, ValueError, KeyError) as error:
+                    self._error(HTTPStatus.SERVICE_UNAVAILABLE, f"Lab data is unavailable: {error}")
+                    return
+                self._json(HTTPStatus.OK, payload)
+                return
             if path == "/api/stats":
                 try:
                     self._json(HTTPStatus.OK, learning.learning_stats(app.root))
@@ -979,8 +1027,8 @@ def make_handler(app: WebApplication):
             except (argparse.ArgumentTypeError, TypeError) as error:
                 raise ValueError(str(error)) from error
             category = payload.get("category")
-            if category not in {"review", "client"}:
-                raise ValueError("category must be review or client")
+            if category not in {"review", "client", "project-lab"}:
+                raise ValueError("category must be review, client, or project-lab")
             evidence_path = payload.get("evidence_path")
             text = payload.get("text")
             if evidence_path is not None:

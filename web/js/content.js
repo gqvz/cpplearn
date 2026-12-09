@@ -38,7 +38,10 @@ function rewriteLinks(root, markdownPath) {
     let rel;
     try { rel = decodeURIComponent(new URL(pathPart, new URL(`http://blocksmith.local/${markdownPath}`)).pathname.replace(/^\//, "")); } catch { continue; }
     if (!/^[a-zA-Z0-9._/-]+$/.test(rel) || rel.split("/").includes("..")) continue;
-    if (rel.endsWith(".md")) a.href = `#/document/${encodeURIComponent(rel)}${fragment ? `?anchor=${encodeURIComponent(fragment)}` : ""}`;
+    const practice = markdownPath?.startsWith("course_data/project_lessons/") &&
+      rel.match(/^course_data\/lessons\/(\d{2}[ab]?)\.md$/);
+    if (practice && !fragment) a.href = `#/stage/${practice[1]}/${practice[1] === "66" ? "reflect" : "learn"}`;
+    else if (rel.endsWith(".md")) a.href = `#/document/${encodeURIComponent(rel)}${fragment ? `?anchor=${encodeURIComponent(fragment)}` : ""}`;
     else { a.href = `/content/${rel.split("/").map(encodeURIComponent).join("/")}${fragment ? `#${encodeURI(fragment)}` : ""}`; a.target = "_blank"; a.rel = "noopener noreferrer"; }
   }
 }

@@ -1,15 +1,24 @@
 # Your implementation
 
-`src/main.cpp` and `labs/*.cpp` are intentionally unfinished. Nothing in this
-directory implements the Minecraft server. Build and run one stage at a time:
+`src/main.cpp` and `labs/*.cpp` are intentionally unfinished.
+Open **Build the server** in the local workspace (`python3 -m blocksmith` from
+the repository root) and implement one behavior at a time in `src/` and
+`include/blocksmith/`. Use **Test through milestone** to check the server
+as you extend it. See the [milestone list](../course_data/project_lessons/README.md).
+
+The milestone's project labs use your server code and its inputs. Run the
+milestone again after you change the production path. Save your lab evidence
+from the project workspace.
+
+The repository also retains historical standalone fixtures for instructor validation.
+Run one outside the workspace with:
 
 ```sh
 cmake -S .. -B ../build && cmake --build ../build -j
-ctest --test-dir ../build -R lab_01 --output-on-failure
+ctest --test-dir ../build -R '^stage_01$' --output-on-failure
 ```
 
-Or open the workspace (`python3 -m blocksmith` from the repository root) and run the stage there. Each
-lab implements `blocksmith::solve(std::string_view)` and is built separately.
+Each lab implements `blocksmith::solve(std::string_view)` and is built separately.
 The runner compares exact returned text, without adding a newline. It launches a
 fresh process per case; do not depend on state across cases. Lab output tests
 cannot determine whether you used the required language feature. Explain and

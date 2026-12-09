@@ -6,6 +6,13 @@ Diagnostic modes exercise the same serializers, world store, queues, and codecs
 as the running server. They must not contain separate implementations that exist
 only to satisfy fixtures.
 
+The [project milestones](../course_data/project_lessons/README.md) introduce
+those contracts in runnable increments. The socket lifecycle precedes packet
+handling. Status and ping then exercise the numeric, string and framing code
+over TCP. The project checks defer edit persistence, statistics, and asynchronous
+save failure until their respective milestones. The single-stage diagnostic
+commands below still expose the complete independent contracts.
+
 The live interface is:
 
 ```sh

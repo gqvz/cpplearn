@@ -369,6 +369,41 @@ def restart_server(args, world):
     return proc
 
 
+def run_project_step(sock, args):
+    sock.settimeout(2)
+    if args.stage == "10":
+        # A TCP connect can complete while waiting in the kernel's listen
+        # backlog. Seeing EOF after a half-close requires a session handler.
+        with sock:
+            sock.shutdown(socket.SHUT_WR)
+            assert sock.recv(1) == b"", "server closes after the client sends EOF"
+        with socket.create_connection((args.host, args.port), timeout=2) as next_peer:
+            next_peer.shutdown(socket.SHUT_WR)
+            assert next_peer.recv(1) == b"", "server accepts another client without restarting"
+        return ["handle-client-eof", "accept-another-client", "clean-shutdown"]
+
+    def handshake(version):
+        return packet(bytes([0]) + vi(version) + string(args.host) + args.port.to_bytes(2, "big") + vi(1))
+
+    with sock:
+        sock.sendall(handshake(339))
+        assert sock.recv(1) == b"", "server closes on unsupported protocol 339"
+    with socket.create_connection((args.host, args.port), timeout=2) as malformed:
+        malformed.sendall(packet(bytes([0]) + vi(340) + string(args.host)))
+        assert malformed.recv(1) == b"", "server closes on a truncated handshake payload"
+    with socket.create_connection((args.host, args.port), timeout=2) as supported:
+        supported.sendall(handshake(340))
+        supported.settimeout(.25)
+        try:
+            response = supported.recv(1)
+        except TimeoutError:
+            pass  # A valid handshake leaves the connection open for the next packet.
+        else:
+            assert response != b"", "server closes a valid protocol 340 handshake"
+            raise AssertionError("server replied before the client sent a status request")
+    return ["reject-unsupported-protocol-version", "reject-truncated-handshake", "keep-valid-session-open"]
+
+
 def run_wire_case(sock, args, world, proc_ref):
     sock.settimeout(8)
     if args.stage == "60":
@@ -461,14 +496,15 @@ def run_wire_case(sock, args, world, proc_ref):
                     assert replicated_id == entity_id, "movement keeps the stable entity ID"
                     assert coords == (12.25, 70.0, -9.5), f"unexpected replicated position: {coords}"
                     break
-            first.sendall(compressed_packet(bytes([0x02]) + string("/stats"), first_threshold))
-            while True:
-                packet_id, payload = recv_packet(first, first_threshold)
-                if packet_id == 0x0f and "Stats:" in chat_text(payload):
-                    assert "joins=2" in chat_text(payload) and "moves=1" in chat_text(payload), "stats report accepted logins and movement"
-                    break
             checks.append("movement-replicates-to-second-client")
-            checks.append("stats-snapshot-counts-accepted-movement")
+            if not args.project_step:
+                first.sendall(compressed_packet(bytes([0x02]) + string("/stats"), first_threshold))
+                while True:
+                    packet_id, payload = recv_packet(first, first_threshold)
+                    if packet_id == 0x0f and "Stats:" in chat_text(payload):
+                        assert "joins=2" in chat_text(payload) and "moves=1" in chat_text(payload), "stats report accepted logins and movement"
+                        break
+                checks.append("stats-snapshot-counts-accepted-movement")
         first.close()
         second.close()
         return checks
@@ -556,16 +592,20 @@ def run_wire_case(sock, args, world, proc_ref):
             packet_id, payload = recv_packet(first, first_threshold)
             if packet_id == 0x0f and "Position:" in chat_text(payload):
                 break
-        first.sendall(compressed_packet(bytes([0x02]) + string("/stats"), first_threshold))
-        while True:
-            packet_id, payload = recv_packet(first, first_threshold)
-            if packet_id == 0x0f and "Stats:" in chat_text(payload):
-                text = chat_text(payload)
-                assert "joins=2" in text and "online=2" in text and "edits=1" in text and "chats=5" in text, f"unexpected server statistics: {text}"
-                break
+        checks = ["two-client-chat-broadcast", "configured-player-cap", "json-escaped-newline-tab-preserved-for-both-clients",
+                  "peer-sees-authoritative-setblock", "setblock-command-update", "position-command-response"]
+        if not args.project_step:
+            first.sendall(compressed_packet(bytes([0x02]) + string("/stats"), first_threshold))
+            while True:
+                packet_id, payload = recv_packet(first, first_threshold)
+                if packet_id == 0x0f and "Stats:" in chat_text(payload):
+                    text = chat_text(payload)
+                    assert "joins=2" in text and "online=2" in text and "edits=1" in text and "chats=5" in text, f"unexpected server statistics: {text}"
+                    break
+            checks.append("stats-count-joins-edits-and-chat-packets")
         second.close()
         first.close()
-        return ["two-client-chat-broadcast", "configured-player-cap", "json-escaped-newline-tab-preserved-for-both-clients", "peer-sees-authoritative-setblock", "setblock-command-update", "position-command-response", "stats-count-joins-edits-and-chat-packets"]
+        return checks
     if args.stage == "11":
         bad = socket.create_connection((args.host, args.port), timeout=2)
         invalid = bytes([0]) + vi(339) + string(args.host) + args.port.to_bytes(2, "big") + vi(1)
@@ -591,9 +631,12 @@ def main():
     ap.add_argument("--server", default=str(pathlib.Path(__file__).resolve().parent.parent / "build" / "blocksmith-server"))
     ap.add_argument("--stage", default="12")
     ap.add_argument("--json", action="store_true")
+    ap.add_argument("--project-step", action="store_true", help="check the stage without features introduced later")
     ap.add_argument("--host", default="127.0.0.1")
     ap.add_argument("--port", type=int, default=25565)
     args = ap.parse_args()
+    if args.project_step and args.stage not in {"10", "11", "28", "30"}:
+        ap.error("--project-step is available for stages 10, 11, 28, and 30")
     if args.stage not in SUPPORTED_STAGES:
         print(json.dumps({"status": "missing", "cases": [{"name": "stage-contract", "status": "missing", "reason": "no independent wire contract is implemented for this stage"}]}, sort_keys=True))
         return 1
@@ -613,10 +656,13 @@ def main():
     result = {"status": "failed", "cases": [], "stage": args.stage, "server": args.server}
     try:
         proc_ref[0], sock = launch_server(args, world.name)
-        checks = run_wire_case(sock, args, world.name, proc_ref)
+        checks = (run_project_step(sock, args) if args.project_step and args.stage in {"10", "11"}
+                  else run_wire_case(sock, args, world.name, proc_ref))
         result = {"status": "passed", "cases": [{"name": name, "status": "passed"} for name in checks], "stage": args.stage, "server": args.server}
     except Exception as exc:
         contract = {"25": "login-wire", "26": "chunk-stream-wire", "27": "movement-input-wire", "28": "movement-replication-wire", "29": "creative-edit-wire", "30": "chat-command-wire", "31": "persistence-restart-wire", "59": "compression-wire", "60": "malformed-load-wire"}.get(args.stage, "status-ping-wire")
+        if args.project_step and args.stage in {"10", "11"}:
+            contract = "tcp-listener" if args.stage == "10" else "handshake-validation"
         result = {"status": "failed", "cases": [{"name": contract, "status": "failed", "reason": str(exc)}], "stage": args.stage, "server": args.server}
     finally:
         if proc_ref[0] is not None:

@@ -32,57 +32,42 @@ has installed the pinned dependencies there.
 
 ## Screens
 
-The shell has a top bar (course progress, command palette, Tools menu, theme
-toggle), a stage rail grouped by module, the stage page, and a results panel.
+The default route is `#/project`, the project-first server path. The shell has a
+top bar (project progress, command palette, Tools menu, theme toggle), a
+milestone rail grouped by phase, the milestone page, and a results panel.
 The default theme follows the operating system and can be switched; the choice
 is remembered. The interface uses vendored Geist fonts and makes no network
 requests of its own.
 
-- **Overview** (`#/overview`, the brand link): progress ring and status counts,
-  module progress, recent runs, and four figures from `/api/stats`: runs per
-  day for the last 14 days, pass rate, median *active* time per stage, and
-  hints used. Active time excludes gaps longer than 30 minutes, so it is not
-  elapsed time. Each figure has an empty state before any data exists.
-- **Stage page** with five sections: **Learn** (the lesson, previous/next
-  stage), **Read** (LearnCpp and PDF readings), **Build** (tracked exercises and
-  per-lesson practice prompts), **Check** (contracts, compile investigations,
-  validation history), and **Reflect** (required explanations and the two
-  evidence forms). Old links such as `#/stage/04/exercises` still resolve.
-- **Stage tools** (status by category, learner file paths, hints) sit in a
-  sticky column beside the lesson on wide screens and in a collapsible strip
-  above it on narrow ones.
-- **Source audit** (`#/audit/learncpp`), **Course documents** (`#/documents`)
-  and the Markdown **document reader** (`#/document/...`).
-- **Command palette**: `/` or Ctrl/Cmd+K searches stages, readings, pages and
-  actions.
-
-The generated source crosswalk stays out of the lesson text. Source links point
-to LearnCpp readings (online) and the supplied `cplusplus.pdf` (offline).
-
-Hints are revealed in order: level 1 is a conceptual nudge, level 2 a
-structure, level 3 pseudocode. Each reveal is recorded locally
-(`POST /api/hints`) and counted in the overview.
+- **Build the server** (`#/project`) opens the 22 server milestones. Each
+  contains a short implementation brief, progressive hints, and the project
+  labs that apply the relevant C++ rules to that feature.
+- **Project lab** (`#/project/01/lab/02`, for example) gives a server change
+  or experiment to carry out, the expected evidence, and its source objectives
+  grouped by concept. The lab's report form saves the learner's observations.
+  Old stage bookmarks open the corresponding server lab.
+- **Source coverage audit** (`#/audit/learncpp`) links each source objective to
+  the project lab that teaches it. LearnCpp links open the original articles.
+  RIP Tutorial links open the relevant page in the supplied PDF.
+- **Course documents** (`#/documents`) and the Markdown reader
+  (`#/document/…`) provide protocol, world, and tooling references.
+- **Command palette** (/ or Ctrl/Cmd+K) searches milestones, labs, sources, and
+  workspace actions.
 
 ## Checks and progress
 
-The UI keeps lab, compile, unit and wire results distinct from learner review
-notes and real-client reports. Review and client evidence is self-reported:
-recording a report does not run an instructor review or turn it into an
-automated pass. An unsupported toolchain is shown as **Unsupported**, never as
-a pass, and the analysis exercise stays required. Source edits make earlier
-results **Stale**; historical records remain in the Check section and in the
-results panel's History view.
+Use **Test through milestone** to run the existing server contracts in
+sequence on the same build. **Test this milestone only** checks the current
+feature while you iterate. Both actions are available from each lab within
+the milestone. Select a build directory in the run bar. The Results panel
+shows diagnostics, failed cases, and prior runs.
 
-Use **Test this stage** (Ctrl+Enter, Cmd+Enter on macOS) or **Test through
-stage** in the run bar. The results panel shows each case with expandable
-expected/actual values, a **Show next** control for large runs, the bounded
-console output, and **Cancel running job** while a job is active. Pick the
-build directory in the run bar. **Tools** runs the environment doctor, the
-C++23 check and the source audit job.
-
-Progress, evidence and statistics are stored in this local project under
-`.blocksmith/`. There is no separate CLI; the same actions are available
-through the JSON API (see [web/API.md](web/API.md)).
+Record the implementation or experiment, how you ran it, and what you
+observed in the lab. Lab reports represent learner evidence. The milestone
+runner independently checks server behavior, and the final acceptance lab
+asks for a two-client playtest. Relevant source edits make server check
+results stale. The progress summary tracks verified milestones and saved lab
+reports as the learner works through the path.
 
 ## Frontend structure
 
